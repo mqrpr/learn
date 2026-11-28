@@ -164,7 +164,8 @@
     "妹妹": "younger sister",
     "医生": "doctor",
     "医院": "hospital",
-    "工作": "work; job"
+    "工作": "work; job",
+    "把": "(measure word for chairs, knives, things with a handle)"
   },
   "readings": {
     "一": "yī",
@@ -310,7 +311,8 @@
     "妹妹": "mèi mei",
     "医生": "yī shēng",
     "医院": "yī yuàn",
-    "工作": "gōng zuò"
+    "工作": "gōng zuò",
+    "把": "bǎ"
   },
   "chunks": {},
   "patterns": {},
@@ -5372,7 +5374,7 @@
         "and-he",
         "measure-words"
       ],
-      "text": "我的房间有一个桌子和一个椅子。",
+      "text": "我的房间有一张桌子和一把椅子。",
       "means": "My room has a table and a chair.",
       "words": [
         [
@@ -5401,9 +5403,9 @@
           "yí"
         ],
         [
-          "个",
-          "个",
-          "gè"
+          "张",
+          "张",
+          "zhāng"
         ],
         [
           "桌子",
@@ -5421,9 +5423,9 @@
           "yí"
         ],
         [
-          "个",
-          "个",
-          "gè"
+          "把",
+          "把",
+          "bǎ"
         ],
         [
           "椅子",
@@ -5467,7 +5469,7 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "我的房间有一个和桌子一个椅子。"
+        "我的房间有一张和桌子一把椅子。"
       ],
       "gap": {
         "index": 10,

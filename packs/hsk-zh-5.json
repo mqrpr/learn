@@ -125,7 +125,7 @@
     "操场": "sports field",
     "踢": "to kick, to play",
     "足球": "football",
-    "把": "(puts the thing before the verb)",
+    "把": "(measure word for chairs, knives, things with a handle)",
     "车": "vehicle; car",
     "开": "to open; to turn on; to drive",
     "进": "to go forward, to advance",
@@ -47084,7 +47084,7 @@
         "please-qing"
       ],
       "text": "请用夹子把纸夹好。",
-      "means": "Please clip the clothes onto the line with clips.",
+      "means": "Please clip the paper together with a clip.",
       "words": [
         [
           "请",
@@ -56762,7 +56762,7 @@
         "svo"
       ],
       "text": "他用刀砍树。",
-      "means": "He chops the tree with an axe.",
+      "means": "He chops the tree with a knife.",
       "words": [
         [
           "他",
@@ -81917,7 +81917,7 @@
         "want"
       ],
       "text": "请给我一个勺子，我要喝汤。",
-      "means": "Please give me a spoon; I want to eat soup.",
+      "means": "Please give me a spoon; I want to drink soup.",
       "words": [
         [
           "请",

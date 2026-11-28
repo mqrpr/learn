@@ -153,7 +153,7 @@
     "部分": "part",
     "没": "not (have)",
     "懂": "to understand",
-    "把": "(puts the thing before the verb)",
+    "把": "(measure word for chairs, knives, things with a handle)",
     "桌子": "table; desk",
     "擦": "to wipe",
     "干净": "clean, neat",
@@ -30594,7 +30594,7 @@
         "le",
         "measure-words"
       ],
-      "text": "我们走过那个桥，就到学校了。",
+      "text": "我们走过那座桥，就到学校了。",
       "means": "After we cross that bridge, we're at the school.",
       "words": [
         [
@@ -30618,9 +30618,9 @@
           "nà"
         ],
         [
-          "个",
-          "个",
-          "gè"
+          "座",
+          "座",
+          "zuò"
         ],
         [
           "桥，",
@@ -30678,8 +30678,8 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "我们走过个那桥，就到学校了。",
-        "我们走过那个桥，就学校到了。"
+        "我们走过座那桥，就到学校了。",
+        "我们走过那座桥，就学校到了。"
       ],
       "gap": {
         "index": 5,
@@ -41563,7 +41563,7 @@
         "le",
         "measure-words"
       ],
-      "text": "我昨天看了这个文章。",
+      "text": "我昨天看了这篇文章。",
       "means": "I read this article yesterday.",
       "words": [
         [
@@ -41592,9 +41592,9 @@
           "zhè"
         ],
         [
-          "个",
-          "个",
-          "gè"
+          "篇",
+          "篇",
+          "piān"
         ],
         [
           "文章",
@@ -41629,8 +41629,8 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "我昨天了看这个文章。",
-        "我昨天看了这文章个。"
+        "我昨天了看这篇文章。",
+        "我昨天看了这文章篇。"
       ],
       "gap": {
         "index": 6,

@@ -20,3 +20,4 @@
 - h5-13-12-4 我为我的孩子很自豪 stilted (为…感到自豪); h5-13-12-2 stiff
 - more bad glosses: 住(抓住), 道(measure word for questions), 盖 'lid', 花 'flower' meaning spend (h6-4-06-2)
 - h6-3-13-5 这个橙 -> 橙子; h5-6-10-1 刀 vs English "axe"; h5-7-03-2 米 "meter" gloss, 云 "to say" gloss; h5-6-09-2 放 -> 停
+- English `means` mismatches: h6-23-05-2 (says Suzhou, text 北京), h6-23-08-4 (chicken vs 鱼), h6-23-13-2 (old temple vs 他的雕像), h6-23-10-2 (typhoon vs 大雨), h5-5-09-2, h2-1-01-1, h6-9-06-1, h6-5-16-4, h6-2-08-6, h5-6-10-1, h5-9-05-2

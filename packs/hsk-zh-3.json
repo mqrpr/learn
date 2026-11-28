@@ -22,7 +22,7 @@
   },
   "words": {
     "我": "I; me",
-    "把": "(puts the thing before the verb)",
+    "把": "(measure word for chairs, knives, things with a handle)",
     "书": "book",
     "放": "to put; to place",
     "在": "at; in; (in the middle of)",
@@ -3440,7 +3440,7 @@
         "please-qing",
         "measure-words"
       ],
-      "text": "这个椅子坏了，请换一个。",
+      "text": "这把椅子坏了，请换一个。",
       "means": "This chair is broken; please change it for another.",
       "words": [
         [
@@ -3449,9 +3449,9 @@
           "zhè"
         ],
         [
-          "个",
-          "个",
-          "gè"
+          "把",
+          "把",
+          "bǎ"
         ],
         [
           "椅子",
@@ -3513,8 +3513,8 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "这个椅子坏请，了换一个。",
-        "这个坏椅子了，请换一个。"
+        "这把椅子坏请，了换一个。",
+        "这把坏椅子了，请换一个。"
       ],
       "gap": {
         "index": 3,
@@ -3624,7 +3624,7 @@
         "please-qing",
         "direction-comp"
       ],
-      "text": "请把这个桌子搬到厨房去。",
+      "text": "请把这张桌子搬到厨房去。",
       "means": "Please move this table into the kitchen.",
       "words": [
         [
@@ -3643,9 +3643,9 @@
           "zhè"
         ],
         [
-          "个",
-          "个",
-          "gè"
+          "张",
+          "张",
+          "zhāng"
         ],
         [
           "桌子",
@@ -3702,11 +3702,11 @@
       "moved": [
         "把",
         "这",
-        "个",
+        "张",
         "桌子"
       ],
       "wrong": [
-        "把请这个桌子搬到厨房去。"
+        "把请这张桌子搬到厨房去。"
       ],
       "gap": {
         "index": 5,

@@ -109,7 +109,7 @@
     "保重": "to take care of oneself",
     "身体": "the body, one's health",
     "他们": "they",
-    "把": "(puts the thing before the verb)",
+    "把": "(measure word for chairs, knives, things with a handle)",
     "安置": "to settle; to find a place for",
     "新": "new",
     "房子": "house",
@@ -3913,7 +3913,10 @@
     "作息": "daily routine",
     "座右铭": "motto",
     "做东": "to play host",
-    "做主": "to decide"
+    "做主": "to decide",
+    "橙子": "orange",
+    "盏": "(measure word for lamps)",
+    "垫子": "cushion; mat"
   },
   "readings": {
     "哎哟": "āi yō",
@@ -7808,7 +7811,10 @@
     "作息": "zuò xī",
     "座右铭": "zuò yòu míng",
     "做东": "zuò dōng",
-    "做主": "zuò zhǔ"
+    "做主": "zuò zhǔ",
+    "橙子": "chéng zi",
+    "盏": "zhǎn",
+    "垫子": "diàn zi"
   },
   "chunks": {},
   "patterns": {},
@@ -22564,7 +22570,7 @@
         "adjectives"
       ],
       "text": "这家店的颜色很别致。",
-      "means": "This shop's decoration is very stylish.",
+      "means": "This shop's colors are very stylish.",
       "words": [
         [
           "这",
@@ -34544,7 +34550,7 @@
         "want",
         "adjectives"
       ],
-      "text": "这个橙很甜，我想再吃一个。",
+      "text": "这个橙子很甜，我想再吃一个。",
       "means": "This orange is sweet; I want to eat another one.",
       "words": [
         [
@@ -34558,9 +34564,9 @@
           "gè"
         ],
         [
-          "橙",
-          "橙",
-          "chéng"
+          "橙子",
+          "橙子",
+          "chéng zi"
         ],
         [
           "很",
@@ -34636,8 +34642,8 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "这橙个很甜，我想再吃一个。",
-        "这个橙很我，甜想再吃一个。"
+        "这橙子个很甜，我想再吃一个。",
+        "这个橙子很我，甜想再吃一个。"
       ],
       "gap": {
         "index": 2,
@@ -34647,8 +34653,8 @@
             "reading": "hěn"
           },
           {
-            "text": "橙",
-            "reading": "chéng"
+            "text": "橙子",
+            "reading": "chéng zi"
           },
           {
             "text": "吗",
@@ -53026,7 +53032,7 @@
         "existential",
         "zhe"
       ],
-      "text": "房间中间吊着一个灯。",
+      "text": "房间中间吊着一盏灯。",
       "means": "A lamp hangs in the middle of the room.",
       "words": [
         [
@@ -53055,9 +53061,9 @@
           "yí"
         ],
         [
-          "个",
-          "个",
-          "gè"
+          "盏",
+          "盏",
+          "zhǎn"
         ],
         [
           "灯",
@@ -53086,8 +53092,8 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "房间吊中间着一个灯。",
-        "房间中间吊一着个灯。"
+        "房间吊中间着一盏灯。",
+        "房间中间吊一着盏灯。"
       ],
       "gap": {
         "index": 2,
@@ -53213,7 +53219,7 @@
         "place-zai",
         "measure-words"
       ],
-      "text": "我在椅子上放了一个垫。",
+      "text": "我在椅子上放了一个垫子。",
       "means": "I put a cushion on the chair.",
       "words": [
         [
@@ -53257,9 +53263,9 @@
           "gè"
         ],
         [
-          "垫",
-          "垫",
-          "diàn"
+          "垫子",
+          "垫子",
+          "diàn zi"
         ]
       ],
       "punct": "。",
@@ -53286,8 +53292,8 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "我在椅子上放了一垫个。",
-        "我椅子在上放了一个垫。"
+        "我在椅子上放了一垫子个。",
+        "我椅子在上放了一个垫子。"
       ],
       "gap": {
         "index": 8,
@@ -53301,8 +53307,8 @@
             "reading": "kàn"
           },
           {
-            "text": "垫",
-            "reading": "diàn"
+            "text": "垫子",
+            "reading": "diàn zi"
           }
         ]
       }
@@ -55259,7 +55265,7 @@
         "de"
       ],
       "text": "这本书为他以后的工作奠定了基础。",
-      "means": "This book laid the foundation for his later research.",
+      "means": "This book laid the foundation for his later work.",
       "words": [
         [
           "这",
@@ -87038,7 +87044,7 @@
         "place-zai"
       ],
       "text": "黄昏的时候，他喜欢在公园散步。",
-      "means": "At dusk he likes to walk by the river.",
+      "means": "At dusk he likes to walk in the park.",
       "words": [
         [
           "黄昏",
@@ -220450,7 +220456,7 @@
         "de"
       ],
       "text": "北京的园林非常美。",
-      "means": "The gardens of Suzhou are very beautiful.",
+      "means": "The gardens of Beijing are very beautiful.",
       "words": [
         [
           "北京",
@@ -222345,7 +222351,7 @@
         "measure-words"
       ],
       "text": "春节的时候，爷爷宰了一条鱼。",
-      "means": "At New Year, Grandpa slaughtered a chicken.",
+      "means": "At New Year, Grandpa slaughtered a fish.",
       "words": [
         [
           "春节",
@@ -223423,7 +223429,7 @@
         "le"
       ],
       "text": "大雨一来，农民的菜都遭殃了。",
-      "means": "When the typhoon came, the farmers' vegetables all suffered.",
+      "means": "When the heavy rain came, the farmers' vegetables all suffered.",
       "words": [
         [
           "大雨",
@@ -225211,7 +225217,7 @@
         "de"
       ],
       "text": "很多人来到这里，瞻仰他的雕像。",
-      "means": "Many people come to this old temple to pay their respects.",
+      "means": "Many people come here to pay their respects to his statue.",
       "words": [
         [
           "很",

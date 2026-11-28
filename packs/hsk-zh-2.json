@@ -270,7 +270,8 @@
     "意思": "meaning; interesting",
     "丈夫": "husband",
     "找": "to try to find, to look for",
-    "因为": "because, owing to"
+    "因为": "because, owing to",
+    "辆": "(measure word for vehicles)"
   },
   "readings": {
     "这": "zhè",
@@ -522,7 +523,8 @@
     "意思": "yì si",
     "丈夫": "zhàng fu",
     "找": "zhǎo",
-    "因为": "yīn wèi"
+    "因为": "yīn wèi",
+    "辆": "liàng"
   },
   "chunks": {},
   "patterns": {},
@@ -534,7 +536,7 @@
         "measure-words"
       ],
       "text": "这个苹果一公斤十块钱。",
-      "means": "These apples are ten yuan a kilogram.",
+      "means": "This apple is ten yuan a kilogram.",
       "words": [
         [
           "这",
@@ -10380,7 +10382,7 @@
         "measure-words",
         "adjectives"
       ],
-      "text": "这个桌子很长。",
+      "text": "这张桌子很长。",
       "means": "This table is long.",
       "words": [
         [
@@ -10389,9 +10391,9 @@
           "zhè"
         ],
         [
-          "个",
-          "个",
-          "gè"
+          "张",
+          "张",
+          "zhāng"
         ],
         [
           "桌子",
@@ -10430,8 +10432,8 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "这桌子个很长。",
-        "这个很桌子长。"
+        "这桌子张很长。",
+        "这张很桌子长。"
       ],
       "gap": {
         "index": 4,
@@ -10458,7 +10460,7 @@
         "you",
         "measure-words"
       ],
-      "text": "他有一个自行车。",
+      "text": "他有一辆自行车。",
       "means": "He has a bike.",
       "words": [
         [
@@ -10477,9 +10479,9 @@
           "yí"
         ],
         [
-          "个",
-          "个",
-          "gè"
+          "辆",
+          "辆",
+          "liàng"
         ],
         [
           "自行车",
@@ -10508,8 +10510,8 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "他有一自行车个。",
-        "有他一个自行车。"
+        "他有一自行车辆。",
+        "有他一辆自行车。"
       ],
       "gap": {
         "index": 4,
