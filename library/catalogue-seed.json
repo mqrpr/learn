@@ -535,6 +535,36 @@
    "version": "f57d9308b70c",
    "url": "/library/notes/path-ja/f57d9308b70c.json",
    "sentences": 1788
+  },
+  "hsk-zh-1": {
+   "version": "8d5f033ef9b0",
+   "url": "/library/notes/hsk-zh-1/8d5f033ef9b0.json",
+   "sentences": 76
+  },
+  "hsk-zh-2": {
+   "version": "af09bc005ed8",
+   "url": "/library/notes/hsk-zh-2/af09bc005ed8.json",
+   "sentences": 133
+  },
+  "hsk-zh-3": {
+   "version": "45ac700fcc3c",
+   "url": "/library/notes/hsk-zh-3/45ac700fcc3c.json",
+   "sentences": 339
+  },
+  "hsk-zh-4": {
+   "version": "12aea9826c12",
+   "url": "/library/notes/hsk-zh-4/12aea9826c12.json",
+   "sentences": 607
+  },
+  "hsk-zh-5": {
+   "version": "b0e8e2eacd77",
+   "url": "/library/notes/hsk-zh-5/b0e8e2eacd77.json",
+   "sentences": 1308
+  },
+  "hsk-zh-6": {
+   "version": "9375f93a0c60",
+   "url": "/library/notes/hsk-zh-6/9375f93a0c60.json",
+   "sentences": 1540
   }
  }
 }
