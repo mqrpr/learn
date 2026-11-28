@@ -1,7 +1,7 @@
 // What Write the characters (write.js) decides without a page: which characters of a word are drawn, and a round's order. Pure.
 
 /** The HSK levels with a list of words to write (public/hanzi/hsk<level>.json, made by scripts/hanzi/build-hanzi.mjs). */
-export const WRITE_LEVELS = [1];
+export const WRITE_LEVELS = [1, 2, 3, 4, 5, 6];
 
 const HAN = /[㐀-鿿]/;
 

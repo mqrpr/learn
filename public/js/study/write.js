@@ -10,6 +10,15 @@ import { WRITE_LEVELS, charsOf, shuffled } from "./write-rules.js";
 
 const SIZE = 280;
 
+const LEVEL_KEY = "lx.write.level.v1";
+function savedLevel() {
+  try {
+    const n = Number(localStorage.getItem(LEVEL_KEY));
+    if (WRITE_LEVELS.includes(n)) return n;
+  } catch {}
+  return WRITE_LEVELS[0];
+}
+
 const inkOf = (name, fallback) => getComputedStyle(document.documentElement).getPropertyValue(name).trim() || fallback;
 
 let libraryLoad = null;
@@ -22,11 +31,28 @@ async function strokesOf(char) {
 }
 
 /** Draws the page into `page`; returns { dispose }. */
-export function writePage(page, { level = WRITE_LEVELS[0] } = {}) {
+export function writePage(page, { level = savedLevel() } = {}) {
   let gone = false;
   let writer = null;
   const body = el("div", { class: "lx-stack lx-write" });
-  page.replaceChildren(body);
+  const levels = el(
+    "div",
+    { class: "lx-write-actions" },
+    ...WRITE_LEVELS.map((n) =>
+      ui.button(t("study.write.level", { n }), {
+        variant: n === level ? "white" : "gray",
+        pressed: n === level,
+        onclick: () => {
+          try {
+            localStorage.setItem(LEVEL_KEY, String(n));
+          } catch {}
+          gone = true;
+          writePage(page, { level: n });
+        },
+      }),
+    ),
+  );
+  page.replaceChildren(levels, body);
 
   const fail = (text) => !gone && body.replaceChildren(ui.emptyState(text, { pose: "off" }));
 

@@ -218,5 +218,5 @@
   .lx-write-board { width: 280px; height: 280px; border: 1px solid var(--ink-4); border-radius: var(--radius-12); background: var(--fill); touch-action: none; user-select: none; -webkit-user-select: none; }
   .lx-write-board[data-state="right"] { border-color: var(--go); }
   .lx-write-board svg { display: block; }
-  .lx-write-actions { display: flex; gap: var(--space-2); justify-content: center; }
+  .lx-write-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); justify-content: center; }
 }

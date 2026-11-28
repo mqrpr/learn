@@ -15,6 +15,7 @@ export default {
   "study.write.well": ["Well written", "Handwriting page: said when the whole word has been drawn with every stroke right. A few words."],
   "study.write.mistakes": ["{count, plural, one {# stroke to fix} other {# strokes to fix}}", "Handwriting page: under the drawing, after a stroke that was wrong; {count} is how many wrong strokes this character has had. A few words."],
   "study.write.progress": ["{done} of {total} written", "Handwriting page: how many words of this round are written; {done} and {total} are numbers. A few words."],
+  "study.write.level": ["HSK {n}", "Handwriting page: a button choosing which HSK level's words to write; {n} is the level, 1 to 6. Two short words."],
   "study.write.none": ["No characters to write yet for this level.", "Handwriting page: its empty state when the level's list can't be loaded. One short line."],
   "study.write.offline": ["The strokes need a connection the first time. Try again once you're online.", "Handwriting page: when the stroke files can't be fetched and aren't kept yet. One short line."],
   "study.topics.row": ["Study a topic", "Study, under the games: a row opening a sheet of the topic packs the person added (a pack about one subject: food, travel), each studied by itself. A few words."],
