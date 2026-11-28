@@ -611,6 +611,7 @@
       "id": "h1-1-01-5",
       "topic": "shopping",
       "concepts": [
+        "existential",
         "you"
       ],
       "text": "学校里有很多学生。",
@@ -696,7 +697,8 @@
       "id": "h1-1-01-6",
       "topic": "shopping",
       "concepts": [
-        "svo"
+        "duration",
+        "adjectives"
       ],
       "text": "我走八分钟，很快。",
       "means": "I walk for eight minutes; it's quick.",
@@ -932,7 +934,8 @@
       "id": "h1-1-02-3",
       "topic": "home",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "我的狗很小。",
       "means": "My dog is very small.",
@@ -1229,7 +1232,7 @@
       "id": "h1-1-03-1",
       "topic": "out",
       "concepts": [
-        "svo"
+        "serial-verbs"
       ],
       "text": "我们去饭馆吃饭。",
       "means": "We go to a restaurant to eat.",
@@ -1306,7 +1309,7 @@
       "id": "h1-1-03-2",
       "topic": "out",
       "concepts": [
-        "svo"
+        "serial-verbs"
       ],
       "text": "我坐出租车去学校。",
       "means": "I take a taxi to school.",
@@ -1382,7 +1385,7 @@
       "id": "h1-1-03-3",
       "topic": "out",
       "concepts": [
-        "svo"
+        "adjectives"
       ],
       "text": "飞机很快。",
       "means": "Planes are fast.",
@@ -1443,7 +1446,7 @@
       "id": "h1-1-03-4",
       "topic": "out",
       "concepts": [
-        "svo"
+        "place-zai"
       ],
       "text": "饭馆在学校后面。",
       "means": "The restaurant is behind the school.",
@@ -1580,6 +1583,7 @@
       "id": "h1-1-03-6",
       "topic": "out",
       "concepts": [
+        "result-comp",
         "le",
         "de"
       ],
@@ -1720,7 +1724,7 @@
       "id": "h1-1-04-2",
       "topic": "feelings",
       "concepts": [
-        "svo"
+        "adjectives"
       ],
       "text": "认识你，我很高兴。",
       "means": "I'm happy to meet you.",
@@ -1982,7 +1986,7 @@
       "id": "h1-1-04-6",
       "topic": "feelings",
       "concepts": [
-        "svo"
+        "mei-every"
       ],
       "text": "我每天读书。",
       "means": "I read books every day.",
@@ -2112,7 +2116,8 @@
       "id": "h1-2-01-2",
       "topic": "talk",
       "concepts": [
-        "question-words"
+        "question-words",
+        "numbers-ordinals"
       ],
       "text": "你几岁？",
       "means": "How old are you?",
@@ -2429,6 +2434,8 @@
       "id": "h1-2-01-6",
       "topic": "talk",
       "concepts": [
+        "place-zai",
+        "duration",
         "le"
       ],
       "text": "我在北京住了四年。",
@@ -2822,7 +2829,8 @@
       "id": "h1-2-02-5",
       "topic": "people",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "这里的人很少。",
       "means": "There are few people here.",
@@ -3088,7 +3096,7 @@
       "id": "h1-2-03-3",
       "topic": "food",
       "concepts": [
-        "svo"
+        "place-zai"
       ],
       "text": "商店在学校前面。",
       "means": "The shop is in front of the school.",
@@ -3156,7 +3164,8 @@
       "id": "h1-2-03-4",
       "topic": "food",
       "concepts": [
-        "svo"
+        "time-first",
+        "adjectives"
       ],
       "text": "今天很热。",
       "means": "It is hot today.",
@@ -3217,7 +3226,8 @@
       "id": "h1-2-03-5",
       "topic": "food",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "那只猫很漂亮。",
       "means": "That cat is pretty.",
@@ -3436,7 +3446,8 @@
       "id": "h1-2-04-2",
       "topic": "time",
       "concepts": [
-        "svo"
+        "time-first",
+        "place-zai"
       ],
       "text": "我上午在学校。",
       "means": "I am at school in the morning.",
@@ -3704,7 +3715,8 @@
       "id": "h1-2-04-6",
       "topic": "time",
       "concepts": [
-        "shi"
+        "shi",
+        "time-first"
       ],
       "text": "明天是十日。",
       "means": "Tomorrow is the tenth.",
@@ -3976,8 +3988,8 @@
       "id": "h1-3-01-4",
       "topic": "people",
       "concepts": [
-        "give-gei",
         "please-qing",
+        "give-gei",
         "measure-words"
       ],
       "text": "小姐，请给我一杯水。",
@@ -4068,9 +4080,9 @@
       "id": "h1-3-01-5",
       "topic": "people",
       "concepts": [
+        "dou",
         "shi",
-        "de",
-        "dou"
+        "de"
       ],
       "text": "我的同学都是学生。",
       "means": "My classmates are all students.",
@@ -4152,7 +4164,7 @@
       "id": "h1-3-01-6",
       "topic": "people",
       "concepts": [
-        "svo"
+        "time-first"
       ],
       "text": "再见，同学！我明天去学校。",
       "means": "Goodbye, classmate! I'm going to school tomorrow.",
@@ -4237,7 +4249,8 @@
       "id": "h1-3-02-1",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "time-first",
+        "adjectives"
       ],
       "text": "今天天气很好。",
       "means": "The weather is very good today.",
@@ -4303,6 +4316,7 @@
       "id": "h1-3-02-2",
       "topic": "talk",
       "concepts": [
+        "degree-adverbs",
         "le"
       ],
       "text": "今天太冷了。",
@@ -4371,7 +4385,8 @@
       "id": "h1-3-02-3",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "time-first",
+        "question-words"
       ],
       "text": "明天天气怎么样？",
       "means": "How will the weather be tomorrow?",
@@ -4431,6 +4446,7 @@
       "id": "h1-3-02-4",
       "topic": "talk",
       "concepts": [
+        "question-words",
         "measure-words"
       ],
       "text": "这个菜怎么样？",
@@ -4654,7 +4670,7 @@
       "id": "h1-3-02-7",
       "topic": "talk",
       "concepts": [
-        "negative-bu"
+        "potential-comp"
       ],
       "text": "我听不懂。",
       "means": "I can't understand (what I hear).",
@@ -4723,7 +4739,7 @@
       "id": "h1-3-03-1",
       "topic": "time",
       "concepts": [
-        "svo"
+        "time-first"
       ],
       "text": "我们中午吃饭。",
       "means": "We eat at noon.",
@@ -4792,7 +4808,7 @@
       "id": "h1-3-03-2",
       "topic": "time",
       "concepts": [
-        "svo"
+        "time-first"
       ],
       "text": "我下午去学校。",
       "means": "I go to school in the afternoon.",
@@ -4861,7 +4877,8 @@
       "id": "h1-3-03-3",
       "topic": "time",
       "concepts": [
-        "shi"
+        "shi",
+        "time-first"
       ],
       "text": "今天是星期五。",
       "means": "Today is Friday.",
@@ -5005,7 +5022,8 @@
       "id": "h1-3-03-5",
       "topic": "time",
       "concepts": [
-        "want"
+        "want",
+        "time-first"
       ],
       "text": "下个月我想去中国。",
       "means": "Next month I want to go to China.",
@@ -5098,7 +5116,7 @@
       "id": "h1-3-03-6",
       "topic": "time",
       "concepts": [
-        "svo"
+        "time-first"
       ],
       "text": "下个星期我去北京。",
       "means": "Next week I'm going to Beijing.",
@@ -5182,7 +5200,8 @@
       "id": "h1-3-03-7",
       "topic": "time",
       "concepts": [
-        "you"
+        "you",
+        "time-first"
       ],
       "text": "明天下午我有时间。",
       "means": "I have time tomorrow afternoon.",
@@ -5258,6 +5277,7 @@
       "id": "h1-3-03-8",
       "topic": "time",
       "concepts": [
+        "time-first",
         "de"
       ],
       "text": "我的妈妈五月去中国。",
@@ -5348,9 +5368,9 @@
       "id": "h1-3-04-1",
       "topic": "home",
       "concepts": [
-        "de",
         "you",
-        "and-he"
+        "and-he",
+        "measure-words"
       ],
       "text": "我的房间有一个桌子和一个椅子。",
       "means": "My room has a table and a chair.",
@@ -5471,6 +5491,7 @@
       "id": "h1-3-04-2",
       "topic": "home",
       "concepts": [
+        "place-zai",
         "de"
       ],
       "text": "我的手机在桌子那里。",
@@ -5552,7 +5573,7 @@
       "id": "h1-3-04-3",
       "topic": "home",
       "concepts": [
-        "svo"
+        "place-zai"
       ],
       "text": "他在家写字。",
       "means": "He writes at home.",
@@ -5629,6 +5650,7 @@
       "id": "h1-3-04-4",
       "topic": "home",
       "concepts": [
+        "topic-comment",
         "negative-bu",
         "measure-words"
       ],
@@ -5715,8 +5737,8 @@
       "id": "h1-3-04-5",
       "topic": "home",
       "concepts": [
-        "give-gei",
-        "please-qing"
+        "please-qing",
+        "give-gei"
       ],
       "text": "请给我一些茶。",
       "means": "Please give me some tea.",
@@ -5883,6 +5905,7 @@
       "topic": "home",
       "concepts": [
         "shi",
+        "place-zai",
         "de"
       ],
       "text": "我的妹妹是医生，在医院工作。",

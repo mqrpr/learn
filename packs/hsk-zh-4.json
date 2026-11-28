@@ -2162,8 +2162,8 @@
       "id": "h4-1-01-2",
       "topic": "feelings",
       "concepts": [
-        "le",
-        "de"
+        "topic-comment",
+        "le"
       ],
       "text": "明天的事，我已经安排好了。",
       "means": "I've already arranged tomorrow's business.",
@@ -2264,7 +2264,8 @@
       "id": "h4-1-01-3",
       "topic": "feelings",
       "concepts": [
-        "svo"
+        "negative-imperative",
+        "adjectives"
       ],
       "text": "这里很安全，别怕。",
       "means": "It's safe here, don't be afraid.",
@@ -2415,8 +2416,8 @@
       "id": "h4-1-01-5",
       "topic": "feelings",
       "concepts": [
-        "de",
-        "please-qing"
+        "please-qing",
+        "de"
       ],
       "text": "请按照老师说的做。",
       "means": "Please do as the teacher says.",
@@ -2501,8 +2502,8 @@
       "id": "h4-1-01-6",
       "topic": "feelings",
       "concepts": [
-        "le",
-        "suggestion-ba"
+        "suggestion-ba",
+        "le"
       ],
       "text": "天暗了，我们回家吧。",
       "means": "It's getting dark; let's go home.",
@@ -2680,7 +2681,7 @@
       "id": "h4-1-02-2",
       "topic": "work",
       "concepts": [
-        "want"
+        "modal-should"
       ],
       "text": "我们要保护环境。",
       "means": "We must protect the environment.",
@@ -2825,8 +2826,7 @@
       "id": "h4-1-02-4",
       "topic": "work",
       "concepts": [
-        "le",
-        "measure-words"
+        "le"
       ],
       "text": "报纸上报道了这个新闻。",
       "means": "The newspaper reported this news.",
@@ -2919,7 +2919,8 @@
       "id": "h4-1-02-5",
       "topic": "work",
       "concepts": [
-        "want"
+        "want",
+        "serial-verbs"
       ],
       "text": "我想报名参加比赛。",
       "means": "I want to sign up for the competition.",
@@ -2995,7 +2996,7 @@
       "id": "h4-1-02-6",
       "topic": "work",
       "concepts": [
-        "svo"
+        "zhe"
       ],
       "text": "妈妈抱着孩子。",
       "means": "Mom is holding the child in her arms.",
@@ -3140,9 +3141,7 @@
       "id": "h4-1-03-2",
       "topic": "feelings",
       "concepts": [
-        "shi",
-        "de",
-        "measure-words"
+        "shi"
       ],
       "text": "这个房间是那个的两倍大。",
       "means": "This room is twice as big as that one.",
@@ -3259,8 +3258,8 @@
       "id": "h4-1-03-3",
       "topic": "feelings",
       "concepts": [
-        "le",
-        "want"
+        "want",
+        "le"
       ],
       "text": "我本来想去，但是下雨了。",
       "means": "I originally wanted to go, but it rained.",
@@ -3352,7 +3351,8 @@
       "id": "h4-1-03-4",
       "topic": "feelings",
       "concepts": [
-        "question-words",
+        "degree-adverbs",
+        "zai-you",
         "le"
       ],
       "text": "我太笨了，怎么又错了？",
@@ -3548,8 +3548,8 @@
       "id": "h4-1-03-6",
       "topic": "feelings",
       "concepts": [
-        "le",
-        "want"
+        "yao-le",
+        "time-first"
       ],
       "text": "他明年就要毕业了。",
       "means": "He's graduating next year.",
@@ -3631,8 +3631,8 @@
       "id": "h4-1-04-1",
       "topic": "talk",
       "concepts": [
-        "le",
-        "measure-words"
+        "frequency",
+        "topic-comment"
       ],
       "text": "这本书，我看了两遍。",
       "means": "I've read this book twice.",
@@ -3732,7 +3732,8 @@
       "id": "h4-1-04-2",
       "topic": "talk",
       "concepts": [
-        "de"
+        "de",
+        "degree-adverbs"
       ],
       "text": "他说的中文很标准。",
       "means": "The Chinese he speaks is very standard.",
@@ -4142,7 +4143,8 @@
       "id": "h4-1-05-1",
       "topic": "talk",
       "concepts": [
-        "shi"
+        "shi",
+        "place-zai"
       ],
       "text": "他是博士，在大学工作。",
       "means": "He has a doctorate and works at a university.",
@@ -4226,7 +4228,7 @@
       "id": "h4-1-05-2",
       "topic": "talk",
       "concepts": [
-        "measure-words"
+        "degree-adverbs"
       ],
       "text": "这家饭店不但菜好吃，而且很便宜。",
       "means": "This restaurant not only has tasty food but is also cheap.",
@@ -4334,7 +4336,8 @@
       "id": "h4-1-05-3",
       "topic": "talk",
       "concepts": [
-        "le"
+        "modal-should",
+        "degree-adverbs"
       ],
       "text": "路太远了，我们不得不坐出租车。",
       "means": "The road is too far; we have no choice but to take a taxi.",
@@ -4528,7 +4531,7 @@
       "id": "h4-1-05-5",
       "topic": "talk",
       "concepts": [
-        "measure-words"
+        "adjectives"
       ],
       "text": "这本书很好，不过有点儿贵。",
       "means": "This book is good, but a bit expensive.",
@@ -4629,7 +4632,7 @@
       "id": "h4-1-05-6",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "adjectives"
       ],
       "text": "他很聪明，并且很努力。",
       "means": "He is smart, and he works hard too.",
@@ -4812,7 +4815,8 @@
       "id": "h4-1-06-2",
       "topic": "free",
       "concepts": [
-        "negative-mei"
+        "negative-mei",
+        "result-comp"
       ],
       "text": "这部分我没看懂。",
       "means": "I didn't understand this part.",
@@ -4896,7 +4900,9 @@
       "id": "h4-1-06-3",
       "topic": "free",
       "concepts": [
-        "please-qing"
+        "ba",
+        "please-qing",
+        "result-comp"
       ],
       "text": "请把桌子擦干净。",
       "means": "Please wipe the table clean.",
@@ -4973,7 +4979,7 @@
       "id": "h4-1-06-4",
       "topic": "free",
       "concepts": [
-        "svo"
+        "numbers-ordinals"
       ],
       "text": "你猜他多大？",
       "means": "Guess how old he is.",
@@ -5049,6 +5055,7 @@
       "id": "h4-1-06-5",
       "topic": "free",
       "concepts": [
+        "progressive-zai",
         "de"
       ],
       "text": "我在找做作业的材料。",
@@ -5142,7 +5149,8 @@
       "id": "h4-1-06-6",
       "topic": "free",
       "concepts": [
-        "measure-words"
+        "time-first",
+        "serial-verbs"
       ],
       "text": "我们明天去参观那个公园。",
       "means": "Tomorrow we're going to visit that park.",
@@ -5235,7 +5243,8 @@
       "id": "h4-1-07-1",
       "topic": "talk",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "我们两个差不多高。",
       "means": "The two of us are about the same height.",
@@ -5396,7 +5405,8 @@
       "id": "h4-1-07-3",
       "topic": "talk",
       "concepts": [
-        "you"
+        "you",
+        "measure-words"
       ],
       "text": "昨天有一场比赛。",
       "means": "There was a match yesterday.",
@@ -5473,8 +5483,8 @@
       "id": "h4-1-07-4",
       "topic": "talk",
       "concepts": [
-        "le",
-        "measure-words"
+        "measure-words",
+        "le"
       ],
       "text": "这辆车超过了我们。",
       "means": "This car overtook us.",
@@ -5558,8 +5568,8 @@
       "id": "h4-1-07-5",
       "topic": "talk",
       "concepts": [
-        "negative-bu",
-        "le"
+        "modal-neng",
+        "degree-adverbs"
       ],
       "text": "外面太吵了，我不能睡觉。",
       "means": "It's too noisy outside; I can't sleep.",
@@ -5970,7 +5980,7 @@
       "id": "h4-1-08-4",
       "topic": "feelings",
       "concepts": [
-        "svo"
+        "serial-verbs"
       ],
       "text": "我们乘坐火车去北京。",
       "means": "We take the train to Beijing.",
@@ -6047,7 +6057,7 @@
       "id": "h4-1-08-5",
       "topic": "feelings",
       "concepts": [
-        "want"
+        "adjectives"
       ],
       "text": "听说他要走，我很吃惊。",
       "means": "I was startled to hear he's leaving.",
@@ -6144,7 +6154,7 @@
       "id": "h4-1-08-6",
       "topic": "feelings",
       "concepts": [
-        "negative-bu"
+        "modal-neng"
       ],
       "text": "这里不能抽烟。",
       "means": "You can't smoke here.",
@@ -6213,7 +6223,8 @@
       "id": "h4-1-09-1",
       "topic": "travel",
       "concepts": [
-        "want"
+        "time-first",
+        "serial-verbs"
       ],
       "text": "爸爸下周要去上海出差。",
       "means": "Dad is going to Shanghai on a business trip next week.",
@@ -6306,7 +6317,7 @@
       "id": "h4-1-09-2",
       "topic": "travel",
       "concepts": [
-        "svo"
+        "time-first"
       ],
       "text": "我们早上七点出发。",
       "means": "We set off at seven in the morning.",
@@ -6382,8 +6393,7 @@
       "id": "h4-1-09-3",
       "topic": "travel",
       "concepts": [
-        "shi",
-        "de"
+        "shi-de"
       ],
       "text": "我是在北京出生的。",
       "means": "I was born in Beijing.",
@@ -6467,8 +6477,8 @@
       "id": "h4-1-09-4",
       "topic": "travel",
       "concepts": [
-        "question-ma",
-        "you"
+        "you",
+        "question-ma"
       ],
       "text": "公司里有传真吗？",
       "means": "Is there a fax at the company?",
@@ -6545,7 +6555,8 @@
       "id": "h4-1-09-5",
       "topic": "travel",
       "concepts": [
-        "svo"
+        "zhe",
+        "adjectives"
       ],
       "text": "窗户开着，外面很冷。",
       "means": "The window is open and it's cold outside.",
@@ -6724,7 +6735,7 @@
       "id": "h4-1-10-1",
       "topic": "work",
       "concepts": [
-        "negative-bu"
+        "bu-yidian"
       ],
       "text": "我从来不喝酒。",
       "means": "I never drink alcohol.",
@@ -6800,7 +6811,8 @@
       "id": "h4-1-10-2",
       "topic": "work",
       "concepts": [
-        "svo"
+        "adjectives",
+        "degree-adverbs"
       ],
       "text": "他很粗心，常常做错。",
       "means": "He's careless and often gets things wrong.",
@@ -6884,7 +6896,6 @@
       "id": "h4-1-10-3",
       "topic": "work",
       "concepts": [
-        "shi",
         "question-words",
         "de"
       ],
@@ -6979,7 +6990,8 @@
       "id": "h4-1-10-4",
       "topic": "work",
       "concepts": [
-        "svo"
+        "de-comp",
+        "time-first"
       ],
       "text": "她今天打扮得很漂亮。",
       "means": "She's dressed up beautifully today.",
@@ -7063,7 +7075,8 @@
       "id": "h4-1-10-5",
       "topic": "work",
       "concepts": [
-        "question-words"
+        "question-words",
+        "time-first"
       ],
       "text": "对不起，打扰一下，现在几点？",
       "means": "Sorry to disturb you; what time is it now?",
@@ -7148,8 +7161,9 @@
       "id": "h4-1-10-6",
       "topic": "work",
       "concepts": [
+        "ba",
         "want",
-        "measure-words"
+        "direction-comp"
       ],
       "text": "我想把这张照片打印出来。",
       "means": "I want to print this photo.",
@@ -7250,7 +7264,8 @@
       "id": "h4-1-11-1",
       "topic": "health",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "time-first"
       ],
       "text": "这件衣服现在打折。",
       "means": "This clothing is on sale now.",
@@ -7388,7 +7403,7 @@
       "id": "h4-1-11-3",
       "topic": "health",
       "concepts": [
-        "want"
+        "modal-should"
       ],
       "text": "大夫说我要多喝水。",
       "means": "The doctor says I need to drink more water.",
@@ -7481,7 +7496,7 @@
       "id": "h4-1-11-4",
       "topic": "health",
       "concepts": [
-        "svo"
+        "time-first"
       ],
       "text": "我大概明天到。",
       "means": "I'll probably arrive tomorrow.",
@@ -7550,6 +7565,7 @@
       "id": "h4-1-11-5",
       "topic": "health",
       "concepts": [
+        "place-zai",
         "question-words"
       ],
       "text": "中国大使馆在哪儿？",
@@ -7618,7 +7634,7 @@
       "id": "h4-1-11-6",
       "topic": "health",
       "concepts": [
-        "want",
+        "cong-dao",
         "measure-words"
       ],
       "text": "从这儿到机场大约要一个小时。",
@@ -7813,7 +7829,7 @@
       "id": "h4-1-12-2",
       "topic": "people",
       "concepts": [
-        "svo"
+        "time-first"
       ],
       "text": "今天我代替老师上课。",
       "means": "Today I'm taking the teacher's place to teach class.",
@@ -7890,7 +7906,7 @@
       "id": "h4-1-12-3",
       "topic": "people",
       "concepts": [
-        "svo"
+        "zhe"
       ],
       "text": "他戴着眼镜。",
       "means": "He is wearing glasses.",
@@ -8028,8 +8044,8 @@
       "id": "h4-1-12-5",
       "topic": "people",
       "concepts": [
-        "le",
-        "de"
+        "de-shihou",
+        "le"
       ],
       "text": "当我到家的时候，他已经睡了。",
       "means": "When I got home, he was already asleep.",
@@ -8146,7 +8162,8 @@
       "id": "h4-1-12-6",
       "topic": "people",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "当地的菜很好吃。",
       "means": "The local food is very tasty.",
@@ -8223,6 +8240,7 @@
       "id": "h4-1-13-1",
       "topic": "talk",
       "concepts": [
+        "time-first",
         "negative-bu"
       ],
       "text": "当时我不在家。",
@@ -8300,8 +8318,8 @@
       "id": "h4-1-13-2",
       "topic": "talk",
       "concepts": [
-        "give-gei",
         "please-qing",
+        "give-gei",
         "measure-words"
       ],
       "text": "请给我一把刀。",
@@ -8387,7 +8405,7 @@
       "id": "h4-1-13-3",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "serial-verbs"
       ],
       "text": "导游带我们去公园。",
       "means": "The tour guide takes us to the park.",
@@ -8464,9 +8482,8 @@
       "id": "h4-1-13-4",
       "topic": "talk",
       "concepts": [
-        "shi",
-        "de",
-        "dou"
+        "dou",
+        "shi"
       ],
       "text": "他的房间到处都是书。",
       "means": "There are books everywhere in his room.",
@@ -8637,7 +8654,7 @@
       "id": "h4-1-13-6",
       "topic": "talk",
       "concepts": [
-        "shi",
+        "coverbs",
         "le"
       ],
       "text": "是我错了，我向你道歉。",
@@ -8739,7 +8756,8 @@
       "id": "h4-1-14-1",
       "topic": "time",
       "concepts": [
-        "dou"
+        "dou",
+        "place-zai"
       ],
       "text": "我们都住在地球上。",
       "means": "We all live on the Earth.",
@@ -8823,8 +8841,9 @@
       "id": "h4-1-14-2",
       "topic": "time",
       "concepts": [
-        "de",
-        "please-qing"
+        "please-qing",
+        "ba",
+        "place-zai"
       ],
       "text": "请把你的地址写在这儿。",
       "means": "Please write your address here.",
@@ -8921,7 +8940,8 @@
       "id": "h4-1-14-3",
       "topic": "time",
       "concepts": [
-        "le"
+        "le",
+        "adjectives"
       ],
       "text": "他考了第一，很得意。",
       "means": "He came first in the exam and is very pleased with himself.",
@@ -9005,7 +9025,7 @@
       "id": "h4-1-14-4",
       "topic": "time",
       "concepts": [
-        "svo"
+        "literary"
       ],
       "text": "我喜欢苹果、香蕉、西瓜等水果。",
       "means": "I like fruit such as apples, bananas, watermelon and so on.",
@@ -9098,8 +9118,8 @@
       "id": "h4-1-14-5",
       "topic": "time",
       "concepts": [
-        "le",
         "de",
+        "le",
         "measure-words"
       ],
       "text": "这个箱子的底坏了。",
@@ -9194,7 +9214,7 @@
       "topic": "time",
       "concepts": [
         "le",
-        "measure-words"
+        "frequency"
       ],
       "text": "我们做了一次调查。",
       "means": "We did a survey.",
@@ -9279,7 +9299,9 @@
       "id": "h4-1-15-1",
       "topic": "home",
       "concepts": [
-        "le"
+        "direction-comp",
+        "le",
+        "cong-dao"
       ],
       "text": "书从桌子上掉下来了。",
       "means": "The book fell off the table.",
@@ -9450,7 +9472,8 @@
       "id": "h4-1-15-3",
       "topic": "home",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这个动作很难。",
       "means": "This movement is hard.",
@@ -9527,7 +9550,8 @@
       "id": "h4-1-15-4",
       "topic": "home",
       "concepts": [
-        "le"
+        "le",
+        "serial-verbs"
       ],
       "text": "路上堵车，我迟到了。",
       "means": "There was a traffic jam on the road, so I was late.",
@@ -9612,7 +9636,7 @@
       "id": "h4-1-15-5",
       "topic": "home",
       "concepts": [
-        "svo"
+        "topic-comment"
       ],
       "text": "我肚子疼。",
       "means": "My stomach hurts.",
@@ -9751,7 +9775,7 @@
       "id": "h4-1-16-1",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "de-comp"
       ],
       "text": "你说得对。",
       "means": "You're right.",
@@ -9820,7 +9844,6 @@
       "id": "h4-1-16-2",
       "topic": "talk",
       "concepts": [
-        "de",
         "please-qing"
       ],
       "text": "请听下面的对话，然后回答问题。",
@@ -9922,7 +9945,7 @@
       "id": "h4-1-16-3",
       "topic": "talk",
       "concepts": [
-        "you",
+        "existential",
         "measure-words"
       ],
       "text": "学校对面有一家银行。",
@@ -10008,7 +10031,8 @@
       "id": "h4-1-16-4",
       "topic": "talk",
       "concepts": [
-        "le"
+        "le",
+        "measure-words"
       ],
       "text": "我们一起吃了一顿饭。",
       "means": "We had a meal together.",
@@ -10101,6 +10125,7 @@
       "id": "h4-1-16-5",
       "topic": "talk",
       "concepts": [
+        "double-object",
         "le"
       ],
       "text": "她送了我一朵花。",
@@ -10194,8 +10219,7 @@
       "id": "h4-1-17-1",
       "topic": "talk",
       "concepts": [
-        "shi",
-        "de",
+        "shi-de",
         "give-gei"
       ],
       "text": "这本书是给儿童看的。",
@@ -10297,6 +10321,7 @@
       "id": "h4-1-17-2",
       "topic": "talk",
       "concepts": [
+        "adjectives",
         "de"
       ],
       "text": "他很高，而他的哥哥很矮。",
@@ -10406,8 +10431,9 @@
       "id": "h4-1-17-3",
       "topic": "talk",
       "concepts": [
-        "give-gei",
-        "please-qing"
+        "please-qing",
+        "ba",
+        "give-gei"
       ],
       "text": "请把邮件发给我。",
       "means": "Please send the email to me.",
@@ -10493,7 +10519,8 @@
       "topic": "talk",
       "concepts": [
         "question-words",
-        "le"
+        "le",
+        "time-first"
       ],
       "text": "昨天发生了什么事？",
       "means": "What happened yesterday?",
@@ -10570,6 +10597,7 @@
       "id": "h4-1-17-5",
       "topic": "talk",
       "concepts": [
+        "de-comp",
         "measure-words"
       ],
       "text": "这个城市发展得很快。",
@@ -10736,7 +10764,7 @@
       "id": "h4-2-01-2",
       "topic": "work",
       "concepts": [
-        "svo"
+        "place-zai"
       ],
       "text": "她在公司做翻译。",
       "means": "She works as a translator at a company.",
@@ -10896,7 +10924,9 @@
       "id": "h4-2-01-4",
       "topic": "work",
       "concepts": [
-        "you"
+        "you",
+        "degree-adverbs",
+        "time-first"
       ],
       "text": "他最近有很多烦恼。",
       "means": "He has many worries lately.",
@@ -11315,7 +11345,9 @@
       "id": "h4-2-02-1",
       "topic": "free",
       "concepts": [
-        "dou"
+        "dou",
+        "de-comp",
+        "place-zai"
       ],
       "text": "他在很多方面都做得很好。",
       "means": "He does well in many respects.",
@@ -11423,6 +11455,7 @@
       "id": "h4-2-02-2",
       "topic": "free",
       "concepts": [
+        "result-comp",
         "le"
       ],
       "text": "你走错方向了。",
@@ -11500,6 +11533,7 @@
       "id": "h4-2-02-3",
       "topic": "free",
       "concepts": [
+        "time-first",
         "measure-words"
       ],
       "text": "我们明天去访问一家公司。",
@@ -11590,8 +11624,7 @@
       "id": "h4-2-02-4",
       "topic": "free",
       "concepts": [
-        "negative-bu",
-        "want"
+        "negative-imperative"
       ],
       "text": "你不要放弃。",
       "means": "Don't give up.",
@@ -11657,7 +11690,7 @@
       "id": "h4-2-02-5",
       "topic": "free",
       "concepts": [
-        "svo"
+        "time-first"
       ],
       "text": "我们下个月放暑假。",
       "means": "We start summer vacation next month.",
@@ -11731,8 +11764,7 @@
       "id": "h4-2-02-6",
       "topic": "free",
       "concepts": [
-        "le",
-        "de"
+        "le"
       ],
       "text": "三分之一的同学去旅游了。",
       "means": "A third of the classmates went traveling.",
@@ -11827,7 +11859,8 @@
       "id": "h4-2-03-1",
       "topic": "home",
       "concepts": [
-        "want"
+        "want",
+        "measure-words"
       ],
       "text": "我想买一份报纸。",
       "means": "I want to buy a newspaper.",
@@ -12427,6 +12460,7 @@
       "topic": "work",
       "concepts": [
         "please-qing",
+        "give-gei",
         "measure-words"
       ],
       "text": "请帮我复印这张纸。",
@@ -12516,7 +12550,8 @@
       "id": "h4-2-04-3",
       "topic": "work",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这个问题很复杂。",
       "means": "This problem is complicated.",
@@ -12755,6 +12790,7 @@
       "id": "h4-2-04-6",
       "topic": "work",
       "concepts": [
+        "causative",
         "measure-words"
       ],
       "text": "这个故事让我很感动。",
@@ -12914,7 +12950,8 @@
       "id": "h4-2-05-2",
       "topic": "feelings",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "他们的感情很好。",
       "means": "They are very close.",
@@ -13196,7 +13233,8 @@
       "id": "h4-2-05-6",
       "topic": "feelings",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "这里的冬天很干燥。",
       "means": "The winters here are very dry.",
@@ -13418,7 +13456,8 @@
       "id": "h4-2-06-2",
       "topic": "work",
       "concepts": [
-        "svo"
+        "topic-comment",
+        "adjectives"
       ],
       "text": "他个子很高。",
       "means": "He is tall.",
@@ -13483,9 +13522,9 @@
       "id": "h4-2-06-3",
       "topic": "work",
       "concepts": [
-        "negative-bu",
-        "de",
-        "dou"
+        "yiyang",
+        "dou",
+        "de"
       ],
       "text": "各个国家的菜都不一样。",
       "means": "Every country's food is different.",
@@ -13583,7 +13622,8 @@
       "id": "h4-2-06-4",
       "topic": "work",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这个工具很好用。",
       "means": "This tool is very easy to use.",
@@ -13662,7 +13702,8 @@
       "id": "h4-2-06-5",
       "topic": "work",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "他的工资很高。",
       "means": "His pay is high.",
@@ -13732,6 +13773,7 @@
       "id": "h4-2-06-6",
       "topic": "work",
       "concepts": [
+        "cong-dao",
         "you"
       ],
       "text": "从我家到学校有五公里。",
@@ -13830,8 +13872,8 @@
       "id": "h4-2-07-1",
       "topic": "feelings",
       "concepts": [
-        "de",
-        "you"
+        "you",
+        "de"
       ],
       "text": "我们有共同的爱好。",
       "means": "We have a shared hobby.",
@@ -13908,7 +13950,7 @@
       "id": "h4-2-07-2",
       "topic": "feelings",
       "concepts": [
-        "svo"
+        "serial-verbs"
       ],
       "text": "周末她喜欢去商店购物。",
       "means": "On weekends she likes to shop at the stores.",
@@ -14083,9 +14125,8 @@
       "id": "h4-2-07-4",
       "topic": "feelings",
       "concepts": [
-        "negative-bu",
-        "le",
-        "can"
+        "can",
+        "le"
       ],
       "text": "我估计他不会来了。",
       "means": "I reckon he won't come.",
@@ -14178,7 +14219,8 @@
       "id": "h4-2-07-5",
       "topic": "feelings",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "serial-verbs"
       ],
       "text": "他一个人住，觉得很孤单。",
       "means": "He lives alone and feels lonely.",
@@ -14273,6 +14315,7 @@
       "id": "h4-2-07-6",
       "topic": "feelings",
       "concepts": [
+        "causative",
         "de"
       ],
       "text": "老师的鼓励让我很高兴。",
@@ -14363,7 +14406,8 @@
       "id": "h4-2-08-1",
       "topic": "free",
       "concepts": [
-        "dou"
+        "dou",
+        "coverbs"
       ],
       "text": "大家都为他鼓掌。",
       "means": "Everyone applauded for him.",
@@ -14440,9 +14484,8 @@
       "id": "h4-2-08-2",
       "topic": "free",
       "concepts": [
-        "shi",
-        "negative-bu",
-        "de"
+        "shi-de",
+        "negative-bu"
       ],
       "text": "对不起，我不是故意的。",
       "means": "Sorry, I didn't do it on purpose.",
@@ -14611,7 +14654,9 @@
       "id": "h4-2-08-4",
       "topic": "free",
       "concepts": [
-        "please-qing"
+        "please-qing",
+        "ba",
+        "place-zai"
       ],
       "text": "请把地图挂在门上。",
       "means": "Please hang the map on the door.",
@@ -14705,7 +14750,7 @@
       "topic": "free",
       "concepts": [
         "shi",
-        "de"
+        "mei-every"
       ],
       "text": "学习的关键是每天练习。",
       "means": "The key to learning is to practice every day.",
@@ -14960,7 +15005,8 @@
       "id": "h4-2-09-2",
       "topic": "work",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "太阳的光很热。",
       "means": "The sunlight is hot.",
@@ -15033,7 +15079,7 @@
       "id": "h4-2-09-3",
       "topic": "work",
       "concepts": [
-        "svo"
+        "place-zai"
       ],
       "text": "我在车上听广播。",
       "means": "I listen to the radio in the car.",
@@ -15112,7 +15158,8 @@
       "id": "h4-2-09-4",
       "topic": "work",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这个广告很有意思。",
       "means": "This advertisement is interesting.",
@@ -15182,7 +15229,8 @@
       "id": "h4-2-09-5",
       "topic": "work",
       "concepts": [
-        "and-he"
+        "and-he",
+        "serial-verbs"
       ],
       "text": "周末我和朋友去逛商店。",
       "means": "On weekends I go strolling around the shops with friends.",
@@ -15272,7 +15320,7 @@
       "id": "h4-2-09-6",
       "topic": "work",
       "concepts": [
-        "negative-bu"
+        "modal-neng"
       ],
       "text": "学校规定不能带手机。",
       "means": "The school rules say you can't bring a phone.",
@@ -15533,7 +15581,7 @@
       "id": "h4-2-10-3",
       "topic": "travel",
       "concepts": [
-        "want"
+        "modal-should"
       ],
       "text": "过马路要小心。",
       "means": "Be careful crossing the road.",
@@ -15760,7 +15808,8 @@
       "id": "h4-2-10-6",
       "topic": "travel",
       "concepts": [
-        "you"
+        "you",
+        "existential"
       ],
       "text": "海洋里有很多鱼。",
       "means": "There are many fish in the ocean.",
@@ -15841,6 +15890,7 @@
       "id": "h4-2-11-1",
       "topic": "health",
       "concepts": [
+        "adjectives",
         "negative-bu"
       ],
       "text": "她很害羞，不太爱说话。",
@@ -15931,7 +15981,8 @@
       "id": "h4-2-11-2",
       "topic": "health",
       "concepts": [
-        "want"
+        "want",
+        "time-first"
       ],
       "text": "寒假我想去北京。",
       "means": "In the winter vacation I want to go to Beijing.",
@@ -16183,6 +16234,7 @@
       "id": "h4-2-11-5",
       "topic": "health",
       "concepts": [
+        "mei-every",
         "you"
       ],
       "text": "每天运动对身体有好处。",
@@ -16273,7 +16325,8 @@
       "id": "h4-2-11-6",
       "topic": "health",
       "concepts": [
-        "negative-bu"
+        "negative-bu",
+        "degree-adverbs"
       ],
       "text": "他好像不太高兴。",
       "means": "He doesn't seem very happy.",
@@ -16350,8 +16403,9 @@
       "id": "h4-2-12-1",
       "topic": "shopping",
       "concepts": [
-        "de",
-        "please-qing"
+        "please-qing",
+        "double-object",
+        "de"
       ],
       "text": "请告诉我你的手机号码。",
       "means": "Please tell me your phone number.",
@@ -16513,7 +16567,8 @@
       "id": "h4-2-12-3",
       "topic": "shopping",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这双鞋大小很合适。",
       "means": "The size of this pair of shoes is just right.",
@@ -16595,7 +16650,7 @@
       "id": "h4-2-12-4",
       "topic": "shopping",
       "concepts": [
-        "you",
+        "existential",
         "measure-words"
       ],
       "text": "盒子里有一块蛋糕。",
@@ -16831,7 +16886,9 @@
       "id": "h4-2-13-1",
       "topic": "people",
       "concepts": [
-        "le"
+        "le",
+        "direction-comp",
+        "time-first"
       ],
       "text": "后来他搬到北京去了。",
       "means": "Later he moved to Beijing.",
@@ -16923,7 +16980,8 @@
       "id": "h4-2-13-2",
       "topic": "people",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这本书很厚。",
       "means": "This book is thick.",
@@ -17063,7 +17121,7 @@
       "id": "h4-2-13-4",
       "topic": "people",
       "concepts": [
-        "svo"
+        "modal-should"
       ],
       "text": "同学们应该互相帮助。",
       "means": "Classmates should help each other.",
@@ -17205,8 +17263,8 @@
       "id": "h4-2-13-6",
       "topic": "people",
       "concepts": [
-        "negative-bu",
-        "measure-words"
+        "measure-words",
+        "negative-bu"
       ],
       "text": "我怀疑他不知道这件事。",
       "means": "I doubt he knows about this.",
@@ -17394,7 +17452,7 @@
       "id": "h4-2-14-2",
       "topic": "free",
       "concepts": [
-        "you",
+        "existential",
         "measure-words"
       ],
       "text": "明天学校有一个活动。",
@@ -17477,7 +17535,8 @@
       "id": "h4-2-14-3",
       "topic": "free",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这个孩子很活泼。",
       "means": "This child is lively.",
@@ -17548,7 +17607,8 @@
       "id": "h4-2-14-4",
       "topic": "free",
       "concepts": [
-        "you"
+        "you",
+        "existential"
       ],
       "text": "山上有火，快打电话！",
       "means": "There's a fire on the mountain; call quickly!",
@@ -17641,7 +17701,8 @@
       "id": "h4-2-14-5",
       "topic": "free",
       "concepts": [
-        "le"
+        "le",
+        "place-zai"
       ],
       "text": "她在比赛中获得了第一名。",
       "means": "She won first place in the competition.",
@@ -17742,7 +17803,8 @@
       "id": "h4-2-14-6",
       "topic": "free",
       "concepts": [
-        "svo"
+        "coverbs",
+        "adjectives"
       ],
       "text": "他对学习很积极。",
       "means": "He is positive about studying.",
@@ -17816,6 +17878,7 @@
       "id": "h4-2-15-1",
       "topic": "work",
       "concepts": [
+        "mei-every",
         "measure-words"
       ],
       "text": "我每天积累五个新词。",
@@ -17911,7 +17974,9 @@
       "id": "h4-2-15-2",
       "topic": "work",
       "concepts": [
-        "want"
+        "want",
+        "then",
+        "result-comp"
       ],
       "text": "学中文要先打好基础。",
       "means": "To learn Chinese you must first lay a good foundation.",
@@ -18004,7 +18069,7 @@
       "id": "h4-2-15-3",
       "topic": "work",
       "concepts": [
-        "svo"
+        "adjectives"
       ],
       "text": "他看见妈妈，很激动。",
       "means": "He saw his mom and was very excited.",
@@ -18147,8 +18212,7 @@
       "id": "h4-2-15-5",
       "topic": "work",
       "concepts": [
-        "want",
-        "ye"
+        "jishi-ye"
       ],
       "text": "即使下雨，我也要去。",
       "means": "Even if it rains, I'll go.",
@@ -18233,7 +18297,7 @@
       "id": "h4-2-15-6",
       "topic": "work",
       "concepts": [
-        "svo"
+        "degree-adverbs"
       ],
       "text": "今天极其冷。",
       "means": "Today is extremely cold.",
@@ -18294,7 +18358,8 @@
       "id": "h4-2-15-7",
       "topic": "work",
       "concepts": [
-        "please-qing"
+        "please-qing",
+        "place-zai"
       ],
       "text": "请大家八点在门口集合。",
       "means": "Everyone, please gather at the door at eight.",
@@ -18385,8 +18450,7 @@
       "topic": "work",
       "concepts": [
         "question-words",
-        "de",
-        "you"
+        "de"
       ],
       "text": "你的周末有什么计划？",
       "means": "What are your plans for the weekend?",
@@ -18625,8 +18689,8 @@
       "id": "h4-2-16-4",
       "topic": "work",
       "concepts": [
-        "le",
-        "suggestion-ba"
+        "suggestion-ba",
+        "le"
       ],
       "text": "既然你累了，就休息一下吧。",
       "means": "Since you're tired, take a rest.",
@@ -18792,8 +18856,8 @@
       "id": "h4-2-16-6",
       "topic": "work",
       "concepts": [
-        "want",
         "give-gei",
+        "want",
         "measure-words"
       ],
       "text": "我想给妈妈寄一张照片。",
@@ -18895,8 +18959,9 @@
       "id": "h4-2-16-7",
       "topic": "work",
       "concepts": [
-        "negative-bu",
-        "want"
+        "modal-should",
+        "modal-neng",
+        "serial-verbs"
       ],
       "text": "今天要加班，我不能回家吃饭。",
       "means": "I have to work overtime today and can't eat at home.",
@@ -19010,7 +19075,8 @@
       "id": "h4-3-01-1",
       "topic": "shopping",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这个家具很漂亮。",
       "means": "This piece of furniture is very pretty.",
@@ -19087,8 +19153,8 @@
       "id": "h4-3-01-2",
       "topic": "shopping",
       "concepts": [
-        "le",
-        "de"
+        "degree-adverbs",
+        "le"
       ],
       "text": "这里的价格太高了。",
       "means": "The prices here are too high.",
@@ -19364,6 +19430,7 @@
       "id": "h4-3-01-5",
       "topic": "shopping",
       "concepts": [
+        "ba",
         "le"
       ],
       "text": "他们把价格降低了。",
@@ -19521,8 +19588,7 @@
       "id": "h4-3-01-7",
       "topic": "shopping",
       "concepts": [
-        "negative-bu",
-        "want"
+        "negative-imperative"
       ],
       "text": "不要浪费水。",
       "means": "Don't waste water.",
@@ -19587,7 +19653,7 @@
       "id": "h4-3-02-1",
       "topic": "travel",
       "concepts": [
-        "you",
+        "existential",
         "measure-words"
       ],
       "text": "前面有一个加油站。",
@@ -19665,7 +19731,8 @@
       "id": "h4-3-02-2",
       "topic": "travel",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "这里的交通很方便。",
       "means": "The traffic here is very convenient.",
@@ -19746,8 +19813,8 @@
       "id": "h4-3-02-3",
       "topic": "travel",
       "concepts": [
-        "de",
-        "and-he"
+        "and-he",
+        "li-distance"
       ],
       "text": "学校和我家的距离很近。",
       "means": "The distance between the school and my home is short.",
@@ -19848,7 +19915,7 @@
       "id": "h4-3-02-4",
       "topic": "travel",
       "concepts": [
-        "svo"
+        "place-zai"
       ],
       "text": "垃圾桶在门旁边。",
       "means": "The trash can is beside the door.",
@@ -20085,8 +20152,7 @@
       "id": "h4-3-03-1",
       "topic": "time",
       "concepts": [
-        "le",
-        "want"
+        "yao-le"
       ],
       "text": "快点，我们要来不及了。",
       "means": "Hurry up, we're running out of time.",
@@ -20171,7 +20237,8 @@
       "id": "h4-3-03-2",
       "topic": "time",
       "concepts": [
-        "hai"
+        "hai",
+        "time-first"
       ],
       "text": "现在去还来得及。",
       "means": "If we go now, there's still time.",
@@ -20240,8 +20307,9 @@
       "id": "h4-3-03-3",
       "topic": "time",
       "concepts": [
-        "give-gei",
-        "please-qing"
+        "please-qing",
+        "ba",
+        "give-gei"
       ],
       "text": "请把作业交给老师。",
       "means": "Please hand your homework in to the teacher.",
@@ -20330,7 +20398,8 @@
       "id": "h4-3-03-4",
       "topic": "time",
       "concepts": [
-        "want"
+        "want",
+        "time-first"
       ],
       "text": "我想将来去中国工作。",
       "means": "In the future I want to work in China.",
@@ -20415,7 +20484,8 @@
       "id": "h4-3-03-5",
       "topic": "time",
       "concepts": [
-        "de"
+        "de",
+        "question-words"
       ],
       "text": "考试的结果怎么样？",
       "means": "How was the exam result?",
@@ -20484,6 +20554,7 @@
       "id": "h4-3-03-6",
       "topic": "time",
       "concepts": [
+        "yinwei-suoyi",
         "want"
       ],
       "text": "他想减肥，所以每天跑步。",
@@ -20577,7 +20648,7 @@
       "id": "h4-3-03-7",
       "topic": "time",
       "concepts": [
-        "want"
+        "modal-should"
       ],
       "text": "学中文要坚持。",
       "means": "Learning Chinese takes persistence.",
@@ -20646,7 +20717,8 @@
       "id": "h4-3-04-1",
       "topic": "feelings",
       "concepts": [
-        "svo"
+        "coverbs",
+        "adjectives"
       ],
       "text": "爸爸为我很骄傲。",
       "means": "Dad is very proud of me.",
@@ -20723,7 +20795,8 @@
       "id": "h4-3-04-2",
       "topic": "feelings",
       "concepts": [
-        "you"
+        "you",
+        "de-shihou"
       ],
       "text": "考试以前，我有点儿紧张。",
       "means": "Before the exam I'm a bit nervous.",
@@ -20804,7 +20877,8 @@
       "id": "h4-3-04-3",
       "topic": "feelings",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "degree-adverbs"
       ],
       "text": "这只小狗真可怜。",
       "means": "This little dog is so pitiful.",
@@ -20889,7 +20963,8 @@
       "id": "h4-3-04-4",
       "topic": "feelings",
       "concepts": [
-        "svo"
+        "topic-comment",
+        "adjectives"
       ],
       "text": "我头很疼，觉得很难受。",
       "means": "My head hurts and I feel awful.",
@@ -20983,8 +21058,8 @@
       "topic": "feelings",
       "concepts": [
         "negative-bu",
-        "le",
-        "want"
+        "want",
+        "degree-adverbs"
       ],
       "text": "他太懒了，不想做作业。",
       "means": "He's too lazy and doesn't want to do homework.",
@@ -21085,6 +21160,7 @@
       "id": "h4-3-04-6",
       "topic": "feelings",
       "concepts": [
+        "coverbs",
         "you"
       ],
       "text": "老师对学生很有耐心。",
@@ -21244,7 +21320,8 @@
       "id": "h4-3-05-1",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "serial-verbs",
+        "time-first"
       ],
       "text": "我们常常用中文交流。",
       "means": "We often communicate in Chinese.",
@@ -21320,8 +21397,8 @@
       "id": "h4-3-05-2",
       "topic": "talk",
       "concepts": [
-        "give-gei",
-        "please-qing"
+        "please-qing",
+        "give-gei"
       ],
       "text": "请你给我解释一下。",
       "means": "Please explain it to me.",
@@ -21578,7 +21655,8 @@
       "id": "h4-3-05-5",
       "topic": "talk",
       "concepts": [
-        "question-ma"
+        "causative",
+        "tag-question"
       ],
       "text": "让我考虑一下，好吗？",
       "means": "Let me think it over, okay?",
@@ -21671,8 +21749,8 @@
       "id": "h4-3-05-6",
       "topic": "talk",
       "concepts": [
+        "coverbs",
         "question-words",
-        "you",
         "measure-words"
       ],
       "text": "你对这件事有什么看法？",
@@ -21850,7 +21928,7 @@
       "id": "h4-3-06-1",
       "topic": "work",
       "concepts": [
-        "svo"
+        "place-zai"
       ],
       "text": "王教授在大学教经济。",
       "means": "Professor Wang teaches economics at the university.",
@@ -21935,7 +22013,8 @@
       "id": "h4-3-06-2",
       "topic": "work",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "好的教育很重要。",
       "means": "A good education is very important.",
@@ -22012,7 +22091,8 @@
       "id": "h4-3-06-3",
       "topic": "work",
       "concepts": [
-        "de"
+        "de",
+        "time-first"
       ],
       "text": "今年中国的经济很好。",
       "means": "China's economy is doing well this year.",
@@ -22183,8 +22263,8 @@
       "topic": "work",
       "concepts": [
         "shi",
-        "de",
-        "measure-words"
+        "measure-words",
+        "de"
       ],
       "text": "这是一次好的经历。",
       "means": "This was a good experience.",
@@ -22277,7 +22357,8 @@
       "id": "h4-3-06-6",
       "topic": "work",
       "concepts": [
-        "de"
+        "de",
+        "time-first"
       ],
       "text": "现在工作的竞争很大。",
       "means": "Competition for jobs is big now.",
@@ -22362,7 +22443,8 @@
       "id": "h4-3-06-7",
       "topic": "work",
       "concepts": [
-        "shi"
+        "shi",
+        "topic-comment"
       ],
       "text": "我姐姐是律师，工作很忙。",
       "means": "My older sister is a lawyer and her work is busy.",
@@ -22599,7 +22681,8 @@
       "id": "h4-3-07-3",
       "topic": "free",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "degree-adverbs"
       ],
       "text": "这个电影非常精彩。",
       "means": "This movie is really wonderful.",
@@ -22677,7 +22760,7 @@
       "topic": "free",
       "concepts": [
         "shi",
-        "de"
+        "negative-imperative"
       ],
       "text": "我是开玩笑的，你别生气。",
       "means": "I'm joking, don't be angry.",
@@ -22848,7 +22931,8 @@
       "id": "h4-3-07-6",
       "topic": "free",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这个地方很浪漫。",
       "means": "This place is very romantic.",
@@ -22925,7 +23009,8 @@
       "id": "h4-3-07-7",
       "topic": "free",
       "concepts": [
-        "svo"
+        "degree-adverbs",
+        "time-first"
       ],
       "text": "这些歌现在很流行。",
       "means": "These songs are very popular now.",
@@ -23006,7 +23091,8 @@
       "id": "h4-3-08-1",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "although",
+        "hai"
       ],
       "text": "尽管很累，他还是去上班。",
       "means": "Although tired, he still went to work.",
@@ -23098,8 +23184,8 @@
       "id": "h4-3-08-2",
       "topic": "talk",
       "concepts": [
-        "negative-mei",
-        "want"
+        "want",
+        "negative-mei"
       ],
       "text": "我想去，可是没时间。",
       "means": "I want to go, but I have no time.",
@@ -23184,6 +23270,7 @@
       "id": "h4-3-08-3",
       "topic": "talk",
       "concepts": [
+        "modal-neng",
         "negative-bu"
       ],
       "text": "今天不能去，真可惜。",
@@ -23269,7 +23356,8 @@
       "id": "h4-3-08-4",
       "topic": "talk",
       "concepts": [
-        "want"
+        "time-first",
+        "yao-le"
       ],
       "text": "明天恐怕要下雨。",
       "means": "I'm afraid it will rain tomorrow.",
@@ -23338,8 +23426,7 @@
       "id": "h4-3-08-5",
       "topic": "talk",
       "concepts": [
-        "le",
-        "de"
+        "le"
       ],
       "text": "他竟然忘了我的名字。",
       "means": "He actually forgot my name.",
@@ -23710,9 +23797,8 @@
       "id": "h4-3-09-3",
       "topic": "work",
       "concepts": [
-        "de",
-        "can",
-        "measure-words"
+        "time-first",
+        "duration"
       ],
       "text": "明天的会议会进行两个小时。",
       "means": "Tomorrow's meeting will go on for two hours.",
@@ -23813,7 +23899,6 @@
       "id": "h4-3-09-4",
       "topic": "work",
       "concepts": [
-        "want",
         "measure-words"
       ],
       "text": "学校要举办一次比赛。",
@@ -23899,9 +23984,9 @@
       "id": "h4-3-09-5",
       "topic": "work",
       "concepts": [
-        "and-he",
+        "please-qing",
         "give-gei",
-        "please-qing"
+        "serial-verbs"
       ],
       "text": "请给我打电话，和我联系。",
       "means": "Please call me and keep in touch.",
@@ -23999,8 +24084,8 @@
       "id": "h4-3-09-6",
       "topic": "work",
       "concepts": [
-        "shi",
         "question-words",
+        "shi",
         "de"
       ],
       "text": "你学中文的目的是什么？",
@@ -24094,7 +24179,7 @@
       "id": "h4-3-10-1",
       "topic": "home",
       "concepts": [
-        "svo"
+        "place-zai"
       ],
       "text": "警察在马路上。",
       "means": "The police officer is on the road.",
@@ -24162,7 +24247,7 @@
       "id": "h4-3-10-2",
       "topic": "home",
       "concepts": [
-        "svo"
+        "place-zai"
       ],
       "text": "镜子在房间里。",
       "means": "The mirror is in the room.",
@@ -24397,7 +24482,7 @@
       "id": "h4-3-10-5",
       "topic": "home",
       "concepts": [
-        "svo"
+        "degree-adverbs"
       ],
       "text": "他很喜欢科学。",
       "means": "He likes science very much.",
@@ -24465,8 +24550,8 @@
       "id": "h4-3-10-6",
       "topic": "home",
       "concepts": [
-        "de",
-        "please-qing"
+        "please-qing",
+        "double-object"
       ],
       "text": "请你告诉我你的密码。",
       "means": "Please tell me your password.",
@@ -24555,7 +24640,9 @@
       "id": "h4-3-11-1",
       "topic": "health",
       "concepts": [
-        "you"
+        "time-first",
+        "you",
+        "degree-adverbs"
       ],
       "text": "他今天很有精神。",
       "means": "He's full of energy today.",
@@ -24632,7 +24719,8 @@
       "id": "h4-3-11-2",
       "topic": "health",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "这里的空气很好。",
       "means": "The air here is very good.",
@@ -24713,7 +24801,8 @@
       "id": "h4-3-11-3",
       "topic": "health",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这个药很苦。",
       "means": "This medicine is very bitter.",
@@ -24790,7 +24879,8 @@
       "id": "h4-3-11-4",
       "topic": "health",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这条马路很宽。",
       "means": "This road is very wide.",
@@ -24867,7 +24957,9 @@
       "id": "h4-3-11-5",
       "topic": "health",
       "concepts": [
-        "svo"
+        "de-comp",
+        "time-first",
+        "degree-adverbs"
       ],
       "text": "我昨天睡得太晚，今天很困。",
       "means": "I slept too late yesterday and am sleepy today.",
@@ -25141,6 +25233,7 @@
       "id": "h4-3-12-1",
       "topic": "feelings",
       "concepts": [
+        "degree-adverbs",
         "le",
         "measure-words"
       ],
@@ -25227,7 +25320,8 @@
       "id": "h4-3-12-2",
       "topic": "feelings",
       "concepts": [
-        "svo"
+        "time-first",
+        "adjectives"
       ],
       "text": "今天天气很凉快。",
       "means": "The weather is nice and cool today.",
@@ -25295,7 +25389,8 @@
       "id": "h4-3-12-3",
       "topic": "feelings",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这个房间很亮。",
       "means": "This room is very bright.",
@@ -25372,7 +25467,8 @@
       "id": "h4-3-12-4",
       "topic": "feelings",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "他的房间很乱。",
       "means": "His room is very messy.",
@@ -25514,7 +25610,7 @@
       "id": "h4-3-12-6",
       "topic": "feelings",
       "concepts": [
-        "svo"
+        "adjectives"
       ],
       "text": "他做事很马虎。",
       "means": "He is careless in what he does.",
@@ -25905,7 +26001,8 @@
       "id": "h4-3-13-4",
       "topic": "people",
       "concepts": [
-        "svo"
+        "topic-comment",
+        "adjectives"
       ],
       "text": "他力气很大。",
       "means": "He is very strong.",
@@ -25973,7 +26070,7 @@
       "id": "h4-3-13-5",
       "topic": "people",
       "concepts": [
-        "svo"
+        "de-comp"
       ],
       "text": "你汉语说得真厉害。",
       "means": "Your Chinese is really impressive.",
@@ -26058,7 +26155,8 @@
       "id": "h4-3-13-6",
       "topic": "people",
       "concepts": [
-        "you"
+        "coverbs",
+        "degree-adverbs"
       ],
       "text": "他对人很有礼貌。",
       "means": "He is very polite to people.",
@@ -26143,7 +26241,8 @@
       "id": "h4-3-13-7",
       "topic": "people",
       "concepts": [
-        "shi"
+        "shi",
+        "adjectives"
       ],
       "text": "他们俩是好朋友。",
       "means": "The two of them are good friends.",
@@ -26297,8 +26396,7 @@
       "id": "h4-3-14-2",
       "topic": "work",
       "concepts": [
-        "le",
-        "measure-words"
+        "le"
       ],
       "text": "看了那个电影，她流泪了。",
       "means": "She shed tears after watching that movie.",
@@ -26399,7 +26497,7 @@
       "id": "h4-3-14-3",
       "topic": "work",
       "concepts": [
-        "de"
+        "de-comp"
       ],
       "text": "他的英语说得很流利。",
       "means": "He speaks English fluently.",
@@ -26492,7 +26590,8 @@
       "id": "h4-3-14-4",
       "topic": "work",
       "concepts": [
-        "svo"
+        "can",
+        "place-zai"
       ],
       "text": "你可以留在我家吃饭。",
       "means": "You can stay at my house for dinner.",
@@ -26593,7 +26692,8 @@
       "id": "h4-3-14-5",
       "topic": "work",
       "concepts": [
-        "want"
+        "want",
+        "serial-verbs"
       ],
       "text": "我哥哥想去英国留学。",
       "means": "My older brother wants to study abroad in England.",
@@ -26678,7 +26778,8 @@
       "id": "h4-3-14-6",
       "topic": "work",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这个城市很美丽。",
       "means": "This city is very beautiful.",
@@ -26755,6 +26856,7 @@
       "topic": "work",
       "concepts": [
         "le",
+        "time-first",
         "measure-words"
       ],
       "text": "我昨天做了一个梦。",
@@ -26848,7 +26950,8 @@
       "id": "h4-3-15-1",
       "topic": "people",
       "concepts": [
-        "you"
+        "you",
+        "degree-adverbs"
       ],
       "text": "中国有很多民族。",
       "means": "China has many ethnic groups.",
@@ -26999,7 +27102,8 @@
       "id": "h4-3-15-3",
       "topic": "people",
       "concepts": [
-        "you"
+        "existential",
+        "measure-words"
       ],
       "text": "门前有一棵大树。",
       "means": "There's a big tree in front of the door.",
@@ -27091,7 +27195,7 @@
       "id": "h4-3-15-4",
       "topic": "people",
       "concepts": [
-        "you",
+        "existential",
         "measure-words"
       ],
       "text": "动物园里有一只老虎。",
@@ -27177,7 +27281,7 @@
       "id": "h4-3-15-5",
       "topic": "people",
       "concepts": [
-        "question-ma",
+        "rhetorical",
         "negative-bu"
       ],
       "text": "你难道不知道吗？",
@@ -27255,6 +27359,7 @@
       "id": "h4-3-15-6",
       "topic": "people",
       "concepts": [
+        "rhetorical",
         "le"
       ],
       "text": "难道他已经走了？",
@@ -27447,8 +27552,9 @@
       "id": "h4-3-16-2",
       "topic": "shopping",
       "concepts": [
+        "give-gei",
         "le",
-        "give-gei"
+        "double-object"
       ],
       "text": "公司给了我们奖金。",
       "means": "The company gave us a bonus.",
@@ -27525,7 +27631,8 @@
       "id": "h4-3-16-3",
       "topic": "shopping",
       "concepts": [
-        "want"
+        "want",
+        "serial-verbs"
       ],
       "text": "我们要节约用水。",
       "means": "We should save water.",
@@ -27602,6 +27709,7 @@
       "id": "h4-3-16-4",
       "topic": "shopping",
       "concepts": [
+        "adjectives",
         "negative-bu"
       ],
       "text": "他很节约，不乱花钱。",
@@ -27696,8 +27804,8 @@
       "topic": "talk",
       "concepts": [
         "de",
-        "you",
-        "measure-words"
+        "measure-words",
+        "you"
       ],
       "text": "这本书的内容很有意思。",
       "means": "The content of this book is very interesting.",
@@ -27890,7 +27998,8 @@
       "id": "h4-4-01-3",
       "topic": "talk",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "他的工作能力很好。",
       "means": "His work ability is very good.",
@@ -27971,8 +28080,9 @@
       "id": "h4-4-01-4",
       "topic": "talk",
       "concepts": [
-        "de",
-        "please-qing"
+        "please-qing",
+        "place-zai",
+        "de"
       ],
       "text": "请在这里写你的年龄。",
       "means": "Please write your age here.",
@@ -28059,7 +28169,8 @@
       "id": "h4-4-01-5",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "place-zai",
+        "adjectives"
       ],
       "text": "爷爷奶奶住在农村，那里很漂亮。",
       "means": "Grandpa and Grandma live in the countryside, where it's very pretty.",
@@ -28160,8 +28271,9 @@
       "id": "h4-4-01-6",
       "topic": "talk",
       "concepts": [
+        "ba",
         "negative-bu",
-        "le"
+        "result-comp"
       ],
       "text": "我不小心把杯子弄坏了。",
       "means": "I carelessly broke the cup.",
@@ -28251,7 +28363,8 @@
       "id": "h4-4-01-7",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "time-first",
+        "adjectives"
       ],
       "text": "今天天气很暖和。",
       "means": "The weather is nice and warm today.",
@@ -28320,7 +28433,7 @@
       "id": "h4-4-02-1",
       "topic": "people",
       "concepts": [
-        "svo"
+        "serial-verbs"
       ],
       "text": "我偶尔去公园跑步。",
       "means": "I occasionally go jogging in the park.",
@@ -28397,6 +28510,7 @@
       "topic": "people",
       "concepts": [
         "please-qing",
+        "ba",
         "measure-words"
       ],
       "text": "请把这三个词语排列好。",
@@ -28488,7 +28602,7 @@
       "topic": "people",
       "concepts": [
         "question-words",
-        "negative-bu",
+        "a-not-a",
         "measure-words"
       ],
       "text": "你怎么判断这个句子对不对？",
@@ -28595,7 +28709,9 @@
       "id": "h4-4-02-4",
       "topic": "people",
       "concepts": [
-        "want"
+        "time-first",
+        "want",
+        "serial-verbs"
       ],
       "text": "周末我要陪奶奶去医院。",
       "means": "This weekend I'm going to accompany Grandma to the hospital.",
@@ -28688,8 +28804,9 @@
       "id": "h4-4-02-5",
       "topic": "people",
       "concepts": [
-        "negative-mei",
-        "le"
+        "yinwei-suoyi",
+        "le",
+        "negative-mei"
       ],
       "text": "老师批评了他，因为他没做作业。",
       "means": "The teacher criticized him because he didn't do his homework.",
@@ -28798,7 +28915,8 @@
       "id": "h4-4-02-6",
       "topic": "people",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "我的皮肤很白。",
       "means": "My skin is very fair.",
@@ -28871,8 +28989,9 @@
       "id": "h4-4-02-7",
       "topic": "people",
       "concepts": [
-        "negative-bu",
-        "de"
+        "de",
+        "adjectives",
+        "negative-bu"
       ],
       "text": "他的脾气不好，常常生气。",
       "means": "He has a bad temper and often gets angry.",
@@ -28962,7 +29081,8 @@
       "id": "h4-4-03-1",
       "topic": "free",
       "concepts": [
-        "svo"
+        "mei-every",
+        "measure-words"
       ],
       "text": "他每天读一篇故事。",
       "means": "He reads a story every day.",
@@ -29055,7 +29175,8 @@
       "id": "h4-4-03-2",
       "topic": "free",
       "concepts": [
-        "le"
+        "le",
+        "adjectives"
       ],
       "text": "他骗了我，我很生气。",
       "means": "He cheated me, and I'm very angry.",
@@ -29215,7 +29336,7 @@
       "id": "h4-4-03-4",
       "topic": "free",
       "concepts": [
-        "svo"
+        "time-first"
       ],
       "text": "平时我七点起床。",
       "means": "Usually I get up at seven.",
@@ -29292,7 +29413,7 @@
       "id": "h4-4-03-5",
       "topic": "free",
       "concepts": [
-        "you",
+        "existential",
         "measure-words"
       ],
       "text": "桌子上有一个瓶子。",
@@ -29376,8 +29497,8 @@
       "topic": "free",
       "concepts": [
         "le",
-        "de",
-        "want"
+        "want",
+        "de"
       ],
       "text": "这双鞋破了，我要买新的。",
       "means": "These shoes are worn out, so I need to buy new ones.",
@@ -29494,7 +29615,8 @@
       "id": "h4-4-03-7",
       "topic": "free",
       "concepts": [
-        "svo"
+        "serial-verbs",
+        "adjectives"
       ],
       "text": "在中国，骑自行车上班很普遍。",
       "means": "In China, riding a bike to work is common.",
@@ -29586,9 +29708,9 @@
       "id": "h4-4-04-1",
       "topic": "travel",
       "concepts": [
-        "shi",
-        "le",
-        "de"
+        "literary",
+        "measure-words",
+        "shi"
       ],
       "text": "我买了五个苹果，其中两个是红的。",
       "means": "I bought five apples, and two of them are red.",
@@ -29716,8 +29838,7 @@
       "topic": "travel",
       "concepts": [
         "de",
-        "ye",
-        "measure-words"
+        "ye"
       ],
       "text": "这家饭店的菜很好吃，其次也很便宜。",
       "means": "This restaurant's food is delicious, and secondly it's cheap too.",
@@ -29839,7 +29960,7 @@
       "id": "h4-4-04-3",
       "topic": "travel",
       "concepts": [
-        "svo"
+        "time-first"
       ],
       "text": "飞机八点起飞。",
       "means": "The plane takes off at eight.",
@@ -29908,8 +30029,8 @@
       "id": "h4-4-04-4",
       "topic": "travel",
       "concepts": [
-        "le",
-        "want"
+        "yao-le",
+        "serial-verbs"
       ],
       "text": "你快起来，要迟到了。",
       "means": "Get up quickly, you're going to be late.",
@@ -29992,6 +30113,7 @@
       "topic": "travel",
       "concepts": [
         "negative-bu",
+        "degree-adverbs",
         "de"
       ],
       "text": "这里的气候很好，夏天不太热。",
@@ -30101,7 +30223,8 @@
       "id": "h4-4-04-6",
       "topic": "travel",
       "concepts": [
-        "svo"
+        "negative-imperative",
+        "time-first"
       ],
       "text": "明天千万别迟到。",
       "means": "Whatever you do, don't be late tomorrow.",
@@ -30169,8 +30292,8 @@
       "id": "h4-4-04-7",
       "topic": "travel",
       "concepts": [
-        "negative-bu",
         "negative-mei",
+        "modal-neng",
         "measure-words"
       ],
       "text": "没有签证，你不能去那个国家。",
@@ -30277,7 +30400,7 @@
       "id": "h4-4-05-1",
       "topic": "home",
       "concepts": [
-        "you",
+        "existential",
         "measure-words"
       ],
       "text": "墙上有一张照片。",
@@ -30363,7 +30486,8 @@
       "id": "h4-4-05-2",
       "topic": "home",
       "concepts": [
-        "you"
+        "you",
+        "serial-verbs"
       ],
       "text": "有人在敲门，你去看一下。",
       "means": "Someone is knocking at the door; go and take a look.",
@@ -30466,6 +30590,7 @@
       "id": "h4-4-05-3",
       "topic": "home",
       "concepts": [
+        "jiu-cai",
         "le",
         "measure-words"
       ],
@@ -30578,7 +30703,8 @@
       "id": "h4-4-05-4",
       "topic": "home",
       "concepts": [
-        "de"
+        "de",
+        "degree-adverbs"
       ],
       "text": "我的女儿很爱吃巧克力。",
       "means": "My daughter loves eating chocolate.",
@@ -30668,7 +30794,7 @@
       "id": "h4-4-05-5",
       "topic": "home",
       "concepts": [
-        "de"
+        "de-shihou"
       ],
       "text": "春节的时候，我们去看亲戚。",
       "means": "At Spring Festival we visit relatives.",
@@ -30757,7 +30883,9 @@
       "id": "h4-4-05-6",
       "topic": "home",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives",
+        "modal-neng"
       ],
       "text": "这个包很轻，我自己可以拿。",
       "means": "This bag is very light; I can carry it myself.",
@@ -30862,7 +30990,8 @@
       "id": "h4-4-05-7",
       "topic": "home",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "今天的工作很轻松。",
       "means": "Today's work is very easy.",
@@ -31014,7 +31143,8 @@
       "topic": "work",
       "concepts": [
         "le",
-        "want"
+        "want",
+        "coverbs"
       ],
       "text": "我生病了，想向老师请假。",
       "means": "I'm sick and want to ask the teacher for leave.",
@@ -31106,9 +31236,7 @@
       "id": "h4-4-06-3",
       "topic": "work",
       "concepts": [
-        "question-words",
-        "want",
-        "dou"
+        "wh-indefinite"
       ],
       "text": "今天我请客，大家想吃什么都可以。",
       "means": "I'm treating today; everyone can eat whatever they like.",
@@ -31217,7 +31345,8 @@
       "id": "h4-4-06-4",
       "topic": "work",
       "concepts": [
-        "svo"
+        "time-first",
+        "adjectives"
       ],
       "text": "以前他家很穷。",
       "means": "His family used to be very poor.",
@@ -31295,8 +31424,8 @@
       "topic": "work",
       "concepts": [
         "question-words",
-        "you",
-        "measure-words"
+        "measure-words",
+        "you"
       ],
       "text": "这两个词语有什么区别？",
       "means": "What's the difference between these two words?",
@@ -31386,7 +31515,7 @@
       "id": "h4-4-06-6",
       "topic": "work",
       "concepts": [
-        "svo"
+        "serial-verbs"
       ],
       "text": "我去银行取钱。",
       "means": "I'm going to the bank to withdraw money.",
@@ -31463,9 +31592,9 @@
       "id": "h4-4-06-7",
       "topic": "work",
       "concepts": [
-        "le",
-        "de",
-        "dou"
+        "ba",
+        "dou",
+        "le"
       ],
       "text": "他把全部的钱都花完了。",
       "means": "He spent all of his money.",
@@ -31569,9 +31698,9 @@
       "id": "h4-4-07-1",
       "topic": "feelings",
       "concepts": [
-        "you",
+        "mei-every",
         "dou",
-        "measure-words"
+        "you"
       ],
       "text": "每个人都有缺点。",
       "means": "Everyone has faults.",
@@ -31741,7 +31870,8 @@
       "topic": "feelings",
       "concepts": [
         "negative-bu",
-        "want"
+        "want",
+        "adjectives"
       ],
       "text": "他很累，却不想休息。",
       "means": "He's very tired, yet doesn't want to rest.",
@@ -31834,7 +31964,8 @@
       "id": "h4-4-07-4",
       "topic": "feelings",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这个地方确实很漂亮。",
       "means": "This place is indeed very beautiful.",
@@ -31916,7 +32047,8 @@
       "id": "h4-4-07-5",
       "topic": "feelings",
       "concepts": [
-        "svo"
+        "measure-words",
+        "place-zai"
       ],
       "text": "一群孩子在公园玩。",
       "means": "A group of children are playing in the park.",
@@ -32000,8 +32132,8 @@
       "id": "h4-4-07-6",
       "topic": "feelings",
       "concepts": [
-        "negative-mei",
-        "want"
+        "want",
+        "negative-mei"
       ],
       "text": "我想去，然而没有时间。",
       "means": "I want to go; however, I have no time.",
@@ -32085,6 +32217,8 @@
       "id": "h4-4-07-7",
       "topic": "feelings",
       "concepts": [
+        "time-first",
+        "adjectives",
         "measure-words"
       ],
       "text": "晚上，这个公园里很热闹。",
@@ -32175,6 +32309,7 @@
       "id": "h4-4-08-1",
       "topic": "work",
       "concepts": [
+        "place-zai",
         "want"
       ],
       "text": "在中国，要用人民币。",
@@ -32252,7 +32387,8 @@
       "id": "h4-4-08-2",
       "topic": "work",
       "concepts": [
-        "negative-mei"
+        "negative-mei",
+        "you"
       ],
       "text": "我没有任何问题。",
       "means": "I don't have any questions.",
@@ -32320,6 +32456,7 @@
       "id": "h4-4-08-3",
       "topic": "work",
       "concepts": [
+        "double-object",
         "give-gei",
         "measure-words"
       ],
@@ -32403,8 +32540,8 @@
       "id": "h4-4-08-4",
       "topic": "work",
       "concepts": [
-        "le",
         "please-qing",
+        "ba",
         "measure-words"
       ],
       "text": "请把这个旧杯子扔了。",
@@ -32492,7 +32629,9 @@
       "id": "h4-4-08-5",
       "topic": "work",
       "concepts": [
-        "le"
+        "le",
+        "time-first",
+        "progressive-zai"
       ],
       "text": "已经十点了，他仍然在工作。",
       "means": "It's already ten o'clock and he is still working.",
@@ -32587,7 +32726,8 @@
       "id": "h4-4-08-6",
       "topic": "work",
       "concepts": [
-        "svo"
+        "mei-every",
+        "time-first"
       ],
       "text": "我每天晚上写日记。",
       "means": "I write in my diary every evening.",
@@ -32668,9 +32808,9 @@
       "id": "h4-4-08-7",
       "topic": "work",
       "concepts": [
+        "please-qing",
         "question-words",
-        "de",
-        "please-qing"
+        "place-zai"
       ],
       "text": "请问，公园的入口在哪儿？",
       "means": "Excuse me, where is the park entrance?",
@@ -32760,7 +32900,8 @@
       "id": "h4-4-09-1",
       "topic": "free",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这个面包很软。",
       "means": "This bread is very soft.",
@@ -32834,7 +32975,8 @@
       "id": "h4-4-09-2",
       "topic": "free",
       "concepts": [
-        "svo"
+        "serial-verbs",
+        "time-first"
       ],
       "text": "我们吃完饭以后，常常去公园散步。",
       "means": "After we eat, we often go for a walk in the park.",
@@ -32937,7 +33079,7 @@
       "id": "h4-4-09-3",
       "topic": "free",
       "concepts": [
-        "you",
+        "existential",
         "measure-words"
       ],
       "text": "这个森林里有很多鸟。",
@@ -33036,7 +33178,8 @@
       "id": "h4-4-09-4",
       "topic": "free",
       "concepts": [
-        "de"
+        "de",
+        "dou"
       ],
       "text": "我家的沙发又大又软。",
       "means": "The sofa in our home is big and soft.",
@@ -33137,9 +33280,9 @@
       "id": "h4-4-09-5",
       "topic": "free",
       "concepts": [
-        "le",
-        "de",
-        "want"
+        "yao-le",
+        "adjectives",
+        "de"
       ],
       "text": "她的朋友要走了，她很伤心。",
       "means": "Her friend is leaving, and she is very sad.",
@@ -33242,7 +33385,7 @@
       "topic": "free",
       "concepts": [
         "suggestion-ba",
-        "measure-words"
+        "reduplication"
       ],
       "text": "这个问题，我们商量一下吧。",
       "means": "Let's talk this over.",
@@ -33331,7 +33474,8 @@
       "id": "h4-4-09-7",
       "topic": "free",
       "concepts": [
-        "please-qing"
+        "please-qing",
+        "degree-adverbs"
       ],
       "text": "请稍微说慢一点。",
       "means": "Please speak a little slower.",
@@ -33408,7 +33552,8 @@
       "id": "h4-4-10-1",
       "topic": "talk",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "现在的社会变化很快。",
       "means": "Society is changing fast these days.",
@@ -33493,9 +33638,9 @@
       "id": "h4-4-10-2",
       "topic": "talk",
       "concepts": [
-        "de",
         "want",
-        "measure-words"
+        "measure-words",
+        "de"
       ],
       "text": "我想申请一个新的护照。",
       "means": "I want to apply for a new passport.",
@@ -33590,9 +33735,9 @@
       "id": "h4-4-10-3",
       "topic": "talk",
       "concepts": [
-        "negative-bu",
-        "want",
-        "measure-words"
+        "negative-imperative",
+        "measure-words",
+        "adjectives"
       ],
       "text": "这条河很深，不要游泳。",
       "means": "This river is deep; don't swim.",
@@ -33687,7 +33832,8 @@
       "id": "h4-4-10-4",
       "topic": "talk",
       "concepts": [
-        "negative-mei"
+        "negative-mei",
+        "adjectives"
       ],
       "text": "他很忙，甚至没有时间吃饭。",
       "means": "He's busy, even having no time to eat.",
@@ -33780,7 +33926,8 @@
       "id": "h4-4-10-5",
       "topic": "talk",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "在北京的生活很方便。",
       "means": "Life in Beijing is very convenient.",
@@ -33865,7 +34012,7 @@
       "id": "h4-4-10-6",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "adjectives"
       ],
       "text": "生命很重要。",
       "means": "Life is very important.",
@@ -33926,7 +34073,7 @@
       "id": "h4-4-10-7",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "can"
       ],
       "text": "坐地铁可以省很多时间。",
       "means": "Taking the subway can save a lot of time.",
@@ -34118,8 +34265,8 @@
       "id": "h4-4-11-2",
       "topic": "feelings",
       "concepts": [
-        "negative-bu",
         "le",
+        "negative-bu",
         "measure-words"
       ],
       "text": "这次比赛他失败了，但是他不难过。",
@@ -34234,7 +34381,8 @@
       "id": "h4-4-11-3",
       "topic": "feelings",
       "concepts": [
-        "negative-mei"
+        "negative-mei",
+        "adjectives"
       ],
       "text": "朋友没有来，我很失望。",
       "means": "My friend didn't come, and I'm very disappointed.",
@@ -34318,8 +34466,8 @@
       "id": "h4-4-11-4",
       "topic": "feelings",
       "concepts": [
-        "question-words",
-        "please-qing"
+        "please-qing",
+        "question-words"
       ],
       "text": "师傅，请问去机场怎么走？",
       "means": "Driver, excuse me, how do I get to the airport?",
@@ -34409,7 +34557,8 @@
       "id": "h4-4-11-5",
       "topic": "feelings",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "你看，那只狮子很大。",
       "means": "Look, that lion is very big.",
@@ -34502,7 +34651,8 @@
       "id": "h4-4-11-6",
       "topic": "feelings",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "这里的天气很湿润。",
       "means": "The weather here is very moist.",
@@ -34579,6 +34729,7 @@
       "id": "h4-4-11-7",
       "topic": "feelings",
       "concepts": [
+        "degree-adverbs",
         "measure-words"
       ],
       "text": "我十分喜欢这个城市。",
@@ -34660,9 +34811,9 @@
       "id": "h4-4-12-1",
       "topic": "shopping",
       "concepts": [
+        "yiyang",
         "negative-bu",
-        "de",
-        "and-he"
+        "de"
       ],
       "text": "他说的和实际情况不一样。",
       "means": "What he said is different from the real situation.",
@@ -34763,7 +34914,9 @@
       "id": "h4-4-12-2",
       "topic": "shopping",
       "concepts": [
-        "le"
+        "degree-adverbs",
+        "le",
+        "time-first"
       ],
       "text": "今天实在太冷了。",
       "means": "It's really too cold today.",
@@ -34927,7 +35080,8 @@
       "id": "h4-4-12-4",
       "topic": "shopping",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这个手机很容易使用。",
       "means": "This phone is very easy to use.",
@@ -35091,7 +35245,7 @@
       "id": "h4-4-12-6",
       "topic": "shopping",
       "concepts": [
-        "svo"
+        "serial-verbs"
       ],
       "text": "我常常去市场买菜。",
       "means": "I often go to the market to buy vegetables.",
@@ -35176,6 +35330,7 @@
       "id": "h4-4-13-1",
       "topic": "shopping",
       "concepts": [
+        "modal-neng",
         "question-ma",
         "measure-words"
       ],
@@ -35278,7 +35433,8 @@
       "id": "h4-4-13-2",
       "topic": "shopping",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这双鞋很适合你。",
       "means": "This pair of shoes suits you well.",
@@ -35363,7 +35519,8 @@
       "id": "h4-4-13-3",
       "topic": "shopping",
       "concepts": [
-        "le"
+        "le",
+        "jiu-cai"
       ],
       "text": "他很快就适应了新学校。",
       "means": "He quickly adapted to the new school.",
@@ -35461,7 +35618,8 @@
       "topic": "shopping",
       "concepts": [
         "le",
-        "de"
+        "de",
+        "time-first"
       ],
       "text": "我昨天收到了朋友的礼物。",
       "means": "Yesterday I received a gift from a friend.",
@@ -35562,8 +35720,8 @@
       "id": "h4-4-13-5",
       "topic": "shopping",
       "concepts": [
-        "negative-bu",
-        "de"
+        "de",
+        "negative-bu"
       ],
       "text": "他的收入不高。",
       "means": "His income isn't high.",
@@ -35637,8 +35795,7 @@
       "id": "h4-4-13-6",
       "topic": "shopping",
       "concepts": [
-        "le",
-        "want"
+        "yao-le"
       ],
       "text": "客人要来了，快收拾房间。",
       "means": "Guests are coming; quickly tidy up the room.",
@@ -35806,7 +35963,8 @@
       "id": "h4-4-14-2",
       "topic": "talk",
       "concepts": [
-        "please-qing"
+        "please-qing",
+        "ba"
       ],
       "text": "首先，请大家把书打开。",
       "means": "First of all, everyone please open your books.",
@@ -35889,6 +36047,7 @@
       "id": "h4-4-14-3",
       "topic": "talk",
       "concepts": [
+        "potential-comp",
         "le"
       ],
       "text": "这里太热了，我受不了了。",
@@ -35979,8 +36138,9 @@
       "id": "h4-4-14-4",
       "topic": "talk",
       "concepts": [
-        "de",
-        "measure-words"
+        "bei",
+        "measure-words",
+        "de"
       ],
       "text": "这个老师受到学生的欢迎。",
       "means": "This teacher is welcomed by the students.",
@@ -36070,7 +36230,8 @@
       "id": "h4-4-14-5",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "coverbs",
+        "degree-adverbs"
       ],
       "text": "售货员对我很热情。",
       "means": "The salesperson was very friendly to me.",
@@ -36233,7 +36394,9 @@
       "id": "h4-4-15-1",
       "topic": "people",
       "concepts": [
-        "measure-words"
+        "coverbs",
+        "measure-words",
+        "degree-adverbs"
       ],
       "text": "我对这个城市很熟悉。",
       "means": "I'm very familiar with this city.",
@@ -36324,7 +36487,7 @@
       "topic": "people",
       "concepts": [
         "de",
-        "measure-words"
+        "adjectives"
       ],
       "text": "这家商店的苹果数量很多。",
       "means": "The quantity of apples in this shop is large.",
@@ -36422,8 +36585,9 @@
       "id": "h4-4-15-3",
       "topic": "people",
       "concepts": [
-        "de",
-        "please-qing"
+        "please-qing",
+        "ba",
+        "place-zai"
       ],
       "text": "请把电话的数字写在这里。",
       "means": "Please write the phone number here.",
@@ -36519,7 +36683,7 @@
       "id": "h4-4-15-4",
       "topic": "people",
       "concepts": [
-        "svo"
+        "de-comp"
       ],
       "text": "他长得很帅。",
       "means": "He is very handsome.",
@@ -36595,7 +36759,8 @@
       "id": "h4-4-15-5",
       "topic": "people",
       "concepts": [
-        "de"
+        "de-shihou",
+        "serial-verbs"
       ],
       "text": "你去超市的时候，顺便买一些水。",
       "means": "When you go to the supermarket, buy some water on the way.",
@@ -36705,6 +36870,7 @@
       "id": "h4-4-15-6",
       "topic": "people",
       "concepts": [
+        "degree-adverbs",
         "le",
         "measure-words"
       ],
@@ -36784,7 +36950,7 @@
       "id": "h4-5-01-1",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "adjectives"
       ],
       "text": "工作很顺利。",
       "means": "Work is going smoothly.",
@@ -36914,8 +37080,8 @@
       "id": "h4-5-01-3",
       "topic": "talk",
       "concepts": [
-        "le",
-        "give-gei"
+        "give-gei",
+        "le"
       ],
       "text": "老师给我们说明了一下。",
       "means": "The teacher explained it to us.",
@@ -37000,6 +37166,7 @@
       "topic": "talk",
       "concepts": [
         "de",
+        "adjectives",
         "measure-words"
       ],
       "text": "这辆车的速度很快。",
@@ -37093,7 +37260,7 @@
       "id": "h4-5-01-5",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "wh-indefinite"
       ],
       "text": "你随便坐。",
       "means": "Sit wherever you like.",
@@ -37153,7 +37320,7 @@
       "id": "h4-5-01-6",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "yue"
       ],
       "text": "随着天气变冷，人越来越少。",
       "means": "As the weather turns cold, there are fewer and fewer people.",
@@ -37479,7 +37646,8 @@
       "id": "h4-5-02-4",
       "topic": "work",
       "concepts": [
-        "you"
+        "you",
+        "time-first"
       ],
       "text": "今天晚上有演出。",
       "means": "There is a performance tonight.",
@@ -37547,7 +37715,7 @@
       "id": "h4-5-02-5",
       "topic": "work",
       "concepts": [
-        "svo"
+        "place-zai"
       ],
       "text": "中国在亚洲。",
       "means": "China is in Asia.",
@@ -37608,7 +37776,8 @@
       "id": "h4-5-02-6",
       "topic": "work",
       "concepts": [
-        "de"
+        "de",
+        "degree-adverbs"
       ],
       "text": "爷爷很爱他的孙子。",
       "means": "Grandpa loves his grandson very much.",
@@ -37690,9 +37859,9 @@
       "id": "h4-5-03-1",
       "topic": "food",
       "concepts": [
+        "degree-adverbs",
         "le",
-        "de",
-        "measure-words"
+        "de"
       ],
       "text": "这个菜太咸了，放的盐太多了。",
       "means": "This dish is too salty; too much salt was put in.",
@@ -37816,7 +37985,8 @@
       "id": "h4-5-03-2",
       "topic": "food",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这个苹果很酸。",
       "means": "This apple is very sour.",
@@ -37892,7 +38062,8 @@
       "id": "h4-5-03-3",
       "topic": "food",
       "concepts": [
-        "svo"
+        "final-particles",
+        "adjectives"
       ],
       "text": "厨房里好香啊！",
       "means": "The kitchen smells so good!",
@@ -38039,8 +38210,8 @@
       "topic": "food",
       "concepts": [
         "negative-mei",
-        "le",
-        "dou"
+        "dou",
+        "le"
       ],
       "text": "花没有水，都死了。",
       "means": "The flowers had no water and all died.",
@@ -38122,8 +38293,9 @@
       "id": "h4-5-03-6",
       "topic": "food",
       "concepts": [
-        "give-gei",
-        "please-qing"
+        "please-qing",
+        "ba",
+        "give-gei"
       ],
       "text": "请把盐给我。",
       "means": "Please pass me the salt.",
@@ -38196,6 +38368,7 @@
       "id": "h4-5-04-1",
       "topic": "home",
       "concepts": [
+        "place-zai",
         "de"
       ],
       "text": "我的钥匙在桌子上。",
@@ -38278,9 +38451,9 @@
       "id": "h4-5-04-2",
       "topic": "home",
       "concepts": [
-        "give-gei",
         "please-qing",
-        "measure-words"
+        "give-gei",
+        "double-object"
       ],
       "text": "请给我一个塑料袋。",
       "means": "Please give me a plastic bag.",
@@ -38535,8 +38708,9 @@
       "id": "h4-5-04-5",
       "topic": "home",
       "concepts": [
-        "le",
-        "suggestion-ba"
+        "result-comp",
+        "suggestion-ba",
+        "serial-verbs"
       ],
       "text": "牙膏用完了，我们去买吧。",
       "means": "The toothpaste is used up; let's go buy some.",
@@ -38633,6 +38807,7 @@
       "id": "h4-5-04-6",
       "topic": "home",
       "concepts": [
+        "modal-neng",
         "question-ma"
       ],
       "text": "你可以用信用卡吗？",
@@ -38785,9 +38960,9 @@
       "id": "h4-5-05-2",
       "topic": "talk",
       "concepts": [
-        "le",
+        "dou",
         "de",
-        "dou"
+        "le"
       ],
       "text": "所有的人都来了。",
       "means": "All the people have come.",
@@ -38869,6 +39044,7 @@
       "id": "h4-5-05-3",
       "topic": "talk",
       "concepts": [
+        "existential",
         "you",
         "measure-words"
       ],
@@ -38955,6 +39131,7 @@
       "id": "h4-5-05-4",
       "topic": "talk",
       "concepts": [
+        "modal-neng",
         "question-ma"
       ],
       "text": "你能帮我抬一下桌子吗？",
@@ -39135,7 +39312,8 @@
       "id": "h4-5-05-6",
       "topic": "talk",
       "concepts": [
-        "please-qing"
+        "please-qing",
+        "serial-verbs"
       ],
       "text": "进门请脱鞋。",
       "means": "Please take off your shoes when entering.",
@@ -39212,7 +39390,8 @@
       "id": "h4-5-06-1",
       "topic": "talk",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "他的态度很好。",
       "means": "His attitude is very good.",
@@ -39376,7 +39555,8 @@
       "id": "h4-5-06-3",
       "topic": "talk",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "妈妈做的汤很好喝。",
       "means": "The soup Mom makes is very tasty.",
@@ -39465,8 +39645,9 @@
       "id": "h4-5-06-4",
       "topic": "talk",
       "concepts": [
-        "le",
-        "want"
+        "want",
+        "place-zai",
+        "le"
       ],
       "text": "我累了，想躺在床上。",
       "means": "I'm tired and want to lie in bed.",
@@ -39564,7 +39745,8 @@
       "id": "h4-5-06-5",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "guo",
+        "frequency"
       ],
       "text": "我去过北京三趟。",
       "means": "I've been to Beijing three times.",
@@ -39649,6 +39831,7 @@
       "id": "h4-5-06-6",
       "topic": "talk",
       "concepts": [
+        "progressive-zai",
         "measure-words"
       ],
       "text": "我们在讨论这个问题。",
@@ -39982,7 +40165,8 @@
       "id": "h4-5-07-4",
       "topic": "talk",
       "concepts": [
-        "please-qing"
+        "please-qing",
+        "time-first"
       ],
       "text": "请提前一天告诉我。",
       "means": "Please tell me a day in advance.",
@@ -40067,7 +40251,8 @@
       "id": "h4-5-07-5",
       "topic": "talk",
       "concepts": [
-        "please-qing"
+        "please-qing",
+        "causative"
       ],
       "text": "请提醒我带钥匙。",
       "means": "Please remind me to bring my key.",
@@ -40214,7 +40399,7 @@
       "topic": "work",
       "concepts": [
         "de",
-        "measure-words"
+        "adjectives"
       ],
       "text": "这个工作的条件很好。",
       "means": "The conditions of this job are very good.",
@@ -40364,8 +40549,8 @@
       "id": "h4-5-08-3",
       "topic": "work",
       "concepts": [
-        "de",
-        "measure-words"
+        "adjectives",
+        "final-particles"
       ],
       "text": "这家饭店挺好的。",
       "means": "This restaurant is quite good.",
@@ -40517,7 +40702,8 @@
       "id": "h4-5-08-5",
       "topic": "work",
       "concepts": [
-        "negative-bu"
+        "negative-bu",
+        "time-first"
       ],
       "text": "学校通知我们明天不上课。",
       "means": "The school notified us there is no class tomorrow.",
@@ -40602,7 +40788,7 @@
       "id": "h4-5-08-6",
       "topic": "work",
       "concepts": [
-        "svo"
+        "degree-adverbs"
       ],
       "text": "我很同情他。",
       "means": "I really sympathize with him.",
@@ -40877,7 +41063,8 @@
       "id": "h4-5-09-4",
       "topic": "talk",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这个网站很有用。",
       "means": "This website is very useful.",
@@ -40954,7 +41141,8 @@
       "id": "h4-5-09-5",
       "topic": "talk",
       "concepts": [
-        "please-qing"
+        "please-qing",
+        "coverbs"
       ],
       "text": "请往前走。",
       "means": "Please walk forward.",
@@ -41022,7 +41210,8 @@
       "id": "h4-5-09-6",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "time-first",
+        "place-zai"
       ],
       "text": "周末我往往在家休息。",
       "means": "On weekends I often rest at home.",
@@ -41107,7 +41296,8 @@
       "id": "h4-5-10-1",
       "topic": "health",
       "concepts": [
-        "svo"
+        "adjectives",
+        "negative-imperative"
       ],
       "text": "这里很危险，别去。",
       "means": "It's dangerous here; don't go.",
@@ -41189,8 +41379,9 @@
       "id": "h4-5-10-2",
       "topic": "health",
       "concepts": [
+        "measure-words",
         "de",
-        "measure-words"
+        "adjectives"
       ],
       "text": "这个菜的味道很好。",
       "means": "This dish tastes very good.",
@@ -41368,6 +41559,7 @@
       "id": "h4-5-10-4",
       "topic": "health",
       "concepts": [
+        "time-first",
         "le",
         "measure-words"
       ],
@@ -41462,7 +41654,7 @@
       "id": "h4-5-10-5",
       "topic": "health",
       "concepts": [
-        "svo"
+        "de-shihou"
       ],
       "text": "见面时他们握手。",
       "means": "They shake hands when they meet.",
@@ -41530,6 +41722,7 @@
       "id": "h4-5-10-6",
       "topic": "health",
       "concepts": [
+        "bei",
         "le"
       ],
       "text": "水被污染了。",
@@ -41598,7 +41791,7 @@
       "id": "h4-5-11-1",
       "topic": "feelings",
       "concepts": [
-        "svo"
+        "literary"
       ],
       "text": "这里无人。",
       "means": "There is no one here.",
@@ -41663,7 +41856,8 @@
       "id": "h4-5-11-2",
       "topic": "feelings",
       "concepts": [
-        "svo"
+        "time-first",
+        "adjectives"
       ],
       "text": "今天我很无聊。",
       "means": "I'm very bored today.",
@@ -41893,7 +42087,8 @@
       "id": "h4-5-11-5",
       "topic": "feelings",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "degree-adverbs"
       ],
       "text": "这本书很吸引我。",
       "means": "This book attracts me a lot.",
@@ -41978,8 +42173,9 @@
       "id": "h4-5-11-6",
       "topic": "feelings",
       "concepts": [
-        "de",
-        "measure-words"
+        "place-zai",
+        "measure-words",
+        "de"
       ],
       "text": "他住在一个很现代的城市。",
       "means": "He lives in a very modern city.",
@@ -42088,6 +42284,7 @@
       "id": "h4-5-12-1",
       "topic": "talk",
       "concepts": [
+        "coverbs",
         "you"
       ],
       "text": "考试对时间有限制。",
@@ -42165,7 +42362,7 @@
       "id": "h4-5-12-2",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "degree-adverbs"
       ],
       "text": "我很羡慕你。",
       "means": "I really envy you.",
@@ -42234,8 +42431,6 @@
       "id": "h4-5-12-3",
       "topic": "talk",
       "concepts": [
-        "de",
-        "want",
         "and-he"
       ],
       "text": "他说的和我想的相反。",
@@ -42331,7 +42526,8 @@
       "id": "h4-5-12-4",
       "topic": "talk",
       "concepts": [
-        "please-qing"
+        "please-qing",
+        "de-comp"
       ],
       "text": "请说得详细一点。",
       "means": "Please explain in more detail.",
@@ -42471,6 +42667,7 @@
       "id": "h4-5-12-6",
       "topic": "talk",
       "concepts": [
+        "result-comp",
         "measure-words"
       ],
       "text": "我听到一个好消息。",
@@ -42629,8 +42826,9 @@
       "id": "h4-5-13-2",
       "topic": "free",
       "concepts": [
+        "measure-words",
         "de",
-        "measure-words"
+        "adjectives"
       ],
       "text": "这个药的效果很好。",
       "means": "This medicine works very well.",
@@ -42722,8 +42920,8 @@
       "id": "h4-5-13-3",
       "topic": "free",
       "concepts": [
+        "double-object",
         "le",
-        "give-gei",
         "measure-words"
       ],
       "text": "他给我们讲了一个笑话。",
@@ -42822,7 +43020,9 @@
       "id": "h4-5-13-4",
       "topic": "free",
       "concepts": [
-        "de"
+        "time-first",
+        "de",
+        "adjectives"
       ],
       "text": "今天我的心情很好。",
       "means": "I'm in a very good mood today.",
@@ -42904,7 +43104,8 @@
       "id": "h4-5-13-5",
       "topic": "free",
       "concepts": [
-        "suggestion-ba"
+        "suggestion-ba",
+        "duration"
       ],
       "text": "你工作一天，很辛苦吧？",
       "means": "You worked all day; it must be tiring, right?",
@@ -42997,6 +43198,7 @@
       "id": "h4-5-13-6",
       "topic": "free",
       "concepts": [
+        "degree-adverbs",
         "de"
       ],
       "text": "我很信任我的朋友。",
@@ -43079,6 +43281,7 @@
       "id": "h4-5-14-1",
       "topic": "feelings",
       "concepts": [
+        "coverbs",
         "you"
       ],
       "text": "我对考试很有信心。",
@@ -43164,7 +43367,8 @@
       "id": "h4-5-14-2",
       "topic": "feelings",
       "concepts": [
-        "question-ma"
+        "tag-question",
+        "time-first"
       ],
       "text": "你明天来，行吗？",
       "means": "Is it okay if you come tomorrow?",
@@ -43241,7 +43445,9 @@
       "id": "h4-5-14-3",
       "topic": "feelings",
       "concepts": [
-        "le"
+        "jiu-cai",
+        "le",
+        "time-first"
       ],
       "text": "我今天六点就醒了。",
       "means": "I woke up at six today.",
@@ -43334,7 +43540,8 @@
       "id": "h4-5-14-4",
       "topic": "feelings",
       "concepts": [
-        "dou"
+        "dou",
+        "result-comp"
       ],
       "text": "孩子们看到雪，都很兴奋。",
       "means": "The children were all excited to see snow.",
@@ -43428,7 +43635,7 @@
       "id": "h4-5-14-5",
       "topic": "feelings",
       "concepts": [
-        "measure-words"
+        "de-comp"
       ],
       "text": "他们一家人过得很幸福。",
       "means": "Their family lives very happily.",
@@ -43529,8 +43736,9 @@
       "id": "h4-5-14-6",
       "topic": "feelings",
       "concepts": [
-        "de",
-        "please-qing"
+        "please-qing",
+        "place-zai",
+        "de"
       ],
       "text": "请在这里写你的性别。",
       "means": "Please write your gender here.",
@@ -43627,7 +43835,8 @@
       "id": "h4-5-15-1",
       "topic": "people",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "她的性格很好。",
       "means": "She has a lovely personality.",
@@ -43705,8 +43914,7 @@
       "topic": "people",
       "concepts": [
         "le",
-        "de",
-        "want"
+        "de"
       ],
       "text": "我的车坏了，要去修。",
       "means": "My car is broken and needs to be repaired.",
@@ -43804,7 +44012,7 @@
       "id": "h4-5-15-3",
       "topic": "people",
       "concepts": [
-        "you"
+        "existential"
       ],
       "text": "公园里有许多人。",
       "means": "There are many people in the park.",
@@ -43881,8 +44089,8 @@
       "id": "h4-5-15-4",
       "topic": "people",
       "concepts": [
-        "de",
-        "you"
+        "existential",
+        "de"
       ],
       "text": "他的手上有血。",
       "means": "There is blood on his hand.",
@@ -43964,7 +44172,8 @@
       "id": "h4-5-15-5",
       "topic": "people",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "工作的压力很大。",
       "means": "The pressure at work is great.",
@@ -44041,7 +44250,8 @@
       "id": "h4-5-15-6",
       "topic": "people",
       "concepts": [
-        "question-words"
+        "question-words",
+        "final-particles"
       ],
       "text": "你去哪儿呀？",
       "means": "Where are you going?",
@@ -44110,7 +44320,8 @@
       "id": "h4-5-16-1",
       "topic": "work",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "我们的老师很严格。",
       "means": "Our teacher is very strict.",
@@ -44184,7 +44395,7 @@
       "id": "h4-5-16-2",
       "topic": "work",
       "concepts": [
-        "svo"
+        "de-comp"
       ],
       "text": "他病得很严重。",
       "means": "He is seriously ill.",
@@ -44260,7 +44471,8 @@
       "id": "h4-5-16-3",
       "topic": "work",
       "concepts": [
-        "svo"
+        "time-first",
+        "adjectives"
       ],
       "text": "今天阳光很好。",
       "means": "The sunshine is lovely today.",
@@ -44330,7 +44542,7 @@
       "topic": "work",
       "concepts": [
         "de",
-        "want"
+        "modal-should"
       ],
       "text": "你要养成早睡的习惯。",
       "means": "You should form the habit of sleeping early.",
@@ -44507,7 +44719,8 @@
       "id": "h4-5-16-6",
       "topic": "work",
       "concepts": [
-        "svo"
+        "causative",
+        "serial-verbs"
       ],
       "text": "他邀请我去他家吃饭。",
       "means": "He invited me to eat at his home.",
@@ -44686,8 +44899,8 @@
       "topic": "talk",
       "concepts": [
         "le",
-        "de",
-        "dou"
+        "dou",
+        "de"
       ],
       "text": "秋天，树的叶子都黄了。",
       "means": "In autumn the tree's leaves all turn yellow.",
@@ -44780,7 +44993,8 @@
       "id": "h4-5-17-3",
       "topic": "talk",
       "concepts": [
-        "please-qing"
+        "please-qing",
+        "numbers-ordinals"
       ],
       "text": "请看第五页。",
       "means": "Please look at page five.",
@@ -44857,7 +45071,8 @@
       "id": "h4-5-17-4",
       "topic": "talk",
       "concepts": [
-        "dou"
+        "dou",
+        "adjectives"
       ],
       "text": "一切都很好。",
       "means": "Everything is fine.",
@@ -44926,7 +45141,8 @@
       "id": "h4-5-17-5",
       "topic": "talk",
       "concepts": [
-        "can"
+        "can",
+        "time-first"
       ],
       "text": "也许明天会下雨。",
       "means": "Perhaps it will rain tomorrow.",
@@ -45075,6 +45291,7 @@
       "id": "h4-6-01-1",
       "topic": "talk",
       "concepts": [
+        "result-comp",
         "le"
       ],
       "text": "他以好成绩考上了大学。",
@@ -45173,8 +45390,8 @@
       "id": "h4-6-01-2",
       "topic": "talk",
       "concepts": [
-        "you",
-        "measure-words"
+        "measure-words",
+        "you"
       ],
       "text": "这个城市有一亿人。",
       "means": "This city has 100 million people.",
@@ -45267,6 +45484,7 @@
       "id": "h4-6-01-3",
       "topic": "talk",
       "concepts": [
+        "degree-adverbs",
         "de"
       ],
       "text": "我很喜欢中国的艺术。",
@@ -45352,8 +45570,8 @@
       "id": "h4-6-01-4",
       "topic": "talk",
       "concepts": [
+        "coverbs",
         "question-words",
-        "you",
         "measure-words"
       ],
       "text": "你对这件事有什么意见？",
@@ -45452,8 +45670,8 @@
       "id": "h4-6-01-5",
       "topic": "talk",
       "concepts": [
-        "negative-bu",
-        "le"
+        "time-first",
+        "negative-bu"
       ],
       "text": "今天下雨，因此我们不出去了。",
       "means": "It rained today, so we are not going out.",
@@ -45747,9 +45965,8 @@
       "id": "h4-6-02-2",
       "topic": "food",
       "concepts": [
-        "le",
         "give-gei",
-        "measure-words"
+        "le"
       ],
       "text": "这个城市给我留下了好印象。",
       "means": "This city left me with a good impression.",
@@ -45855,8 +46072,8 @@
       "id": "h4-6-02-3",
       "topic": "food",
       "concepts": [
-        "le",
-        "de"
+        "topic-comment",
+        "le"
       ],
       "text": "昨天的比赛，我们赢了。",
       "means": "We won yesterday's match.",
@@ -45941,9 +46158,9 @@
       "id": "h4-6-02-4",
       "topic": "food",
       "concepts": [
-        "negative-bu",
-        "le",
-        "want"
+        "degree-adverbs",
+        "want",
+        "measure-words"
       ],
       "text": "这块面包太硬了，我不想吃。",
       "means": "This bread is too hard; I don't want to eat it.",
@@ -46139,7 +46356,8 @@
       "id": "h4-6-02-6",
       "topic": "food",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "那个小孩子很勇敢。",
       "means": "That child is very brave.",
@@ -46298,8 +46516,8 @@
       "topic": "feelings",
       "concepts": [
         "shi",
-        "de",
-        "measure-words"
+        "measure-words",
+        "de"
       ],
       "text": "她是一个很优秀的学生。",
       "means": "She is an excellent student.",
@@ -46397,8 +46615,8 @@
       "id": "h4-6-03-3",
       "topic": "feelings",
       "concepts": [
-        "de",
-        "dou"
+        "dou",
+        "adjectives"
       ],
       "text": "我的老师很幽默，大家都喜欢他。",
       "means": "My teacher is very humorous; everyone likes him.",
@@ -46504,7 +46722,7 @@
       "id": "h4-6-03-4",
       "topic": "feelings",
       "concepts": [
-        "shi"
+        "svo"
       ],
       "text": "我喜欢水果，尤其是苹果。",
       "means": "I like fruit, especially apples.",
@@ -46671,7 +46889,7 @@
       "id": "h4-6-03-6",
       "topic": "feelings",
       "concepts": [
-        "negative-bu",
+        "yinwei-suoyi",
         "le"
       ],
       "text": "由于天气不好，飞机晚了。",
@@ -46764,8 +46982,8 @@
       "id": "h4-6-03-7",
       "topic": "feelings",
       "concepts": [
-        "le",
-        "measure-words"
+        "frequency",
+        "adjectives"
       ],
       "text": "这本书很有趣，我看了两次。",
       "means": "This book is very interesting; I read it twice.",
@@ -46882,7 +47100,8 @@
       "id": "h4-6-04-1",
       "topic": "people",
       "concepts": [
-        "svo"
+        "coverbs",
+        "adjectives"
       ],
       "text": "他对我们很友好。",
       "means": "He is very friendly to us.",
@@ -46959,7 +47178,8 @@
       "id": "h4-6-04-2",
       "topic": "people",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "我们的友谊很长。",
       "means": "Our friendship is a long one.",
@@ -47034,8 +47254,7 @@
       "topic": "people",
       "concepts": [
         "negative-mei",
-        "le",
-        "you"
+        "le"
       ],
       "text": "我没有车，于是走路去了。",
       "means": "I had no car, so I went on foot.",
@@ -47212,7 +47431,8 @@
       "id": "h4-6-04-5",
       "topic": "people",
       "concepts": [
-        "svo"
+        "and-he",
+        "serial-verbs"
       ],
       "text": "我与朋友一起去公园。",
       "means": "I'm going to the park with a friend.",
@@ -47296,6 +47516,8 @@
       "id": "h4-6-04-6",
       "topic": "people",
       "concepts": [
+        "mei-every",
+        "frequency",
         "measure-words"
       ],
       "text": "我每个星期打两次羽毛球。",
@@ -47397,7 +47619,8 @@
       "id": "h4-6-05-1",
       "topic": "work",
       "concepts": [
-        "negative-bu"
+        "negative-bu",
+        "degree-adverbs"
       ],
       "text": "中文语法不太难。",
       "means": "Chinese grammar is not too hard.",
@@ -47560,7 +47783,8 @@
       "id": "h4-6-05-3",
       "topic": "work",
       "concepts": [
-        "want"
+        "want",
+        "then"
       ],
       "text": "上课以前，我要先预习。",
       "means": "Before class, I have to preview the lesson first.",
@@ -47645,7 +47869,8 @@
       "id": "h4-6-05-4",
       "topic": "work",
       "concepts": [
-        "le"
+        "le",
+        "duration"
       ],
       "text": "原来你在这里！我找了你很久。",
       "means": "So you're here! I've looked for you for a long time.",
@@ -47935,7 +48160,6 @@
       "topic": "work",
       "concepts": [
         "shi",
-        "de",
         "measure-words"
       ],
       "text": "这张桌子是圆的。",
@@ -48020,6 +48244,7 @@
       "id": "h4-6-06-1",
       "topic": "free",
       "concepts": [
+        "time-first",
         "you",
         "measure-words"
       ],
@@ -48114,8 +48339,9 @@
       "id": "h4-6-06-2",
       "topic": "free",
       "concepts": [
+        "mei-every",
         "dou",
-        "measure-words"
+        "duration"
       ],
       "text": "我每天都阅读半个小时。",
       "means": "I read for half an hour every day.",
@@ -48216,7 +48442,8 @@
       "id": "h4-6-06-3",
       "topic": "free",
       "concepts": [
-        "negative-bu"
+        "negative-bu",
+        "causative"
       ],
       "text": "妈妈不允许我玩游戏。",
       "means": "Mom doesn't allow me to play games.",
@@ -48301,7 +48528,8 @@
       "id": "h4-6-06-4",
       "topic": "free",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这本杂志很好看。",
       "means": "This magazine is very good to read.",
@@ -48378,7 +48606,8 @@
       "id": "h4-6-06-5",
       "topic": "free",
       "concepts": [
-        "suggestion-ba"
+        "suggestion-ba",
+        "serial-verbs"
       ],
       "text": "咱们一起去吃饭吧。",
       "means": "Let's go eat together.",
@@ -48463,7 +48692,7 @@
       "id": "h4-6-06-6",
       "topic": "free",
       "concepts": [
-        "svo"
+        "place-zai"
       ],
       "text": "他暂时住在朋友家。",
       "means": "He is staying at a friend's home for now.",
@@ -48548,9 +48777,9 @@
       "id": "h4-6-06-7",
       "topic": "free",
       "concepts": [
-        "le",
-        "de",
-        "suggestion-ba"
+        "reduplication",
+        "suggestion-ba",
+        "degree-adverbs"
       ],
       "text": "你的手太脏了，去洗洗吧。",
       "means": "Your hands are too dirty; go and wash them.",
@@ -48732,8 +48961,7 @@
       "topic": "out",
       "concepts": [
         "le",
-        "de",
-        "measure-words"
+        "de"
       ],
       "text": "这个月的作业增加了很多。",
       "means": "This month's homework has increased a lot.",
@@ -48842,6 +49070,7 @@
       "id": "h4-6-07-3",
       "topic": "out",
       "concepts": [
+        "de-comp",
         "de"
       ],
       "text": "孩子的身高增长得很快。",
@@ -48935,8 +49164,8 @@
       "id": "h4-6-07-4",
       "topic": "out",
       "concepts": [
-        "negative-bu",
-        "measure-words"
+        "potential-comp",
+        "degree-adverbs"
       ],
       "text": "这条路太窄，汽车过不去。",
       "means": "This road is too narrow; cars can't get through.",
@@ -49044,7 +49273,8 @@
       "id": "h4-6-07-5",
       "topic": "out",
       "concepts": [
-        "want"
+        "want",
+        "serial-verbs"
       ],
       "text": "我想明年去爬长城。",
       "means": "I want to climb the Great Wall next year.",
@@ -49130,7 +49360,8 @@
       "topic": "out",
       "concepts": [
         "shi",
-        "de"
+        "de",
+        "degree-adverbs"
       ],
       "text": "长江是中国最长的河。",
       "means": "The Yangtze is China's longest river.",
@@ -49223,6 +49454,7 @@
       "id": "h4-6-08-1",
       "topic": "work",
       "concepts": [
+        "progressive-zai",
         "measure-words"
       ],
       "text": "这家公司在招聘新员工。",
@@ -49317,8 +49549,8 @@
       "topic": "work",
       "concepts": [
         "shi",
-        "de",
-        "measure-words"
+        "measure-words",
+        "de"
       ],
       "text": "他是一位著名的作家。",
       "means": "He is a famous writer.",
@@ -49411,8 +49643,8 @@
       "id": "h4-6-08-3",
       "topic": "work",
       "concepts": [
-        "negative-bu",
-        "de"
+        "de",
+        "negative-bu"
       ],
       "text": "真正的朋友不多。",
       "means": "Real friends are not many.",
@@ -49489,8 +49721,8 @@
       "id": "h4-6-08-4",
       "topic": "work",
       "concepts": [
-        "de",
-        "want"
+        "want",
+        "de"
       ],
       "text": "我要整理一下我的房间。",
       "means": "I'm going to tidy up my room a bit.",
@@ -49580,7 +49812,8 @@
       "id": "h4-6-08-5",
       "topic": "work",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "她的房间总是很整齐。",
       "means": "Her room is always very neat.",
@@ -49662,7 +49895,8 @@
       "id": "h4-6-08-6",
       "topic": "work",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "今天的天气很正常。",
       "means": "Today's weather is normal.",
@@ -49738,7 +49972,7 @@
       "id": "h4-6-08-7",
       "topic": "work",
       "concepts": [
-        "want"
+        "de-comp"
       ],
       "text": "你来得正好，我们刚要吃饭。",
       "means": "You came just right; we were just about to eat.",
@@ -49931,8 +50165,8 @@
       "topic": "talk",
       "concepts": [
         "shi",
-        "de",
-        "can"
+        "measure-words",
+        "de"
       ],
       "text": "这是一个很正式的会。",
       "means": "This is a very formal meeting.",
@@ -50033,9 +50267,8 @@
       "id": "h4-6-09-3",
       "topic": "talk",
       "concepts": [
-        "shi",
-        "de",
-        "measure-words"
+        "measure-words",
+        "shi"
       ],
       "text": "这个例子证明他是对的。",
       "means": "This example proves he is right.",
@@ -50137,6 +50370,7 @@
       "topic": "talk",
       "concepts": [
         "shi",
+        "literary",
         "de"
       ],
       "text": "他是我最好的朋友之一。",
@@ -50246,8 +50480,8 @@
       "id": "h4-6-09-5",
       "topic": "talk",
       "concepts": [
-        "de",
-        "dou"
+        "dou",
+        "de"
       ],
       "text": "我的家人都支持我学中文。",
       "means": "My whole family supports me learning Chinese.",
@@ -50345,7 +50579,8 @@
       "id": "h4-6-09-6",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "modal-neng",
+        "result-comp"
       ],
       "text": "读书可以学到很多知识。",
       "means": "Reading lets you learn a lot of knowledge.",
@@ -50437,7 +50672,7 @@
       "id": "h4-6-09-7",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "modal-neng"
       ],
       "text": "你可以直接问他。",
       "means": "You can ask him directly.",
@@ -50514,7 +50749,8 @@
       "id": "h4-6-10-1",
       "topic": "work",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这本书很值得看。",
       "means": "This book is well worth reading.",
@@ -50599,8 +50835,8 @@
       "id": "h4-6-10-2",
       "topic": "work",
       "concepts": [
-        "question-words",
-        "want"
+        "want",
+        "question-words"
       ],
       "text": "你想找什么职业？",
       "means": "What kind of occupation do you want to find?",
@@ -50761,7 +50997,8 @@
       "id": "h4-6-10-4",
       "topic": "work",
       "concepts": [
-        "le"
+        "le",
+        "serial-verbs"
       ],
       "text": "车坏了，我们只好走路回家。",
       "means": "The car broke down, so we had no choice but to walk home.",
@@ -50862,7 +51099,8 @@
       "id": "h4-6-10-5",
       "topic": "work",
       "concepts": [
-        "svo"
+        "zhiyao-jiu",
+        "modal-neng"
       ],
       "text": "只要你努力，就能赢。",
       "means": "As long as you work hard, you can win.",
@@ -50947,6 +51185,7 @@
       "id": "h4-6-10-6",
       "topic": "work",
       "concepts": [
+        "zhe",
         "measure-words"
       ],
       "text": "他用手指着那本书。",
@@ -51048,8 +51287,9 @@
       "id": "h4-6-10-7",
       "topic": "work",
       "concepts": [
-        "want",
-        "measure-words"
+        "duration",
+        "measure-words",
+        "modal-should"
       ],
       "text": "这个工作至少要做三个月。",
       "means": "This job takes at least three months.",
@@ -51235,8 +51475,9 @@
       "id": "h4-6-11-2",
       "topic": "work",
       "concepts": [
+        "measure-words",
         "de",
-        "measure-words"
+        "adjectives"
       ],
       "text": "这个手机的质量很好。",
       "means": "The quality of this phone is very good.",
@@ -51329,7 +51570,7 @@
       "id": "h4-6-11-3",
       "topic": "work",
       "concepts": [
-        "svo"
+        "place-zai"
       ],
       "text": "我在学校学中文。",
       "means": "I study Chinese at school.",
@@ -51407,8 +51648,7 @@
       "topic": "work",
       "concepts": [
         "shi",
-        "de",
-        "measure-words"
+        "de"
       ],
       "text": "老师说，这个是今天的重点。",
       "means": "The teacher said this is today's key point.",
@@ -51506,7 +51746,7 @@
       "id": "h4-6-11-5",
       "topic": "work",
       "concepts": [
-        "svo"
+        "degree-adverbs"
       ],
       "text": "公司很重视新员工。",
       "means": "The company values its new staff highly.",
@@ -51583,9 +51823,8 @@
       "id": "h4-6-11-6",
       "topic": "work",
       "concepts": [
-        "le",
         "please-qing",
-        "measure-words"
+        "le"
       ],
       "text": "这个错了，请重新写。",
       "means": "This is wrong; please write it again.",
@@ -51674,7 +51913,7 @@
       "id": "h4-6-12-1",
       "topic": "talk",
       "concepts": [
-        "you"
+        "existential"
       ],
       "text": "我家周围有很多树。",
       "means": "There are many trees around my home.",
@@ -51767,7 +52006,8 @@
       "id": "h4-6-12-2",
       "topic": "talk",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "那只猪很大。",
       "means": "That pig is very big.",
@@ -51997,7 +52237,8 @@
       "id": "h4-6-12-5",
       "topic": "talk",
       "concepts": [
-        "de"
+        "de",
+        "degree-adverbs"
       ],
       "text": "你的主意真好！",
       "means": "Your idea is really good!",
@@ -52071,7 +52312,7 @@
       "id": "h4-6-12-6",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "result-comp"
       ],
       "text": "祝贺你考上大学！",
       "means": "Congratulations on getting into university!",
@@ -52148,7 +52389,7 @@
       "id": "h4-6-12-7",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "serial-verbs"
       ],
       "text": "我专门来看你。",
       "means": "I came specially to see you.",
@@ -52299,6 +52540,7 @@
       "id": "h4-6-13-2",
       "topic": "work",
       "concepts": [
+        "place-zai",
         "le"
       ],
       "text": "他在公司赚了很多钱。",
@@ -52400,6 +52642,8 @@
       "id": "h4-6-13-3",
       "topic": "work",
       "concepts": [
+        "negative-imperative",
+        "result-comp",
         "measure-words"
       ],
       "text": "小心，别撞到那个人。",
@@ -52493,7 +52737,8 @@
       "id": "h4-6-13-4",
       "topic": "work",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "他的中文发音很准确。",
       "means": "His Chinese pronunciation is very accurate.",
@@ -52575,7 +52820,8 @@
       "id": "h4-6-13-5",
       "topic": "work",
       "concepts": [
-        "please-qing"
+        "please-qing",
+        "time-first"
       ],
       "text": "明天请准时到。",
       "means": "Please arrive on time tomorrow.",
@@ -52730,7 +52976,7 @@
       "id": "h4-6-13-7",
       "topic": "work",
       "concepts": [
-        "svo"
+        "serial-verbs"
       ],
       "text": "我喜欢大自然，常常去山上玩。",
       "means": "I like nature and often go to the mountains.",
@@ -52839,6 +53085,7 @@
       "id": "h4-6-14-1",
       "topic": "work",
       "concepts": [
+        "causative",
         "de"
       ],
       "text": "老师让我们总结一下今天学的东西。",
@@ -52949,6 +53196,7 @@
       "topic": "work",
       "concepts": [
         "want",
+        "place-zai",
         "measure-words"
       ],
       "text": "我想在学校附近租一个房子。",
@@ -53159,7 +53407,8 @@
       "id": "h4-6-14-4",
       "topic": "work",
       "concepts": [
-        "svo"
+        "causative",
+        "serial-verbs"
       ],
       "text": "学校组织我们去爬山。",
       "means": "The school organized us to go climb a mountain.",
@@ -53244,7 +53493,8 @@
       "id": "h4-6-14-5",
       "topic": "work",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "他的嘴很大。",
       "means": "His mouth is very big.",
@@ -53318,7 +53568,7 @@
       "id": "h4-6-14-6",
       "topic": "work",
       "concepts": [
-        "svo"
+        "modal-should"
       ],
       "text": "你最好早点儿睡。",
       "means": "You had better sleep a bit earlier.",
@@ -53394,8 +53644,8 @@
       "id": "h4-6-14-7",
       "topic": "work",
       "concepts": [
-        "le",
-        "dou"
+        "dou",
+        "le"
       ],
       "text": "最后，我们都回家了。",
       "means": "In the end, we all went home.",
@@ -53471,7 +53721,7 @@
       "id": "h4-6-15-1",
       "topic": "people",
       "concepts": [
-        "want"
+        "modal-should"
       ],
       "text": "我们要尊重老人。",
       "means": "We should respect the elderly.",
@@ -53651,7 +53901,8 @@
       "id": "h4-6-15-3",
       "topic": "people",
       "concepts": [
-        "svo"
+        "measure-words",
+        "adjectives"
       ],
       "text": "那座山很高。",
       "means": "That mountain is very high.",
@@ -53727,9 +53978,9 @@
       "id": "h4-6-15-4",
       "topic": "people",
       "concepts": [
+        "please-qing",
         "question-ma",
-        "you",
-        "please-qing"
+        "you"
       ],
       "text": "请问，这个座位有人吗？",
       "means": "Excuse me, is this seat taken?",
@@ -53827,7 +54078,7 @@
       "id": "h4-6-15-5",
       "topic": "people",
       "concepts": [
-        "svo"
+        "place-zai"
       ],
       "text": "他在北京做生意。",
       "means": "He does business in Beijing.",
@@ -53895,7 +54146,7 @@
       "id": "h4-6-15-6",
       "topic": "people",
       "concepts": [
-        "svo"
+        "adjectives"
       ],
       "text": "我爸爸做生意，常常很忙。",
       "means": "My dad is in business and is often very busy.",

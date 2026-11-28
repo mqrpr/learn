@@ -629,7 +629,8 @@
       "id": "h2-1-01-2",
       "topic": "shopping",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这个杯子很便宜。",
       "means": "This cup is very cheap.",
@@ -792,7 +793,7 @@
       "id": "h2-1-01-4",
       "topic": "shopping",
       "concepts": [
-        "svo"
+        "time-first"
       ],
       "text": "爸爸今天看报纸。",
       "means": "Dad is reading the newspaper today.",
@@ -861,7 +862,7 @@
       "id": "h2-1-01-5",
       "topic": "shopping",
       "concepts": [
-        "svo"
+        "time-first"
       ],
       "text": "她今天穿白衣服。",
       "means": "She is wearing white clothes today.",
@@ -938,7 +939,7 @@
       "id": "h2-1-01-6",
       "topic": "shopping",
       "concepts": [
-        "want"
+        "modal-should"
       ],
       "text": "天气冷，你要穿衣服。",
       "means": "It's cold; you should put on clothes.",
@@ -1022,8 +1023,8 @@
       "id": "h2-1-01-7",
       "topic": "shopping",
       "concepts": [
-        "give-gei",
         "please-qing",
+        "give-gei",
         "measure-words"
       ],
       "text": "服务员，请给我一杯水。",
@@ -1316,6 +1317,7 @@
       "id": "h2-1-02-4",
       "topic": "free",
       "concepts": [
+        "negative-imperative",
         "le"
       ],
       "text": "别说话，老师来了。",
@@ -1394,8 +1396,9 @@
       "id": "h2-1-02-5",
       "topic": "free",
       "concepts": [
-        "de",
-        "please-qing"
+        "please-qing",
+        "double-object",
+        "de"
       ],
       "text": "请告诉我你的名字。",
       "means": "Please tell me your name.",
@@ -1477,8 +1480,8 @@
       "id": "h2-1-02-6",
       "topic": "free",
       "concepts": [
-        "le",
-        "measure-words"
+        "result-comp",
+        "le"
       ],
       "text": "这个字写错了。",
       "means": "This character is written wrong.",
@@ -1558,8 +1561,7 @@
       "topic": "free",
       "concepts": [
         "negative-mei",
-        "you",
-        "want"
+        "you"
       ],
       "text": "我想去，但是没有时间。",
       "means": "I want to go, but I have no time.",
@@ -1649,7 +1651,8 @@
       "id": "h2-1-03-1",
       "topic": "travel",
       "concepts": [
-        "cong-dao"
+        "cong-dao",
+        "serial-verbs"
       ],
       "text": "我从家到学校坐公共汽车。",
       "means": "I take the bus from home to school.",
@@ -1741,7 +1744,8 @@
       "id": "h2-1-03-2",
       "topic": "travel",
       "concepts": [
-        "cong-dao"
+        "cong-dao",
+        "question-words"
       ],
       "text": "从这儿到学校坐船多少钱？",
       "means": "How much is the boat from here to school?",
@@ -1948,7 +1952,8 @@
       "id": "h2-1-03-4",
       "topic": "travel",
       "concepts": [
-        "cong-dao"
+        "cong-dao",
+        "serial-verbs"
       ],
       "text": "我们从北京到上海坐船。",
       "means": "We go by boat from Beijing to Shanghai.",
@@ -2041,7 +2046,8 @@
       "id": "h2-1-03-5",
       "topic": "travel",
       "concepts": [
-        "cong-dao"
+        "cong-dao",
+        "direction-comp"
       ],
       "text": "她从家出来，到学校去。",
       "means": "She comes out of the house and goes to school.",
@@ -2138,7 +2144,9 @@
       "id": "h2-1-03-6",
       "topic": "travel",
       "concepts": [
-        "cong-dao"
+        "cong-dao",
+        "frequency",
+        "le"
       ],
       "text": "我从一点到三点去了一次。",
       "means": "I went once between one and three o'clock.",
@@ -2424,7 +2432,8 @@
       "id": "h2-1-04-3",
       "topic": "free",
       "concepts": [
-        "de-comp"
+        "de-comp",
+        "dou"
       ],
       "text": "大家都吃得很多。",
       "means": "Everyone ate a lot.",
@@ -2671,7 +2680,8 @@
       "id": "h2-1-04-6",
       "topic": "free",
       "concepts": [
-        "de-comp"
+        "de-comp",
+        "negative-bu"
       ],
       "text": "弟弟做得不错。",
       "means": "My younger brother did well.",
@@ -2747,8 +2757,9 @@
       "id": "h2-2-01-1",
       "topic": "shopping",
       "concepts": [
-        "le",
-        "measure-words"
+        "degree-adverbs",
+        "measure-words",
+        "le"
       ],
       "text": "这件衣服太贵了。",
       "means": "This piece of clothing is too expensive.",
@@ -3007,7 +3018,8 @@
       "id": "h2-2-01-4",
       "topic": "shopping",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这个苹果很红。",
       "means": "This apple is very red.",
@@ -3323,7 +3335,7 @@
       "id": "h2-2-02-2",
       "topic": "out",
       "concepts": [
-        "svo"
+        "place-zai"
       ],
       "text": "我朋友在机场。",
       "means": "My friend is at the airport.",
@@ -3389,7 +3401,8 @@
       "id": "h2-2-02-3",
       "topic": "out",
       "concepts": [
-        "dou"
+        "dou",
+        "place-zai"
       ],
       "text": "学生都在教室里。",
       "means": "The students are all in the classroom.",
@@ -3466,7 +3479,7 @@
       "id": "h2-2-02-4",
       "topic": "out",
       "concepts": [
-        "svo"
+        "li-distance"
       ],
       "text": "我家离学校很近。",
       "means": "My home is close to the school.",
@@ -3547,7 +3560,8 @@
       "id": "h2-2-02-5",
       "topic": "out",
       "concepts": [
-        "please-qing"
+        "please-qing",
+        "direction-comp"
       ],
       "text": "请进教室。",
       "means": "Please come into the classroom.",
@@ -3608,6 +3622,7 @@
       "id": "h2-2-02-6",
       "topic": "out",
       "concepts": [
+        "li-distance",
         "negative-bu"
       ],
       "text": "机场离这儿不近。",
@@ -3992,7 +4007,8 @@
       "id": "h2-2-03-5",
       "topic": "talk",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "我觉得这个菜很好吃。",
       "means": "I think this dish is very tasty.",
@@ -4085,7 +4101,7 @@
       "id": "h2-2-03-6",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "time-first"
       ],
       "text": "明天可能下雨。",
       "means": "It may rain tomorrow.",
@@ -4146,7 +4162,8 @@
       "id": "h2-2-03-7",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "modal-neng",
+        "place-zai"
       ],
       "text": "你可以在这儿坐。",
       "means": "You can sit here.",
@@ -4222,7 +4239,7 @@
       "id": "h2-2-03-8",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "place-zai"
       ],
       "text": "他可能在教室里。",
       "means": "He may be in the classroom.",
@@ -4299,7 +4316,7 @@
       "id": "h2-2-04-1",
       "topic": "work",
       "concepts": [
-        "svo"
+        "time-first"
       ],
       "text": "现在开始上课。",
       "means": "Class begins now.",
@@ -4368,7 +4385,8 @@
       "topic": "work",
       "concepts": [
         "you",
-        "measure-words"
+        "measure-words",
+        "time-first"
       ],
       "text": "下午有一个考试。",
       "means": "There's an exam this afternoon.",
@@ -4444,7 +4462,7 @@
       "id": "h2-2-04-3",
       "topic": "work",
       "concepts": [
-        "svo"
+        "time-first"
       ],
       "text": "我们十点开始考试。",
       "means": "We start the exam at ten.",
@@ -4521,7 +4539,8 @@
       "id": "h2-2-04-4",
       "topic": "work",
       "concepts": [
-        "question-words"
+        "question-words",
+        "numbers-ordinals"
       ],
       "text": "今天几号？",
       "means": "What's the date today?",
@@ -4582,7 +4601,8 @@
       "id": "h2-2-04-5",
       "topic": "work",
       "concepts": [
-        "svo"
+        "time-first",
+        "adjectives"
       ],
       "text": "今天我很快乐。",
       "means": "I'm very happy today.",
@@ -4651,6 +4671,7 @@
       "id": "h2-2-04-6",
       "topic": "work",
       "concepts": [
+        "time-first",
         "want"
       ],
       "text": "我今天很累，想睡觉。",
@@ -4735,6 +4756,7 @@
       "id": "h2-2-04-7",
       "topic": "work",
       "concepts": [
+        "jiu-cai",
         "le"
       ],
       "text": "他九点就去学校了。",
@@ -5131,7 +5153,7 @@
       "id": "h2-3-01-5",
       "topic": "people",
       "concepts": [
-        "svo"
+        "adjectives"
       ],
       "text": "我爸爸身体很好。",
       "means": "My dad is in good health.",
@@ -5205,7 +5227,8 @@
       "id": "h2-3-01-6",
       "topic": "people",
       "concepts": [
-        "le"
+        "le",
+        "place-zai"
       ],
       "text": "我朋友生病了，在医院。",
       "means": "My friend is ill and is in the hospital.",
@@ -5287,7 +5310,8 @@
       "id": "h2-3-02-1",
       "topic": "work",
       "concepts": [
-        "mei-every"
+        "mei-every",
+        "time-first"
       ],
       "text": "我每天六点起床。",
       "means": "I get up at six every day.",
@@ -5366,7 +5390,8 @@
       "id": "h2-3-02-2",
       "topic": "work",
       "concepts": [
-        "mei-every"
+        "mei-every",
+        "dou"
       ],
       "text": "爸爸每天都去上班。",
       "means": "Dad goes to work every day.",
@@ -5521,7 +5546,8 @@
       "id": "h2-3-02-4",
       "topic": "work",
       "concepts": [
-        "mei-every"
+        "negative-mei",
+        "time-first"
       ],
       "text": "今天我很忙，没时间吃饭。",
       "means": "I'm busy today and have no time to eat.",
@@ -5614,7 +5640,7 @@
       "id": "h2-3-02-5",
       "topic": "work",
       "concepts": [
-        "mei-every"
+        "you"
       ],
       "text": "我有很多事情要做。",
       "means": "I have a lot of things to do.",
@@ -5707,7 +5733,8 @@
       "id": "h2-3-02-6",
       "topic": "work",
       "concepts": [
-        "mei-every"
+        "mei-every",
+        "dou"
       ],
       "text": "每个人都很忙。",
       "means": "Everyone is busy.",
@@ -5793,7 +5820,8 @@
       "topic": "free",
       "concepts": [
         "shi",
-        "de"
+        "de",
+        "time-first"
       ],
       "text": "明天是我的生日。",
       "means": "Tomorrow is my birthday.",
@@ -5868,6 +5896,7 @@
       "topic": "free",
       "concepts": [
         "want",
+        "double-object",
         "measure-words"
       ],
       "text": "我想送她一块手表。",
@@ -5961,6 +5990,7 @@
       "id": "h2-3-03-3",
       "topic": "free",
       "concepts": [
+        "double-object",
         "measure-words"
       ],
       "text": "朋友送我一张电影票。",
@@ -6138,7 +6168,8 @@
       "id": "h2-3-03-5",
       "topic": "free",
       "concepts": [
-        "svo"
+        "time-first",
+        "place-zai"
       ],
       "text": "去年我在北京工作。",
       "means": "Last year I worked in Beijing.",
@@ -6216,7 +6247,7 @@
       "topic": "free",
       "concepts": [
         "want",
-        "measure-words"
+        "double-object"
       ],
       "text": "我想送你一个好东西。",
       "means": "I want to give you something nice.",
@@ -6317,6 +6348,7 @@
       "id": "h2-3-04-1",
       "topic": "travel",
       "concepts": [
+        "existential",
         "you",
         "measure-words"
       ],
@@ -6487,7 +6519,8 @@
       "id": "h2-3-04-3",
       "topic": "travel",
       "concepts": [
-        "svo"
+        "time-first",
+        "serial-verbs"
       ],
       "text": "今天天气晴，我们去旅游。",
       "means": "The weather is clear today, so we go on a trip.",
@@ -6648,8 +6681,8 @@
       "id": "h2-3-04-5",
       "topic": "travel",
       "concepts": [
-        "want",
-        "please-qing"
+        "please-qing",
+        "want"
       ],
       "text": "请开门，我要回家。",
       "means": "Please open the door, I want to go home.",
@@ -6739,6 +6772,7 @@
       "id": "h2-3-04-6",
       "topic": "travel",
       "concepts": [
+        "causative",
         "negative-bu"
       ],
       "text": "妈妈不让我喝咖啡。",
@@ -6825,6 +6859,7 @@
       "topic": "talk",
       "concepts": [
         "want",
+        "double-object",
         "measure-words"
       ],
       "text": "我想问你一个问题。",
@@ -6918,7 +6953,8 @@
       "id": "h2-4-01-2",
       "topic": "talk",
       "concepts": [
-        "negative-bu"
+        "negative-bu",
+        "time-first"
       ],
       "text": "今天下雨，所以我不去。",
       "means": "It's raining today, so I'm not going.",
@@ -7003,8 +7039,8 @@
       "id": "h2-4-01-3",
       "topic": "talk",
       "concepts": [
-        "negative-bu",
         "can",
+        "negative-bu",
         "measure-words"
       ],
       "text": "这个题我不会。",
@@ -7167,7 +7203,7 @@
       "id": "h2-4-01-5",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "serial-verbs"
       ],
       "text": "你去问老师。",
       "means": "Go ask the teacher.",
@@ -7406,7 +7442,7 @@
       "id": "h2-4-02-2",
       "topic": "free",
       "concepts": [
-        "svo"
+        "degree-adverbs"
       ],
       "text": "她很喜欢跳舞。",
       "means": "She really likes dancing.",
@@ -7474,7 +7510,7 @@
       "id": "h2-4-02-3",
       "topic": "free",
       "concepts": [
-        "svo"
+        "place-zai"
       ],
       "text": "儿子在房间里玩。",
       "means": "My son is playing in the room.",
@@ -7550,7 +7586,7 @@
       "id": "h2-4-02-4",
       "topic": "free",
       "concepts": [
-        "svo"
+        "time-first"
       ],
       "text": "我晚上常常看电视。",
       "means": "I often watch TV in the evening.",
@@ -7626,8 +7662,9 @@
       "id": "h2-4-02-5",
       "topic": "free",
       "concepts": [
-        "question-ma",
-        "le"
+        "result-comp",
+        "le",
+        "question-ma"
       ],
       "text": "你吃完饭了吗？",
       "means": "Have you finished eating?",
@@ -7712,7 +7749,8 @@
       "id": "h2-4-02-6",
       "topic": "free",
       "concepts": [
-        "svo"
+        "time-first",
+        "place-zai"
       ],
       "text": "他们晚上在家跳舞。",
       "means": "They dance at home in the evening.",
@@ -7858,7 +7896,7 @@
       "id": "h2-4-03-2",
       "topic": "food",
       "concepts": [
-        "svo"
+        "time-first"
       ],
       "text": "夏天我喜欢吃西瓜。",
       "means": "In summer I like eating watermelon.",
@@ -7935,8 +7973,8 @@
       "id": "h2-4-03-3",
       "topic": "food",
       "concepts": [
-        "le",
-        "measure-words"
+        "duration",
+        "le"
       ],
       "text": "他学习了两个小时。",
       "means": "He studied for two hours.",
@@ -8091,7 +8129,8 @@
       "id": "h2-4-03-5",
       "topic": "food",
       "concepts": [
-        "please-qing"
+        "please-qing",
+        "coverbs"
       ],
       "text": "请向左走。",
       "means": "Please walk to the left.",
@@ -8160,7 +8199,9 @@
       "id": "h2-4-03-6",
       "topic": "food",
       "concepts": [
-        "svo"
+        "zhe",
+        "coverbs",
+        "direction-comp"
       ],
       "text": "她笑着向我走来。",
       "means": "She came toward me, smiling.",
@@ -8611,7 +8652,8 @@
       "id": "h2-4-04-6",
       "topic": "people",
       "concepts": [
-        "de"
+        "de",
+        "adjectives"
       ],
       "text": "她的眼睛很大。",
       "means": "Her eyes are very big.",
@@ -8685,7 +8727,7 @@
       "id": "h2-4-05-1",
       "topic": "health",
       "concepts": [
-        "svo"
+        "coverbs"
       ],
       "text": "他为我做饭。",
       "means": "He cooks for me.",
@@ -8765,6 +8807,7 @@
       "id": "h2-4-05-2",
       "topic": "health",
       "concepts": [
+        "coverbs",
         "le"
       ],
       "text": "妈妈为女儿买了药。",
@@ -8847,7 +8890,7 @@
       "id": "h2-4-05-3",
       "topic": "health",
       "concepts": [
-        "svo"
+        "coverbs"
       ],
       "text": "医生为他看病。",
       "means": "The doctor treats him.",
@@ -8923,7 +8966,7 @@
       "id": "h2-4-05-4",
       "topic": "health",
       "concepts": [
-        "svo"
+        "coverbs"
       ],
       "text": "我为你洗衣服。",
       "means": "I'll wash clothes for you.",
@@ -9000,6 +9043,7 @@
       "id": "h2-4-05-5",
       "topic": "health",
       "concepts": [
+        "existential",
         "you"
       ],
       "text": "学校外有很多人。",
@@ -9235,6 +9279,7 @@
       "id": "h2-5-01-2",
       "topic": "talk",
       "concepts": [
+        "zai-you",
         "want",
         "measure-words"
       ],
@@ -9328,7 +9373,7 @@
       "id": "h2-5-01-3",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "degree-adverbs"
       ],
       "text": "今天天气真好。",
       "means": "The weather is really nice today.",
@@ -9396,7 +9441,7 @@
       "id": "h2-5-01-4",
       "topic": "talk",
       "concepts": [
-        "svo"
+        "degree-adverbs"
       ],
       "text": "我最喜欢吃苹果。",
       "means": "I like eating apples the most.",
@@ -9473,8 +9518,8 @@
       "id": "h2-5-01-5",
       "topic": "talk",
       "concepts": [
-        "question-ma",
-        "question-words"
+        "question-words",
+        "question-ma"
       ],
       "text": "你知道他在哪儿吗？",
       "means": "Do you know where he is?",
@@ -9559,9 +9604,9 @@
       "id": "h2-5-01-6",
       "topic": "talk",
       "concepts": [
-        "shi",
         "question-words",
-        "negative-bu"
+        "negative-bu",
+        "shi"
       ],
       "text": "我不知道她是谁。",
       "means": "I don't know who she is.",
@@ -9645,7 +9690,8 @@
       "id": "h2-5-02-1",
       "topic": "free",
       "concepts": [
-        "svo"
+        "adjectives",
+        "time-first"
       ],
       "text": "今天天气阴，很冷。",
       "means": "It's overcast today and cold.",
@@ -9848,7 +9894,7 @@
       "id": "h2-5-02-4",
       "topic": "free",
       "concepts": [
-        "svo"
+        "progressive-zai"
       ],
       "text": "妈妈正在做饭。",
       "means": "Mom is cooking right now.",
@@ -9916,7 +9962,7 @@
       "id": "h2-5-02-5",
       "topic": "free",
       "concepts": [
-        "svo"
+        "progressive-zai"
       ],
       "text": "我们正在看电影。",
       "means": "We are watching a movie right now.",
@@ -10054,7 +10100,7 @@
       "id": "h2-5-03-1",
       "topic": "out",
       "concepts": [
-        "svo"
+        "place-zai"
       ],
       "text": "书在桌子右边。",
       "means": "The book is on the right of the table.",
@@ -10123,7 +10169,7 @@
       "id": "h2-5-03-2",
       "topic": "out",
       "concepts": [
-        "svo"
+        "place-zai"
       ],
       "text": "商店在医院左边。",
       "means": "The shop is to the left of the hospital.",
@@ -10191,7 +10237,8 @@
       "id": "h2-5-03-3",
       "topic": "out",
       "concepts": [
-        "question-ma"
+        "question-ma",
+        "adjectives"
       ],
       "text": "你家远吗？",
       "means": "Is your home far?",
@@ -10260,7 +10307,8 @@
       "id": "h2-5-03-4",
       "topic": "out",
       "concepts": [
-        "negative-bu"
+        "negative-bu",
+        "adjectives"
       ],
       "text": "我家不远。",
       "means": "My home is not far.",
@@ -10329,7 +10377,8 @@
       "id": "h2-5-03-5",
       "topic": "out",
       "concepts": [
-        "measure-words"
+        "measure-words",
+        "adjectives"
       ],
       "text": "这个桌子很长。",
       "means": "This table is long.",
@@ -10484,6 +10533,7 @@
       "id": "h2-5-03-7",
       "topic": "out",
       "concepts": [
+        "place-zai",
         "de"
       ],
       "text": "我的自行车在学校右边。",
@@ -10711,7 +10761,6 @@
       "id": "h2-5-04-3",
       "topic": "talk",
       "concepts": [
-        "shi",
         "question-words",
         "de"
       ],
@@ -10873,6 +10922,7 @@
       "id": "h2-5-04-5",
       "topic": "talk",
       "concepts": [
+        "progressive-zai",
         "de"
       ],
       "text": "我在找我的书。",
@@ -10954,8 +11004,8 @@
       "id": "h2-5-04-6",
       "topic": "talk",
       "concepts": [
-        "negative-bu",
-        "le"
+        "yinwei-suoyi",
+        "negative-bu"
       ],
       "text": "因为下雨，我不去学校了。",
       "means": "Because it's raining, I'm not going to school.",
@@ -11048,6 +11098,7 @@
       "id": "h2-5-04-7",
       "topic": "talk",
       "concepts": [
+        "yinwei-suoyi",
         "negative-bu",
         "want"
       ],
