@@ -65,6 +65,9 @@ const shuffled = (list, random) => {
 
 const lemmasIn = (item) => [...new Set(item.words.map(([, lemma]) => lemma).filter(Boolean))];
 
+/** Whether a pack is part of a language's full course: its own path (path-<code>), or Chinese's HSK packs in order (hsk-zh-3 to hsk-zh-6). */
+export const courseOf = (pack, lang) => pack === `path-${lang}` || (lang === "zh" && /^hsk-zh-\d$/.test(pack ?? ""));
+
 /**
  * The language's own written path in units, in order: [{ n, id, title, lessons, first (its first lesson to start), words (entries, as lesson.js
  * pools them), sentences: [{ item, reach }] }], each sentence readable by the unit's end (every word it has taught by then) and short enough to
@@ -72,7 +75,7 @@ const lemmasIn = (item) => [...new Set(item.words.map(([, lemma]) => lemma).filt
  * no written path. lessons: pathLessons() (a test passes its own).
  */
 export function placementUnits(lessons = pathLessons(), lang = contentLanguage()) {
-  const own = lessons.filter((lesson) => lesson.pack === `path-${lang}` && !lesson.worked && lesson.unit);
+  const own = lessons.filter((lesson) => courseOf(lesson.pack, lang) && !lesson.worked && lesson.unit);
   const units = [];
   const byId = new Map();
   for (const lesson of own) {
@@ -86,6 +89,9 @@ export function placementUnits(lessons = pathLessons(), lang = contentLanguage()
   // Where each word is first taught.
   const taughtIn = new Map();
   for (const unit of units) for (const lesson of unit.lessons) for (const thing of lesson.things ?? []) if (thing.lemma && !taughtIn.has(thing.lemma)) taughtIn.set(thing.lemma, unit.n);
+  // A word no lesson of the course teaches is one the course takes as known from the start (Chinese's HSK packs teach only their own level's
+  // words, the lower levels' being known): readable in every unit, and a sentence it's in reaches no earlier unit for it.
+  const background = () => 0;
   for (const unit of units) {
     unit.first = unit.lessons.find((lesson) => !lesson.full) ?? unit.lessons[0];
     const seen = new Set();
@@ -106,11 +112,11 @@ export function placementUnits(lessons = pathLessons(), lang = contentLanguage()
         const item = itemById.get(id);
         if (!item || ids.has(id) || !item.means) continue;
         const lemmas = lemmasIn(item);
-        if (!lemmas.length || lemmas.some((lemma) => !(taughtIn.get(lemma) <= unit.n))) continue;
+        if (!lemmas.length || lemmas.some((lemma) => !((taughtIn.get(lemma) ?? background(lemma)) <= unit.n))) continue;
         const tiles = englishTiles(item.means).length;
         if (item.words.length < PLACEMENT.leastWords || item.words.length > PLACEMENT.mostWords || tiles < PLACEMENT.leastWords || tiles > PLACEMENT.mostTiles) continue;
         ids.add(id);
-        unit.sentences.push({ item, reach: new Set(lemmas.map((lemma) => taughtIn.get(lemma)).filter((n) => n < unit.n)).size });
+        unit.sentences.push({ item, reach: new Set(lemmas.map((lemma) => taughtIn.get(lemma) ?? background(lemma)).filter((n) => n < unit.n)).size });
       }
     }
   }
@@ -120,7 +126,7 @@ export function placementUnits(lessons = pathLessons(), lang = contentLanguage()
 /** Whether the language you're learning has a course to find your level in: its own written path, in units. Cheap (the units only), for a row. */
 export function courseHere(lessons = pathLessons(), lang = contentLanguage()) {
   const units = new Set();
-  for (const lesson of lessons) if (lesson.pack === `path-${lang}` && !lesson.worked && lesson.unit) units.add(lesson.unit.id);
+  for (const lesson of lessons) if (courseOf(lesson.pack, lang) && !lesson.worked && lesson.unit) units.add(lesson.unit.id);
   return units.size >= 2;
 }
 

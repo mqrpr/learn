@@ -26,7 +26,7 @@ import { pathStrip, studyDoor } from "../study/doors.js";
 import { symbol } from "../lx/symbols.js";
 import { onVoicesChange } from "../study/voice.js";
 import { onPlaceChange, placeOn, placementOn, setPlace } from "../study/path-place.js";
-import { courseHere } from "../study/placement.js";
+import { courseHere, courseOf } from "../study/placement.js";
 import { onFrequency } from "../study/frequency.js";
 import { WAYS, getStudySettings, setStudySetting } from "../study/settings.js";
 import { icon } from "../lx/icons.js";
@@ -194,7 +194,7 @@ function offerPlacement(coming) {
   const lang = contentLanguage();
   if (placementOn(lang)?.taken || !courseHere()) return false;
   let done = 0;
-  for (const id of lessonsFinished()) if (id.startsWith(`path-${lang}/`) && ++done >= PLACEMENT_ROW) return false;
+  for (const id of lessonsFinished()) if (courseOf(id.slice(0, id.indexOf("/")), lang) && ++done >= PLACEMENT_ROW) return false;
   return true;
 }
 

@@ -119,7 +119,7 @@ function kanaProblem(word, reading) {
 // Every syllable of Mandarin, without tones (ü written v here), and r for 儿 said with the syllable before it.
 const SYLLABLES = new Set(
   `a ai an ang ao ba bai ban bang bao bei ben beng bi bian biao bie bin bing bo bu pa pai pan pang pao pei pen peng pi
-  pian piao pie pin ping po pu ma mai man mang mao me mei men meng mi mian miao mie min ming miu mo mou mu fa fan fang
+  pian piao pie pin ping po pou pu ma mai man mang mao me mei men meng mi mian miao mie min ming miu mo mou mu fa fan fang
   fei fen feng fo fou fu da dai dan dang dao de dei den deng di dia dian diao die ding diu dong dou du duan dui dun duo
   ta tai tan tang tao te teng ti tian tiao tie ting tong tou tu tuan tui tun tuo na nai nan nang nao ne nei nen neng ni
   nian niang niao nie nin ning niu nong nou nu nuan nuo nv nve la lai lan lang lao le lei leng li lia lian liang liao
