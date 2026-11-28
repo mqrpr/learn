@@ -537,13 +537,13 @@
    "sentences": 1788
   },
   "hsk-zh-1": {
-   "version": "7dbc86407cc3",
-   "url": "/library/notes/hsk-zh-1/7dbc86407cc3.json",
+   "version": "6cca65e47756",
+   "url": "/library/notes/hsk-zh-1/6cca65e47756.json",
    "sentences": 76
   },
   "hsk-zh-2": {
-   "version": "15113136bcbf",
-   "url": "/library/notes/hsk-zh-2/15113136bcbf.json",
+   "version": "1d5ce885c025",
+   "url": "/library/notes/hsk-zh-2/1d5ce885c025.json",
    "sentences": 133
   },
   "hsk-zh-3": {
@@ -552,18 +552,18 @@
    "sentences": 339
   },
   "hsk-zh-4": {
-   "version": "a6ef50cb20f3",
-   "url": "/library/notes/hsk-zh-4/a6ef50cb20f3.json",
+   "version": "4e97d6d8f009",
+   "url": "/library/notes/hsk-zh-4/4e97d6d8f009.json",
    "sentences": 607
   },
   "hsk-zh-5": {
-   "version": "b0e8e2eacd77",
-   "url": "/library/notes/hsk-zh-5/b0e8e2eacd77.json",
+   "version": "e2873e513500",
+   "url": "/library/notes/hsk-zh-5/e2873e513500.json",
    "sentences": 1308
   },
   "hsk-zh-6": {
-   "version": "69e5b77b93e4",
-   "url": "/library/notes/hsk-zh-6/69e5b77b93e4.json",
+   "version": "14cf4d72653f",
+   "url": "/library/notes/hsk-zh-6/14cf4d72653f.json",
    "sentences": 2514
   }
  }

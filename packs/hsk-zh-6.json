@@ -3916,7 +3916,8 @@
     "做主": "to decide",
     "橙子": "orange",
     "盏": "(measure word for lamps)",
-    "垫子": "cushion; mat"
+    "垫子": "cushion; mat",
+    "木棍": "stick; wooden staff"
   },
   "readings": {
     "哎哟": "āi yō",
@@ -7814,7 +7815,8 @@
     "做主": "zuò zhǔ",
     "橙子": "chéng zi",
     "盏": "zhǎn",
-    "垫子": "diàn zi"
+    "垫子": "diàn zi",
+    "木棍": "mù gùn"
   },
   "chunks": {},
   "patterns": {},
@@ -146229,7 +146231,7 @@
         "dou"
       ],
       "text": "想学好中文，前提是每天都练习。",
-      "means": "To learn a Chinese well, the precondition is practicing every day.",
+      "means": "To learn Chinese well, the precondition is practicing every day.",
       "words": [
         [
           "想",
@@ -200816,8 +200818,8 @@
         "shi",
         "measure-words"
       ],
-      "text": "这是一起刑事事情。",
-      "means": "This is a criminal matter.",
+      "text": "这是一起刑事案件。",
+      "means": "This is a criminal case.",
       "words": [
         [
           "这",
@@ -200845,9 +200847,9 @@
           "xíng shì"
         ],
         [
-          "事情",
-          "事情",
-          "shì qing"
+          "案件",
+          "案件",
+          "àn jiàn"
         ]
       ],
       "punct": "。",
@@ -200871,7 +200873,8 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "这是一起事情刑事。"
+        "是这一起刑事案件。",
+        "这是一起案件刑事。"
       ],
       "gap": {
         "index": 4,
@@ -239327,8 +239330,8 @@
         "zhe",
         "measure-words"
       ],
-      "text": "爷爷拄着一根木头慢慢走。",
-      "means": "Grandpa walks slowly leaning on a piece of wood.",
+      "text": "爷爷拄着一根木棍慢慢走。",
+      "means": "Grandpa walks slowly leaning on a wooden stick.",
       "words": [
         [
           "爷爷",
@@ -239356,9 +239359,9 @@
           "gēn"
         ],
         [
-          "木头",
-          "木头",
-          "mù tou"
+          "木棍",
+          "木棍",
+          "mù gùn"
         ],
         [
           "慢慢",
@@ -239401,8 +239404,8 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "拄爷爷着一根木头慢慢走。",
-        "爷爷着拄一根木头慢慢走。"
+        "拄爷爷着一根木棍慢慢走。",
+        "爷爷拄着一根木棍走慢慢。"
       ],
       "gap": {
         "index": 1,

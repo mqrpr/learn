@@ -3781,8 +3781,8 @@
       "concepts": [
         "please-qing"
       ],
-      "text": "请你回答老师。",
-      "means": "Please answer the teacher.",
+      "text": "请你回答问题。",
+      "means": "Please answer the question.",
       "words": [
         [
           "请",
@@ -3800,9 +3800,9 @@
           "huí dá"
         ],
         [
-          "老师",
-          "老师",
-          "lǎo shī"
+          "问题",
+          "问题",
+          "wèn tí"
         ]
       ],
       "punct": "。",
@@ -3823,7 +3823,8 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "你请回答老师。"
+        "你请回答问题。",
+        "请你问题回答。"
       ],
       "gap": {
         "index": 2,

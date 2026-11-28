@@ -461,8 +461,8 @@
       "concepts": [
         "measure-words"
       ],
-      "text": "这个九块钱。",
-      "means": "This one is nine yuan.",
+      "text": "这是九块钱。",
+      "means": "This is nine yuan.",
       "words": [
         [
           "这",
@@ -470,9 +470,9 @@
           "zhè"
         ],
         [
-          "个",
-          "个",
-          "gè"
+          "是",
+          "是",
+          "shì"
         ],
         [
           "九",
@@ -511,8 +511,8 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "个这九块钱。",
-        "这个九钱块。"
+        "是这九块钱。",
+        "这是九钱块。"
       ],
       "gap": {
         "index": 3,

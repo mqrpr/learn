@@ -2092,7 +2092,9 @@
     "遵守": "to abide by",
     "作品": "work (of art)",
     "作为": "as; in the role of",
-    "作文": "composition"
+    "作文": "composition",
+    "正处在": "to be right in (a stage)",
+    "瓶": "bottle; measure word for bottles"
   },
   "readings": {
     "唉": "āi",
@@ -4166,7 +4168,9 @@
     "遵守": "zūn shǒu",
     "作品": "zuò pǐn",
     "作为": "zuò wéi",
-    "作文": "zuò wén"
+    "作文": "zuò wén",
+    "正处在": "zhèng chǔ zài",
+    "瓶": "píng"
   },
   "chunks": {},
   "patterns": {},
@@ -51474,7 +51478,7 @@
         "progressive-zai",
         "de"
       ],
-      "text": "孩子正在学说话的重要阶段。",
+      "text": "孩子正处在学说话的重要阶段。",
       "means": "The child is in an important stage of learning to speak.",
       "words": [
         [
@@ -51483,9 +51487,9 @@
           "hái zi"
         ],
         [
-          "正在",
-          "正在",
-          "zhèng zài"
+          "正处在",
+          "正处在",
+          "zhèng chǔ zài"
         ],
         [
           "学",
@@ -51540,8 +51544,8 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "孩子正在说话学的重要阶段。",
-        "孩子学正在说话的重要阶段。"
+        "正处在孩子学说话的重要阶段。",
+        "孩子正处在学说话的阶段重要。"
       ],
       "gap": {
         "index": 6,
@@ -58687,8 +58691,8 @@
         "want",
         "measure-words"
       ],
-      "text": "我想买两杯矿泉水。",
-      "means": "I'd like to buy two cups of mineral water.",
+      "text": "我想买两瓶矿泉水。",
+      "means": "I'd like to buy two bottles of mineral water.",
       "words": [
         [
           "我",
@@ -58711,9 +58715,9 @@
           "liǎng"
         ],
         [
-          "杯",
-          "杯",
-          "bēi"
+          "瓶",
+          "瓶",
+          "píng"
         ],
         [
           "矿泉水",
@@ -58745,8 +58749,8 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "我想买杯两矿泉水。",
-        "我买想两杯矿泉水。"
+        "想我买两瓶矿泉水。",
+        "我想买两矿泉水瓶。"
       ],
       "gap": {
         "index": 5,

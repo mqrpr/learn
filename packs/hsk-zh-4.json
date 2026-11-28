@@ -29840,8 +29840,8 @@
         "de",
         "ye"
       ],
-      "text": "这家饭店的菜很好吃，其次也很便宜。",
-      "means": "This restaurant's food is delicious, and secondly it's cheap too.",
+      "text": "这家饭店的菜很好吃，而且也很便宜。",
+      "means": "This restaurant's food is delicious, and it's cheap too.",
       "words": [
         [
           "这",
@@ -29879,9 +29879,9 @@
           "hǎo chī"
         ],
         [
-          "其次",
-          "其次",
-          "qí cì"
+          "而且",
+          "而且",
+          "ér qiě"
         ],
         [
           "也",
@@ -29935,8 +29935,8 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "家这饭店的菜很好吃，其次也很便宜。",
-        "这家饭店的菜很好吃，其次也便宜很。"
+        "家这饭店的菜很好吃而且也很便宜。",
+        "这家饭店的菜很好吃而且也便宜很。"
       ],
       "gap": {
         "index": 7,
@@ -29946,8 +29946,8 @@
             "reading": "bèi"
           },
           {
-            "text": "其次",
-            "reading": "qí cì"
+            "text": "而且",
+            "reading": "ér qiě"
           },
           {
             "text": "吗",
@@ -33642,7 +33642,7 @@
         "measure-words",
         "de"
       ],
-      "text": "我想申请一个新的护照。",
+      "text": "我想申请一本新的护照。",
       "means": "I want to apply for a new passport.",
       "words": [
         [
@@ -33666,9 +33666,9 @@
           "yí"
         ],
         [
-          "个",
-          "个",
-          "gè"
+          "本",
+          "本",
+          "běn"
         ],
         [
           "新",
@@ -33710,8 +33710,8 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "我想申请一个新护照的。",
-        "我想申请一个的新护照。"
+        "想我申请一本新的护照。",
+        "我想申请一本新护照的。"
       ],
       "gap": {
         "index": 2,
@@ -38538,7 +38538,7 @@
         "you",
         "measure-words"
       ],
-      "text": "我家有一个洗衣机。",
+      "text": "我家有一台洗衣机。",
       "means": "We have a washing machine at home.",
       "words": [
         [
@@ -38562,9 +38562,9 @@
           "yí"
         ],
         [
-          "个",
-          "个",
-          "gè"
+          "台",
+          "台",
+          "tái"
         ],
         [
           "洗衣机",
@@ -38596,8 +38596,8 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "我家有个一洗衣机。",
-        "我有家一个洗衣机。"
+        "家我有一台洗衣机。",
+        "我家有一洗衣机台。"
       ],
       "gap": {
         "index": 5,
