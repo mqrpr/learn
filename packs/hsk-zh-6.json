@@ -1948,6 +1948,8 @@
     "竭尽全力": "to do one's utmost",
     "解除": "to lift",
     "解雇": "to fire",
+    "解剖": "to dissect",
+    "鱼": "fish",
     "解散": "to disband",
     "解体": "to break up",
     "认识": "to know, to recognize",
@@ -3312,7 +3314,6 @@
     "新陈代谢": "metabolism",
     "信仰": "faith",
     "信誉": "reputation",
-    "鱼": "fish",
     "股": "whiff",
     "腥": "fishy",
     "味": "smell",
@@ -5842,6 +5843,8 @@
     "竭尽全力": "jié jìn quán lì",
     "解除": "jiě chú",
     "解雇": "jiě gù",
+    "解剖": "jiě pōu",
+    "鱼": "yú",
     "解散": "jiě sàn",
     "解体": "jiě tǐ",
     "认识": "rèn shi",
@@ -7206,7 +7209,6 @@
     "新陈代谢": "xīn chén dài xiè",
     "信仰": "xìn yǎng",
     "信誉": "xìn yù",
-    "鱼": "yú",
     "股": "gǔ",
     "腥": "xīng",
     "味": "wèi",
@@ -98472,6 +98474,110 @@
       "id": "h6-10-14-1",
       "topic": "work",
       "concepts": [],
+      "text": "学生们在课上解剖一条鱼。",
+      "means": "The students dissect a fish in class.",
+      "words": [
+        [
+          "学生",
+          "学生",
+          "xué sheng"
+        ],
+        [
+          "们",
+          "们",
+          "men"
+        ],
+        [
+          "在",
+          "在",
+          "zài"
+        ],
+        [
+          "课",
+          "课",
+          "kè"
+        ],
+        [
+          "上",
+          "上",
+          "shàng"
+        ],
+        [
+          "解剖",
+          "解剖",
+          "jiě pōu"
+        ],
+        [
+          "一",
+          "一",
+          "yì"
+        ],
+        [
+          "条",
+          "条",
+          "tiáo"
+        ],
+        [
+          "鱼",
+          "鱼",
+          "yú"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "students"
+        ],
+        [
+          "at"
+        ],
+        [
+          "class"
+        ],
+        [
+          "on"
+        ],
+        [
+          "dissect"
+        ],
+        [
+          "one"
+        ],
+        [
+          "measure word"
+        ],
+        [
+          "fish"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "学生们在课解剖上一条鱼。",
+        "学生们在课上一解剖条鱼。"
+      ],
+      "gap": {
+        "index": 5,
+        "options": [
+          {
+            "text": "桌子",
+            "reading": "zhuō zi"
+          },
+          {
+            "text": "解剖",
+            "reading": "jiě pōu"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h6-10-14-2",
+      "topic": "work",
+      "concepts": [],
       "text": "活动结束后，大家就解散了。",
       "means": "After the event ended, everyone dispersed.",
       "words": [
@@ -98538,8 +98644,8 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "结束活动后，大家就解散了。",
-        "活动结束后，就大家解散了。"
+        "活动后结束，大家就解散了。",
+        "活动结束后，大家解散就了。"
       ],
       "gap": {
         "index": 5,
@@ -98560,7 +98666,7 @@
       }
     },
     {
-      "id": "h6-10-14-2",
+      "id": "h6-10-14-3",
       "topic": "work",
       "concepts": [],
       "text": "这个大公司最后解体了。",
@@ -98629,16 +98735,12 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "这大个公司最后解体了。",
-        "这个大公司解体最后了。"
+        "这个大最后公司解体了。",
+        "这个公司大最后解体了。"
       ],
       "gap": {
         "index": 5,
         "options": [
-          {
-            "text": "桌子",
-            "reading": "zhuō zi"
-          },
           {
             "text": "解体",
             "reading": "jiě tǐ"
@@ -98646,12 +98748,16 @@
           {
             "text": "吗",
             "reading": "ma"
+          },
+          {
+            "text": "桌子",
+            "reading": "zhuō zi"
           }
         ]
       }
     },
     {
-      "id": "h6-10-14-3",
+      "id": "h6-10-14-4",
       "topic": "work",
       "concepts": [],
       "text": "他对不认识的人很戒备。",
@@ -98728,16 +98834,12 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "他不对认识的人很戒备。",
-        "对他不认识的人很戒备。"
+        "他对认识不的人很戒备。",
+        "他不对认识的人很戒备。"
       ],
       "gap": {
         "index": 7,
         "options": [
-          {
-            "text": "戒备",
-            "reading": "jiè bèi"
-          },
           {
             "text": "吗",
             "reading": "ma"
@@ -98745,12 +98847,16 @@
           {
             "text": "很",
             "reading": "hěn"
+          },
+          {
+            "text": "戒备",
+            "reading": "jiè bèi"
           }
         ]
       }
     },
     {
-      "id": "h6-10-14-4",
+      "id": "h6-10-14-5",
       "topic": "work",
       "concepts": [],
       "text": "跟朋友在一起，也要有界限。",
@@ -98824,12 +98930,16 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "跟朋友一起在，也要有界限。",
-        "跟在朋友一起，也要有界限。"
+        "跟朋友在一起，也要界限有。",
+        "朋友跟在一起，也要有界限。"
       ],
       "gap": {
         "index": 7,
         "options": [
+          {
+            "text": "界限",
+            "reading": "jiè xiàn"
+          },
           {
             "text": "吗",
             "reading": "ma"
@@ -98837,16 +98947,12 @@
           {
             "text": "很",
             "reading": "hěn"
-          },
-          {
-            "text": "界限",
-            "reading": "jiè xiàn"
           }
         ]
       }
     },
     {
-      "id": "h6-10-14-5",
+      "id": "h6-10-14-6",
       "topic": "work",
       "concepts": [],
       "text": "我们可以借鉴别的国家的经验。",
@@ -98920,12 +99026,16 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "我们可以借鉴别的国家经验的。",
-        "可以我们借鉴别的国家的经验。"
+        "我们可以借鉴的别国家的经验。",
+        "我们可以别借鉴的国家的经验。"
       ],
       "gap": {
         "index": 2,
         "options": [
+          {
+            "text": "桌子",
+            "reading": "zhuō zi"
+          },
           {
             "text": "借鉴",
             "reading": "jiè jiàn"
@@ -98933,16 +99043,12 @@
           {
             "text": "吗",
             "reading": "ma"
-          },
-          {
-            "text": "桌子",
-            "reading": "zhuō zi"
           }
         ]
       }
     },
     {
-      "id": "h6-10-14-6",
+      "id": "h6-10-14-7",
       "topic": "work",
       "concepts": [],
       "text": "他借助地图找到了路。",
@@ -99003,12 +99109,16 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "他地图借助找到了路。",
-        "他借助地图了找到路。"
+        "他借助地图了找到路。",
+        "他地图借助找到了路。"
       ],
       "gap": {
         "index": 1,
         "options": [
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
           {
             "text": "桌子",
             "reading": "zhuō zi"
@@ -99016,10 +99126,6 @@
           {
             "text": "借助",
             "reading": "jiè zhù"
-          },
-          {
-            "text": "吗",
-            "reading": "ma"
           }
         ]
       }
@@ -248282,6 +248388,13 @@
       "theme": "work",
       "words": [
         {
+          "lemma": "解剖",
+          "forms": [
+            "解剖"
+          ],
+          "means": "to dissect"
+        },
+        {
           "lemma": "解散",
           "forms": [
             "解散"
@@ -248332,7 +248445,8 @@
         "h6-10-14-3",
         "h6-10-14-4",
         "h6-10-14-5",
-        "h6-10-14-6"
+        "h6-10-14-6",
+        "h6-10-14-7"
       ]
     },
     {
