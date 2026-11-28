@@ -6,7 +6,7 @@ Everything below is committed on branch `hsk3-chinese-lessons`; commits after `d
 - HSK 1–6 packs (`packs/hsk-zh-1..6.json`), starter-zh gap options, placement ("Find your level") for zh.
 - Shared grammar revision 2: 86 patterns with long explanations (`library/grammar/zh/`).
 - Every sentence tagged against those patterns (4 patterns, budan-erqie, wulun-dou, lian-dou and meiyou-compare, have no tagged sentences yet).
-- Per-sentence word notes (`library/notes/hsk-zh-N/`, rebuild with the assembler script described below): HSK 1–5 complete, HSK 6 chunks 1–40 of 46, 1,980 of 2,514 sentences (chunks 41–46 not written). First pass, thin.
+- Per-sentence word notes (`library/notes/hsk-zh-N/`, rebuild with the assembler script described below): HSK 1–5 complete, HSK 6 chunks 1–40 of 46, 1,870 of 2,514 sentences (chunks 41–46 not written). First pass, thin.
 
 ## Not started
 1. Word-form notes (measure words, separable verbs, character breakdown) and a frequency list (check the license first; else order by HSK level).
