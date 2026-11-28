@@ -209,4 +209,14 @@
     [data-part="session-summary"][data-whole] .lx-placement-tinta { padding: var(--space-2) 0 0; }
     .lx-placement-known strong { font-size: calc(var(--size-28) * 1.5); }
   }
+
+  /* Write the characters (study/write.js): the English over a square to draw in, HanziWriter's svg inside it. */
+  .lx-write { align-items: center; text-align: center; }
+  .lx-write-reading { margin: 0; font-size: var(--size-20, 20px); color: var(--ink-2); }
+  .lx-write-gloss { margin: 0; }
+  .lx-write-char, .lx-write-status, .lx-write-progress { margin: 0; min-height: 1.4em; }
+  .lx-write-board { width: 280px; height: 280px; border: 1px solid var(--ink-4); border-radius: var(--radius-12); background: var(--fill); touch-action: none; user-select: none; -webkit-user-select: none; }
+  .lx-write-board[data-state="right"] { border-color: var(--go); }
+  .lx-write-board svg { display: block; }
+  .lx-write-actions { display: flex; gap: var(--space-2); justify-content: center; }
 }

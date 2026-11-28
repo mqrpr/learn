@@ -4,6 +4,19 @@
 // words, from the pack's notes.
 
 export default {
+  "study.write.row": ["Write the characters", "Study, under the games, shown only while learning Chinese: a row opening the page where the person draws characters by hand. A few words."],
+  "study.write.rowSub": ["Draw each one, stroke by stroke", "Study: under the Write the characters row. One short line."],
+  "study.write.title": ["Write the characters", "The title of the handwriting page. A few words."],
+  "study.write.draw": ["Draw it with your finger or mouse", "Handwriting page: the instruction under the English meaning, above the drawing square. One short line."],
+  "study.write.charOf": ["Character {n} of {total}", "Handwriting page: shown for a word of several characters, naming which one to draw now; {n} and {total} are numbers. A few words."],
+  "study.write.hint": ["Show me", "Handwriting page: a button that plays the character being drawn, stroke by stroke. One word or two."],
+  "study.write.skip": ["Skip", "Handwriting page: a button that leaves this word for the next. One word."],
+  "study.write.next": ["Next word", "Handwriting page: a button that goes to the next word once this one is written. A few words."],
+  "study.write.well": ["Well written", "Handwriting page: said when the whole word has been drawn with every stroke right. A few words."],
+  "study.write.mistakes": ["{count, plural, one {# stroke to fix} other {# strokes to fix}}", "Handwriting page: under the drawing, after a stroke that was wrong; {count} is how many wrong strokes this character has had. A few words."],
+  "study.write.progress": ["{done} of {total} written", "Handwriting page: how many words of this round are written; {done} and {total} are numbers. A few words."],
+  "study.write.none": ["No characters to write yet for this level.", "Handwriting page: its empty state when the level's list can't be loaded. One short line."],
+  "study.write.offline": ["The strokes need a connection the first time. Try again once you're online.", "Handwriting page: when the stroke files can't be fetched and aren't kept yet. One short line."],
   "study.topics.row": ["Study a topic", "Study, under the games: a row opening a sheet of the topic packs the person added (a pack about one subject: food, travel), each studied by itself. A few words."],
   "study.topics.title": ["Study a topic", "Study a topic's sheet: its title. A few words."],
   "study.topics.lessons": ["{done} of {total} lessons", "Study a topic's sheet: under a topic pack's name, how many of its lessons are done; {done} and {total} are numbers. A few words."],
