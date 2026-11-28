@@ -7811,68 +7811,7 @@
     "做主": "zuò zhǔ"
   },
   "chunks": {},
-  "patterns": {
-    "ba": {
-      "name": "把: do something to a thing",
-      "about": "把 puts the thing being dealt with before the verb, and the verb says what happens to it: 我把书放在桌子上, I put the book on the table. The verb needs a result, such as 在桌子上, 上, 完 or 干净.",
-      "after": []
-    },
-    "bei": {
-      "name": "被: what happens to a thing",
-      "about": "被 turns it around: the thing comes first and what happened to it follows 被 and the doer: 我的手机被朋友拿走了, my phone was taken by a friend. The doer can be left out.",
-      "after": []
-    },
-    "although": {
-      "name": "虽然…但是: although…, still…",
-      "about": "虽然 opens the first part and 但是 the second: 虽然很冷，但是我想出去, although it's cold, I want to go out. Unlike English, Chinese says both.",
-      "after": []
-    },
-    "if": {
-      "name": "如果…就: if…, then…",
-      "about": "如果 opens the condition and 就 comes before the verb of the result: 如果下雨，我就不去, if it rains, I won't go.",
-      "after": []
-    },
-    "de-comp": {
-      "name": "得: how well it's done",
-      "about": "得 after a verb, then a describing word, says how it's done: 他说得很好, he speaks well. If the verb has an object, say the verb again: 他说中文说得很好.",
-      "after": []
-    },
-    "yibian": {
-      "name": "一边…一边: two things at once",
-      "about": "一边 before each verb says someone does both at the same time: 他一边吃饭，一边看电视, he eats while watching TV.",
-      "after": []
-    },
-    "chule": {
-      "name": "除了…以外: besides, except",
-      "about": "除了 plus 以外 says besides or apart from something: 除了周末，我都很忙, apart from the weekend I'm busy. With 还 it means besides, also; with 都 it means except.",
-      "after": []
-    },
-    "haishi": {
-      "name": "还是 and 或者: or",
-      "about": "还是 asks a question with two choices (你喝茶还是咖啡?). 或者 offers a choice in a statement: 茶或者咖啡都可以.",
-      "after": []
-    },
-    "weile": {
-      "name": "为了: in order to",
-      "about": "为了 plus what you want says the purpose, and the action follows: 为了学好中文，他每天练习, in order to learn Chinese well, he practices every day.",
-      "after": []
-    },
-    "di-adv": {
-      "name": "地: how an action is done",
-      "about": "地 after a describing word turns it into a way of doing: 他高兴地说, he said happily. It sits right before the verb.",
-      "after": []
-    },
-    "then": {
-      "name": "先…然后: first…, then…",
-      "about": "先 before the first action and 然后 before the second say the order: 我先洗澡，然后吃饭, I take a bath first, then eat.",
-      "after": []
-    },
-    "yue": {
-      "name": "越来越: more and more",
-      "about": "越来越 before an adjective says it keeps increasing: 天气越来越冷, it's getting colder and colder.",
-      "after": []
-    }
-  },
+  "patterns": {},
   "items": [
     {
       "id": "h6-1-01-1",

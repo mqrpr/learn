@@ -381,6 +381,16 @@
     "version": "9d00dc7cc11a",
     "url": "/library/grammar/ja/more.9d00dc7cc11a.json"
    }
+  },
+  "zh": {
+   "revision": 2,
+   "version": "5c593b5a3554",
+   "url": "/library/grammar/zh/5c593b5a3554.json",
+   "patterns": 86,
+   "more": {
+    "version": "1216ba0a63c1",
+    "url": "/library/grammar/zh/more.1216ba0a63c1.json"
+   }
   }
  },
  "seed": {

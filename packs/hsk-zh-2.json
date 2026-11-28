@@ -525,23 +525,7 @@
     "因为": "yīn wèi"
   },
   "chunks": {},
-  "patterns": {
-    "c1-de": {
-      "name": "得: how well it's done",
-      "about": "得 after a verb, then a describing word, says how well it's done: 他说得很好, he speaks well. With an object, say the verb again: 他唱歌唱得很好.",
-      "after": []
-    },
-    "c1-congdao": {
-      "name": "从…到…: from…to…",
-      "about": "从 says where or when it starts and 到 where or when it ends: 我从家到学校, from home to school; 从八点到十点, from eight to ten.",
-      "after": []
-    },
-    "c3-mei": {
-      "name": "每: every",
-      "about": "每 plus a measure word or a time word says every one: 每天, every day; 每个人, every person. With 都 it says all of them: 他每天都跑步, he runs every day.",
-      "after": []
-    }
-  },
+  "patterns": {},
   "items": [
     {
       "id": "h2-1-01-1",
@@ -1665,7 +1649,7 @@
       "id": "h2-1-03-1",
       "topic": "travel",
       "concepts": [
-        "c1-congdao"
+        "cong-dao"
       ],
       "text": "我从家到学校坐公共汽车。",
       "means": "I take the bus from home to school.",
@@ -1757,7 +1741,7 @@
       "id": "h2-1-03-2",
       "topic": "travel",
       "concepts": [
-        "c1-congdao"
+        "cong-dao"
       ],
       "text": "从这儿到学校坐船多少钱？",
       "means": "How much is the boat from here to school?",
@@ -1855,7 +1839,7 @@
       "id": "h2-1-03-3",
       "topic": "travel",
       "concepts": [
-        "c1-congdao"
+        "cong-dao"
       ],
       "text": "他从早上八点到十点学习。",
       "means": "He studies from eight to ten in the morning.",
@@ -1964,7 +1948,7 @@
       "id": "h2-1-03-4",
       "topic": "travel",
       "concepts": [
-        "c1-congdao"
+        "cong-dao"
       ],
       "text": "我们从北京到上海坐船。",
       "means": "We go by boat from Beijing to Shanghai.",
@@ -2057,7 +2041,7 @@
       "id": "h2-1-03-5",
       "topic": "travel",
       "concepts": [
-        "c1-congdao"
+        "cong-dao"
       ],
       "text": "她从家出来，到学校去。",
       "means": "She comes out of the house and goes to school.",
@@ -2154,7 +2138,7 @@
       "id": "h2-1-03-6",
       "topic": "travel",
       "concepts": [
-        "c1-congdao"
+        "cong-dao"
       ],
       "text": "我从一点到三点去了一次。",
       "means": "I went once between one and three o'clock.",
@@ -2273,7 +2257,7 @@
       "id": "h2-1-04-1",
       "topic": "free",
       "concepts": [
-        "c1-de"
+        "de-comp"
       ],
       "text": "我弟弟说得很好。",
       "means": "My younger brother speaks well.",
@@ -2355,7 +2339,7 @@
       "id": "h2-1-04-2",
       "topic": "free",
       "concepts": [
-        "c1-de"
+        "de-comp"
       ],
       "text": "他唱歌唱得非常好。",
       "means": "He sings very well.",
@@ -2440,7 +2424,7 @@
       "id": "h2-1-04-3",
       "topic": "free",
       "concepts": [
-        "c1-de"
+        "de-comp"
       ],
       "text": "大家都吃得很多。",
       "means": "Everyone ate a lot.",
@@ -2521,7 +2505,7 @@
       "id": "h2-1-04-4",
       "topic": "free",
       "concepts": [
-        "c1-de"
+        "de-comp"
       ],
       "text": "她写得非常漂亮。",
       "means": "She writes very beautifully.",
@@ -2597,7 +2581,7 @@
       "id": "h2-1-04-5",
       "topic": "free",
       "concepts": [
-        "c1-de"
+        "de-comp"
       ],
       "text": "他学得很好，是第一。",
       "means": "He learns well and is first.",
@@ -2687,7 +2671,7 @@
       "id": "h2-1-04-6",
       "topic": "free",
       "concepts": [
-        "c1-de"
+        "de-comp"
       ],
       "text": "弟弟做得不错。",
       "means": "My younger brother did well.",
@@ -5303,7 +5287,7 @@
       "id": "h2-3-02-1",
       "topic": "work",
       "concepts": [
-        "c3-mei"
+        "mei-every"
       ],
       "text": "我每天六点起床。",
       "means": "I get up at six every day.",
@@ -5382,7 +5366,7 @@
       "id": "h2-3-02-2",
       "topic": "work",
       "concepts": [
-        "c3-mei"
+        "mei-every"
       ],
       "text": "爸爸每天都去上班。",
       "means": "Dad goes to work every day.",
@@ -5463,7 +5447,7 @@
       "id": "h2-3-02-3",
       "topic": "work",
       "concepts": [
-        "c3-mei"
+        "mei-every"
       ],
       "text": "我每天早上跑步。",
       "means": "I run every morning.",
@@ -5537,7 +5521,7 @@
       "id": "h2-3-02-4",
       "topic": "work",
       "concepts": [
-        "c3-mei"
+        "mei-every"
       ],
       "text": "今天我很忙，没时间吃饭。",
       "means": "I'm busy today and have no time to eat.",
@@ -5630,7 +5614,7 @@
       "id": "h2-3-02-5",
       "topic": "work",
       "concepts": [
-        "c3-mei"
+        "mei-every"
       ],
       "text": "我有很多事情要做。",
       "means": "I have a lot of things to do.",
@@ -5723,7 +5707,7 @@
       "id": "h2-3-02-6",
       "topic": "work",
       "concepts": [
-        "c3-mei"
+        "mei-every"
       ],
       "text": "每个人都很忙。",
       "means": "Everyone is busy.",
@@ -11351,7 +11335,7 @@
       ],
       "phrases": [],
       "concept": {
-        "pattern": "c1-congdao",
+        "pattern": "cong-dao",
         "line": "从…到… says from where to where: 我从家到学校, or 从八点到十点, from eight to ten. 从 comes first, 到 second."
       },
       "items": [
@@ -11407,7 +11391,7 @@
       ],
       "phrases": [],
       "concept": {
-        "pattern": "c1-de",
+        "pattern": "de-comp",
         "line": "得 after a verb, then a describing word, says how well: 他说得很好, he speaks well. With an object, say the verb twice: 他唱歌唱得很好."
       },
       "items": [
@@ -11780,7 +11764,7 @@
       ],
       "phrases": [],
       "concept": {
-        "pattern": "c3-mei",
+        "pattern": "mei-every",
         "line": "每 plus a time word says every: 我每天六点起床, I get up at six every day."
       },
       "items": [
