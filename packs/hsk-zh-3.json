@@ -1717,7 +1717,9 @@
     {
       "id": "h3-02-1",
       "topic": "home",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "妈妈在厨房做饭。",
       "means": "Mom is cooking in the kitchen.",
       "words": [
@@ -1798,7 +1800,11 @@
     {
       "id": "h3-02-2",
       "topic": "home",
-      "concepts": [],
+      "concepts": [
+        "give-gei",
+        "please-qing",
+        "measure-words"
+      ],
       "text": "请给我一双筷子。",
       "means": "Please give me a pair of chopsticks.",
       "words": [
@@ -1878,7 +1884,11 @@
     {
       "id": "h3-02-3",
       "topic": "home",
-      "concepts": [],
+      "concepts": [
+        "want",
+        "and-he",
+        "measure-words"
+      ],
       "text": "我要一个碗和一个盘子。",
       "means": "I'd like a bowl and a plate.",
       "words": [
@@ -1985,7 +1995,9 @@
     {
       "id": "h3-02-4",
       "topic": "home",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "牛奶在冰箱里。",
       "means": "The milk is in the fridge.",
       "words": [
@@ -2052,7 +2064,9 @@
     {
       "id": "h3-02-5",
       "topic": "home",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我早上吃面包，喝牛奶。",
       "means": "In the morning I eat bread and drink milk.",
       "words": [
@@ -2145,7 +2159,10 @@
     {
       "id": "h3-02-6",
       "topic": "home",
-      "concepts": [],
+      "concepts": [
+        "you",
+        "measure-words"
+      ],
       "text": "盘子里有三个鸡蛋。",
       "means": "There are three eggs on the plate.",
       "words": [
@@ -2228,7 +2245,9 @@
     {
       "id": "h3-03-1",
       "topic": "food",
-      "concepts": [],
+      "concepts": [
+        "want"
+      ],
       "text": "我想吃面条。",
       "means": "I want to eat noodles.",
       "words": [
@@ -2295,7 +2314,9 @@
     {
       "id": "h3-03-2",
       "topic": "food",
-      "concepts": [],
+      "concepts": [
+        "measure-words"
+      ],
       "text": "这个蛋糕很好吃。",
       "means": "This cake is very tasty.",
       "words": [
@@ -2455,7 +2476,9 @@
     {
       "id": "h3-03-4",
       "topic": "food",
-      "concepts": [],
+      "concepts": [
+        "negative-bu"
+      ],
       "text": "我不喝啤酒，我喝果汁。",
       "means": "I don't drink beer; I drink juice.",
       "words": [
@@ -2546,7 +2569,10 @@
     {
       "id": "h3-03-5",
       "topic": "food",
-      "concepts": [],
+      "concepts": [
+        "negative-bu",
+        "want"
+      ],
       "text": "咖啡里不要放糖。",
       "means": "Don't put sugar in the coffee.",
       "words": [
@@ -2628,7 +2654,9 @@
     {
       "id": "h3-03-6",
       "topic": "food",
-      "concepts": [],
+      "concepts": [
+        "measure-words"
+      ],
       "text": "我每天喝一杯果汁。",
       "means": "I drink a glass of juice every day.",
       "words": [
@@ -2718,7 +2746,10 @@
     {
       "id": "h3-04-1",
       "topic": "food",
-      "concepts": [],
+      "concepts": [
+        "le",
+        "measure-words"
+      ],
       "text": "这个蛋糕太甜了。",
       "means": "This cake is too sweet.",
       "words": [
@@ -2795,7 +2826,9 @@
     {
       "id": "h3-04-2",
       "topic": "food",
-      "concepts": [],
+      "concepts": [
+        "want"
+      ],
       "text": "我很饿，想吃面条。",
       "means": "I'm hungry and want to eat noodles.",
       "words": [
@@ -2875,7 +2908,11 @@
     {
       "id": "h3-04-3",
       "topic": "food",
-      "concepts": [],
+      "concepts": [
+        "negative-bu",
+        "le",
+        "want"
+      ],
       "text": "我吃饱了，不想再吃了。",
       "means": "I'm full and don't want to eat any more.",
       "words": [
@@ -2975,7 +3012,9 @@
     {
       "id": "h3-04-4",
       "topic": "food",
-      "concepts": [],
+      "concepts": [
+        "want"
+      ],
       "text": "天气很热，我很渴，想喝水。",
       "means": "It's hot and I'm thirsty; I want to drink water.",
       "words": [
@@ -3075,7 +3114,9 @@
     {
       "id": "h3-04-5",
       "topic": "food",
-      "concepts": [],
+      "concepts": [
+        "measure-words"
+      ],
       "text": "这个水果很新鲜。",
       "means": "This fruit is very fresh.",
       "words": [
@@ -3147,7 +3188,10 @@
     {
       "id": "h3-04-6",
       "topic": "food",
-      "concepts": [],
+      "concepts": [
+        "de",
+        "measure-words"
+      ],
       "text": "这个饭店的菜单很长。",
       "means": "This restaurant's menu is very long.",
       "words": [
@@ -3807,7 +3851,9 @@
     {
       "id": "h3-06-1",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "and-he"
+      ],
       "text": "我爷爷和奶奶住在北京。",
       "means": "My grandpa and grandma live in Beijing.",
       "words": [
@@ -3895,7 +3941,10 @@
     {
       "id": "h3-06-2",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "shi",
+        "de"
+      ],
       "text": "叔叔是我爸爸的弟弟。",
       "means": "My uncle is my dad's younger brother.",
       "words": [
@@ -3978,7 +4027,9 @@
     {
       "id": "h3-06-3",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "give-gei"
+      ],
       "text": "阿姨在厨房给我们做饭。",
       "means": "Auntie is cooking for us in the kitchen.",
       "words": [
@@ -4075,7 +4126,9 @@
     {
       "id": "h3-06-4",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "我的邻居很热情。",
       "means": "My neighbor is very friendly.",
       "words": [
@@ -4146,7 +4199,9 @@
     {
       "id": "h3-06-5",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "you"
+      ],
       "text": "今天有客人来我家。",
       "means": "Guests are coming to my home today.",
       "words": [
@@ -4229,7 +4284,9 @@
     {
       "id": "h3-06-6",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "dou"
+      ],
       "text": "奶奶每天早上都去公园。",
       "means": "Grandma goes to the park every morning.",
       "words": [
@@ -4320,7 +4377,10 @@
     {
       "id": "h3-07-1",
       "topic": "shopping",
-      "concepts": [],
+      "concepts": [
+        "shi",
+        "de"
+      ],
       "text": "这是我的新帽子。",
       "means": "This is my new hat.",
       "words": [
@@ -4403,7 +4463,9 @@
     {
       "id": "h3-07-2",
       "topic": "shopping",
-      "concepts": [],
+      "concepts": [
+        "measure-words"
+      ],
       "text": "这件衬衫很漂亮。",
       "means": "This shirt is very pretty.",
       "words": [
@@ -4478,7 +4540,10 @@
     {
       "id": "h3-07-3",
       "topic": "shopping",
-      "concepts": [],
+      "concepts": [
+        "want",
+        "measure-words"
+      ],
       "text": "我想买一条新裤子。",
       "means": "I want to buy a new pair of pants.",
       "words": [
@@ -4569,7 +4634,9 @@
     {
       "id": "h3-07-4",
       "topic": "shopping",
-      "concepts": [],
+      "concepts": [
+        "measure-words"
+      ],
       "text": "她穿着一条黄裙子。",
       "means": "She's wearing a yellow skirt.",
       "words": [
@@ -4660,7 +4727,10 @@
     {
       "id": "h3-07-5",
       "topic": "shopping",
-      "concepts": [],
+      "concepts": [
+        "le",
+        "measure-words"
+      ],
       "text": "这双鞋太小了。",
       "means": "This pair of shoes is too small.",
       "words": [
@@ -4740,7 +4810,9 @@
     {
       "id": "h3-07-6",
       "topic": "shopping",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "我的眼镜在桌子上。",
       "means": "My glasses are on the table.",
       "words": [
@@ -4820,7 +4892,9 @@
     {
       "id": "h3-08-1",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我弟弟在三年级。",
       "means": "My younger brother is in third grade.",
       "words": [
@@ -4892,7 +4966,9 @@
     {
       "id": "h3-08-2",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "you"
+      ],
       "text": "我们班有二十个学生。",
       "means": "Our class has twenty students.",
       "words": [
@@ -4974,7 +5050,9 @@
     {
       "id": "h3-08-3",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "校长今天来我们班。",
       "means": "The principal is coming to our class today.",
       "words": [
@@ -5049,7 +5127,9 @@
     {
       "id": "h3-08-4",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "老师在黑板上写字。",
       "means": "The teacher writes characters on the blackboard.",
       "words": [
@@ -5131,7 +5211,10 @@
     {
       "id": "h3-08-5",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "want",
+        "measure-words"
+      ],
       "text": "我想买一本新字典。",
       "means": "I want to buy a new dictionary.",
       "words": [
@@ -5222,7 +5305,9 @@
     {
       "id": "h3-08-6",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "今天的作业很多。",
       "means": "There's a lot of homework today.",
       "words": [
@@ -5296,7 +5381,9 @@
     {
       "id": "h3-08-7",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "我的铅笔在桌子上。",
       "means": "My pencil is on the table.",
       "words": [
@@ -5376,7 +5463,10 @@
     {
       "id": "h3-09-1",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "you",
+        "want"
+      ],
       "text": "明天有考试，我要复习。",
       "means": "There's an exam tomorrow, so I need to review.",
       "words": [
@@ -5458,7 +5548,9 @@
     {
       "id": "h3-09-2",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "measure-words"
+      ],
       "text": "这个句子很简单。",
       "means": "This sentence is very simple.",
       "words": [
@@ -5532,7 +5624,10 @@
     {
       "id": "h3-09-3",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "want",
+        "measure-words"
+      ],
       "text": "这个词语我要多练习。",
       "means": "I need to practice this word more.",
       "words": [
@@ -5623,7 +5718,9 @@
     {
       "id": "h3-09-4",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "negative-bu"
+      ],
       "text": "写字不容易。",
       "means": "Writing characters isn't easy.",
       "words": [
@@ -5690,7 +5787,11 @@
     {
       "id": "h3-09-5",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "negative-bu",
+        "can",
+        "measure-words"
+      ],
       "text": "这个问题很难，我不会。",
       "means": "This question is very hard, and I can't do it.",
       "words": [
@@ -5786,7 +5887,9 @@
     {
       "id": "h3-09-6",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "复习的时候，我常常看字典。",
       "means": "When I review, I often look in the dictionary.",
       "words": [
@@ -5877,7 +5980,10 @@
     {
       "id": "h3-10-1",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "question-ma",
+        "de"
+      ],
       "text": "老师说的话，你明白吗？",
       "means": "Do you understand what the teacher said?",
       "words": [
@@ -5968,7 +6074,9 @@
     {
       "id": "h3-10-2",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "negative-bu"
+      ],
       "text": "我听不清楚。",
       "means": "I can't hear clearly.",
       "words": [
@@ -6034,7 +6142,9 @@
     {
       "id": "h3-10-3",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "我记得他的名字。",
       "means": "I remember his name.",
       "words": [
@@ -6106,7 +6216,10 @@
     {
       "id": "h3-10-4",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "le",
+        "de"
+      ],
       "text": "我忘记他的电话了。",
       "means": "I've forgotten his phone number.",
       "words": [
@@ -6186,7 +6299,10 @@
     {
       "id": "h3-10-5",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "you",
+        "please-qing"
+      ],
       "text": "请注意，前面有车。",
       "means": "Watch out, there's a car ahead.",
       "words": [
@@ -6261,7 +6377,9 @@
     {
       "id": "h3-10-6",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "路上小心！",
       "means": "Be careful on the road!",
       "words": [
@@ -6319,7 +6437,10 @@
     {
       "id": "h3-11-1",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "shi",
+        "de"
+      ],
       "text": "我最喜欢的课是数学。",
       "means": "My favorite class is math.",
       "words": [
@@ -6410,7 +6531,9 @@
     {
       "id": "h3-11-2",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "他的历史成绩很好。",
       "means": "His history grades are very good.",
       "words": [
@@ -6490,7 +6613,9 @@
     {
       "id": "h3-11-3",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "you"
+      ],
       "text": "我们星期三有体育课。",
       "means": "We have P.E. on Wednesday.",
       "words": [
@@ -6572,7 +6697,9 @@
     {
       "id": "h3-11-4",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "ye"
+      ],
       "text": "她喜欢音乐，也喜欢唱歌。",
       "means": "She likes music, and she likes singing too.",
       "words": [
@@ -6662,7 +6789,9 @@
     {
       "id": "h3-11-5",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "你的数学成绩怎么样？",
       "means": "How are your math grades?",
       "words": [
@@ -6734,7 +6863,9 @@
     {
       "id": "h3-11-6",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我在图书馆看历史书。",
       "means": "I read history books in the library.",
       "words": [
@@ -6817,7 +6948,9 @@
     {
       "id": "h3-12-1",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "我的办公室很小。",
       "means": "My office is very small.",
       "words": [
@@ -6888,7 +7021,9 @@
     {
       "id": "h3-12-2",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "negative-bu"
+      ],
       "text": "经理今天不在办公室。",
       "means": "The manager isn't in the office today.",
       "words": [
@@ -6963,7 +7098,10 @@
     {
       "id": "h3-12-3",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "shi",
+        "de"
+      ],
       "text": "我的同事是北京人。",
       "means": "My colleague is from Beijing.",
       "words": [
@@ -7042,7 +7180,10 @@
     {
       "id": "h3-12-4",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "you",
+        "measure-words"
+      ],
       "text": "下午三点有一个会议。",
       "means": "There's a meeting at three this afternoon.",
       "words": [
@@ -7133,7 +7274,9 @@
     {
       "id": "h3-12-5",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "shi"
+      ],
       "text": "他是公共汽车司机。",
       "means": "He's a bus driver.",
       "words": [
@@ -7200,7 +7343,9 @@
     {
       "id": "h3-12-6",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "银行在医院旁边。",
       "means": "The bank is next to the hospital.",
       "words": [
@@ -7267,7 +7412,9 @@
     {
       "id": "h3-13-1",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "我需要你的帮助。",
       "means": "I need your help.",
       "words": [
@@ -7339,7 +7486,10 @@
     {
       "id": "h3-13-2",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "shi",
+        "measure-words"
+      ],
       "text": "这是一个好机会。",
       "means": "This is a good chance.",
       "words": [
@@ -7422,7 +7572,10 @@
     {
       "id": "h3-13-3",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "question-ma",
+        "measure-words"
+      ],
       "text": "这个工作他今天能完成吗？",
       "means": "Can he finish this work today?",
       "words": [
@@ -7521,7 +7674,10 @@
     {
       "id": "h3-13-4",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "negative-mei",
+        "hai"
+      ],
       "text": "我们还没决定。",
       "means": "We haven't decided yet.",
       "words": [
@@ -7588,7 +7744,9 @@
     {
       "id": "h3-13-5",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "le"
+      ],
       "text": "经理同意了。",
       "means": "The manager agreed.",
       "words": [
@@ -7643,7 +7801,10 @@
     {
       "id": "h3-13-6",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "you",
+        "measure-words"
+      ],
       "text": "我们有办法解决这个问题。",
       "means": "We have a way to solve this problem.",
       "words": [
@@ -7733,7 +7894,9 @@
     {
       "id": "h3-14-1",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "measure-words"
+      ],
       "text": "我认为这个办法很好。",
       "means": "I think this way is very good.",
       "words": [
@@ -7824,7 +7987,10 @@
     {
       "id": "h3-14-2",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "shi",
+        "negative-bu"
+      ],
       "text": "其实他不是老师，他是学生。",
       "means": "Actually he isn't a teacher, he's a student.",
       "words": [
@@ -7920,7 +8086,9 @@
     {
       "id": "h3-14-3",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "question-ma"
+      ],
       "text": "你能来吗？当然可以！",
       "means": "Can you come? Of course!",
       "words": [
@@ -8002,7 +8170,9 @@
     {
       "id": "h3-14-4",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "明天我一定去。",
       "means": "I'll definitely go tomorrow.",
       "words": [
@@ -8068,7 +8238,9 @@
     {
       "id": "h3-14-5",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "你应该多休息。",
       "means": "You should rest more.",
       "words": [
@@ -8134,7 +8306,10 @@
     {
       "id": "h3-14-6",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "negative-bu",
+        "le"
+      ],
       "text": "我以为你不来了。",
       "means": "I thought you weren't coming.",
       "words": [
@@ -8216,7 +8391,10 @@
     {
       "id": "h3-15-1",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "you",
+        "measure-words"
+      ],
       "text": "一年有四个季节。",
       "means": "A year has four seasons.",
       "words": [
@@ -8299,7 +8477,10 @@
     {
       "id": "h3-15-2",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "question-words",
+        "measure-words"
+      ],
       "text": "春、夏、秋、冬，你最喜欢哪个？",
       "means": "Spring, summer, autumn, winter: which do you like best?",
       "words": [
@@ -8406,7 +8587,9 @@
     {
       "id": "h3-15-3",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "le"
+      ],
       "text": "春天来了，天气很好。",
       "means": "Spring has come, and the weather is nice.",
       "words": [
@@ -8489,7 +8672,9 @@
     {
       "id": "h3-15-4",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "北京的夏天很热。",
       "means": "Summers in Beijing are very hot.",
       "words": [
@@ -8564,7 +8749,10 @@
     {
       "id": "h3-15-5",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "negative-bu",
+        "ye"
+      ],
       "text": "秋天不冷也不热。",
       "means": "Autumn is neither cold nor hot.",
       "words": [
@@ -8647,7 +8835,9 @@
     {
       "id": "h3-15-6",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "冬天常常下雪。",
       "means": "It often snows in winter.",
       "words": [
@@ -8706,7 +8896,9 @@
     {
       "id": "h3-16-1",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "you"
+      ],
       "text": "今天天上有很多云。",
       "means": "There are lots of clouds in the sky today.",
       "words": [
@@ -8797,7 +8989,9 @@
     {
       "id": "h3-16-2",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "le"
+      ],
       "text": "太阳出来了。",
       "means": "The sun has come out.",
       "words": [
@@ -8855,7 +9049,9 @@
     {
       "id": "h3-16-3",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "you"
+      ],
       "text": "今天晚上有月亮。",
       "means": "There's a moon tonight.",
       "words": [
@@ -8922,7 +9118,9 @@
     {
       "id": "h3-16-4",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "le"
+      ],
       "text": "外面刮大风了。",
       "means": "It's gotten very windy outside.",
       "words": [
@@ -8996,7 +9194,9 @@
     {
       "id": "h3-16-5",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "le"
+      ],
       "text": "天气突然变冷了。",
       "means": "The weather suddenly turned cold.",
       "words": [
@@ -9071,7 +9271,9 @@
     {
       "id": "h3-16-6",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "le"
+      ],
       "text": "今天冷极了。",
       "means": "It's extremely cold today.",
       "words": [
@@ -9138,7 +9340,9 @@
     {
       "id": "h3-17-1",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "you"
+      ],
       "text": "公园里有很多树。",
       "means": "There are lots of trees in the park.",
       "words": [
@@ -9221,7 +9425,10 @@
     {
       "id": "h3-17-2",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "dou",
+        "and-he"
+      ],
       "text": "草和花都很漂亮。",
       "means": "The grass and the flowers are both pretty.",
       "words": [
@@ -9303,7 +9510,9 @@
     {
       "id": "h3-17-3",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "you"
+      ],
       "text": "河里有很多鱼。",
       "means": "There are lots of fish in the river.",
       "words": [
@@ -9386,7 +9595,9 @@
     {
       "id": "h3-17-4",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "you"
+      ],
       "text": "树上有鸟。",
       "means": "There are birds in the tree.",
       "words": [
@@ -9453,7 +9664,9 @@
     {
       "id": "h3-17-5",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "question-words"
+      ],
       "text": "你喜欢什么动物？",
       "means": "What animals do you like?",
       "words": [
@@ -9520,7 +9733,9 @@
     {
       "id": "h3-17-6",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "want"
+      ],
       "text": "我想去看熊猫。",
       "means": "I want to go and see pandas.",
       "words": [
@@ -9595,7 +9810,9 @@
     {
       "id": "h3-17-7",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "want"
+      ],
       "text": "她想买一些花。",
       "means": "She wants to buy some flowers.",
       "words": [
@@ -9675,7 +9892,9 @@
     {
       "id": "h3-18-1",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "comparison-bi"
+      ],
       "text": "他比我矮。",
       "means": "He's shorter than me.",
       "words": [
@@ -9741,7 +9960,9 @@
     {
       "id": "h3-18-2",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "you"
+      ],
       "text": "她很瘦，他有一点儿胖。",
       "means": "She's very thin, and he's a bit plump.",
       "words": [
@@ -9829,7 +10050,9 @@
     {
       "id": "h3-18-3",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "你妈妈很年轻。",
       "means": "Your mom is very young.",
       "words": [
@@ -9896,7 +10119,9 @@
     {
       "id": "h3-18-4",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "measure-words"
+      ],
       "text": "那个孩子很可爱。",
       "means": "That child is very cute.",
       "words": [
@@ -9971,7 +10196,9 @@
     {
       "id": "h3-18-5",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "他很聪明，一看就懂。",
       "means": "He's smart and understands at a glance.",
       "words": [
@@ -10061,7 +10288,9 @@
     {
       "id": "h3-18-6",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "我的猫很胖。",
       "means": "My cat is very plump.",
       "words": [
@@ -10133,7 +10362,9 @@
     {
       "id": "h3-19-1",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "她的头发很长。",
       "means": "Her hair is very long.",
       "words": [
@@ -10205,7 +10436,9 @@
     {
       "id": "h3-19-2",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "他的脸很红。",
       "means": "His face is very red.",
       "words": [
@@ -10277,7 +10510,9 @@
     {
       "id": "h3-19-3",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "他的鼻子很大。",
       "means": "His nose is very big.",
       "words": [
@@ -10349,7 +10584,9 @@
     {
       "id": "h3-19-4",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "小狗的耳朵很长。",
       "means": "The puppy's ears are very long.",
       "words": [
@@ -10429,7 +10666,10 @@
     {
       "id": "h3-19-5",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "you",
+        "measure-words"
+      ],
       "text": "我家有四口人。",
       "means": "There are four people in my family.",
       "words": [
@@ -10512,7 +10752,9 @@
     {
       "id": "h3-19-6",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "我的腿很长。",
       "means": "My legs are very long.",
       "words": [
@@ -10584,7 +10826,9 @@
     {
       "id": "h3-19-7",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "他的脚很大。",
       "means": "His feet are very big.",
       "words": [
@@ -10656,7 +10900,9 @@
     {
       "id": "h3-20-1",
       "topic": "health",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我头很疼。",
       "means": "I have a bad headache.",
       "words": [
@@ -10723,7 +10969,9 @@
     {
       "id": "h3-20-2",
       "topic": "health",
-      "concepts": [],
+      "concepts": [
+        "le"
+      ],
       "text": "我感冒了。",
       "means": "I've caught a cold.",
       "words": [
@@ -10781,7 +11029,10 @@
     {
       "id": "h3-20-3",
       "topic": "health",
-      "concepts": [],
+      "concepts": [
+        "negative-bu",
+        "le"
+      ],
       "text": "他发烧了，不舒服。",
       "means": "He has a fever and doesn't feel well.",
       "words": [
@@ -10856,7 +11107,9 @@
     {
       "id": "h3-20-4",
       "topic": "health",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "你的身体很健康。",
       "means": "You're very healthy.",
       "words": [
@@ -10928,7 +11181,10 @@
     {
       "id": "h3-20-5",
       "topic": "health",
-      "concepts": [],
+      "concepts": [
+        "want",
+        "give-gei"
+      ],
       "text": "医生要给我检查身体。",
       "means": "The doctor is going to examine me.",
       "words": [
@@ -11010,7 +11266,11 @@
     {
       "id": "h3-20-6",
       "topic": "health",
-      "concepts": [],
+      "concepts": [
+        "question-ma",
+        "de",
+        "hai"
+      ],
       "text": "你的脚还疼吗？",
       "means": "Does your foot still hurt?",
       "words": [
@@ -11090,7 +11350,9 @@
     {
       "id": "h3-21-1",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "le"
+      ],
       "text": "妈妈生气了。",
       "means": "Mom got angry.",
       "words": [
@@ -11148,7 +11410,9 @@
     {
       "id": "h3-21-2",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我很害怕。",
       "means": "I'm very scared.",
       "words": [
@@ -11207,7 +11471,9 @@
     {
       "id": "h3-21-3",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "negative-mei"
+      ],
       "text": "别担心，没问题。",
       "means": "Don't worry, no problem.",
       "words": [
@@ -11274,7 +11540,9 @@
     {
       "id": "h3-21-4",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "want"
+      ],
       "text": "他很着急，因为他要去机场。",
       "means": "He's anxious because he has to go to the airport.",
       "words": [
@@ -11373,7 +11641,10 @@
     {
       "id": "h3-21-5",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "le",
+        "de"
+      ],
       "text": "她的小狗病了，她很难过。",
       "means": "Her puppy is sick, and she's very sad.",
       "words": [
@@ -11474,7 +11745,9 @@
     {
       "id": "h3-21-6",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "老师对我的成绩很满意。",
       "means": "The teacher is very satisfied with my grades.",
       "words": [
@@ -11561,7 +11834,9 @@
     {
       "id": "h3-21-7",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "le"
+      ],
       "text": "孩子哭了。",
       "means": "The child is crying.",
       "words": [
@@ -11619,7 +11894,9 @@
     {
       "id": "h3-22-1",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "我家在中国的北方。",
       "means": "My home is in the north of China.",
       "words": [
@@ -11702,7 +11979,9 @@
     {
       "id": "h3-22-2",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "太阳从东边出来。",
       "means": "The sun comes up from the east.",
       "words": [
@@ -11777,7 +12056,10 @@
     {
       "id": "h3-22-3",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "you",
+        "measure-words"
+      ],
       "text": "西边有一家银行。",
       "means": "There's a bank to the west.",
       "words": [
@@ -11860,7 +12142,10 @@
     {
       "id": "h3-22-4",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "de",
+        "comparison-bi"
+      ],
       "text": "南边的天气比北边热。",
       "means": "The weather in the south is hotter than in the north.",
       "words": [
@@ -11958,7 +12243,9 @@
     {
       "id": "h3-22-5",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我家在学校附近。",
       "means": "My home is near the school.",
       "words": [
@@ -12032,7 +12319,9 @@
     {
       "id": "h3-22-6",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "measure-words"
+      ],
       "text": "这条街道很长。",
       "means": "This street is very long.",
       "words": [
@@ -12107,7 +12396,9 @@
     {
       "id": "h3-22-7",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "and-he"
+      ],
       "text": "银行在医院和学校中间。",
       "means": "The bank is between the hospital and the school.",
       "words": [
@@ -12190,7 +12481,9 @@
     {
       "id": "h3-23-1",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我坐地铁去上班。",
       "means": "I take the subway to work.",
       "words": [
@@ -12265,7 +12558,9 @@
     {
       "id": "h3-23-2",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "shi"
+      ],
       "text": "下一站是学校。",
       "means": "The next stop is the school.",
       "words": [
@@ -12340,7 +12635,10 @@
     {
       "id": "h3-23-3",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "ye",
+        "measure-words"
+      ],
       "text": "这个城市很大，也很漂亮。",
       "means": "This city is big and pretty too.",
       "words": [
@@ -12439,7 +12737,10 @@
     {
       "id": "h3-23-4",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "question-ma",
+        "you"
+      ],
       "text": "你有地图吗？",
       "means": "Do you have a map?",
       "words": [
@@ -12506,7 +12807,10 @@
     {
       "id": "h3-23-5",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "negative-mei",
+        "measure-words"
+      ],
       "text": "这个地方我没来过。",
       "means": "I've never been to this place.",
       "words": [
@@ -12596,7 +12900,10 @@
     {
       "id": "h3-23-6",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "you",
+        "measure-words"
+      ],
       "text": "我家有两辆车。",
       "means": "My family has two cars.",
       "words": [
@@ -12679,7 +12986,9 @@
     {
       "id": "h3-24-1",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我家在五楼。",
       "means": "My home is on the fifth floor.",
       "words": [
@@ -12754,7 +13063,9 @@
     {
       "id": "h3-24-2",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "you"
+      ],
       "text": "楼里有电梯。",
       "means": "There's an elevator in the building.",
       "words": [
@@ -12821,7 +13132,10 @@
     {
       "id": "h3-24-3",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "de",
+        "measure-words"
+      ],
       "text": "我的办公室在十层。",
       "means": "My office is on the tenth floor.",
       "words": [
@@ -12900,7 +13214,9 @@
     {
       "id": "h3-24-4",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "超市里的东西很便宜。",
       "means": "The things in the supermarket are cheap.",
       "words": [
@@ -12982,7 +13298,9 @@
     {
       "id": "h3-24-5",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "measure-words"
+      ],
       "text": "这家宾馆很干净。",
       "means": "This hotel is very clean.",
       "words": [
@@ -13057,7 +13375,10 @@
     {
       "id": "h3-24-6",
       "topic": "out",
-      "concepts": [],
+      "concepts": [
+        "you",
+        "measure-words"
+      ],
       "text": "楼下有一个小花园。",
       "means": "There's a small garden downstairs.",
       "words": [
@@ -13148,7 +13469,9 @@
     {
       "id": "h3-25-1",
       "topic": "travel",
-      "concepts": [],
+      "concepts": [
+        "want"
+      ],
       "text": "坐飞机要带护照。",
       "means": "You need to bring your passport to fly.",
       "words": [
@@ -13223,7 +13546,9 @@
     {
       "id": "h3-25-2",
       "topic": "travel",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "我的行李箱很重。",
       "means": "My suitcase is very heavy.",
       "words": [
@@ -13295,7 +13620,9 @@
     {
       "id": "h3-25-3",
       "topic": "travel",
-      "concepts": [],
+      "concepts": [
+        "measure-words"
+      ],
       "text": "他带着一个大行李箱。",
       "means": "He's carrying a big suitcase.",
       "words": [
@@ -13386,7 +13713,9 @@
     {
       "id": "h3-25-4",
       "topic": "travel",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "火车经过很多城市。",
       "means": "The train passes through many cities.",
       "words": [
@@ -13461,7 +13790,9 @@
     {
       "id": "h3-25-5",
       "topic": "travel",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我们明天早上离开北京。",
       "means": "We leave Beijing tomorrow morning.",
       "words": [
@@ -13535,7 +13866,9 @@
     {
       "id": "h3-25-6",
       "topic": "travel",
-      "concepts": [],
+      "concepts": [
+        "le"
+      ],
       "text": "我迟到了，对不起。",
       "means": "I'm late, sorry.",
       "words": [
@@ -13602,7 +13935,9 @@
     {
       "id": "h3-26-1",
       "topic": "travel",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "明天我们去爬山。",
       "means": "We're going hiking tomorrow.",
       "words": [
@@ -13669,7 +14004,9 @@
     {
       "id": "h3-26-2",
       "topic": "travel",
-      "concepts": [],
+      "concepts": [
+        "le"
+      ],
       "text": "我带了照相机。",
       "means": "I brought a camera.",
       "words": [
@@ -13736,7 +14073,9 @@
     {
       "id": "h3-26-3",
       "topic": "travel",
-      "concepts": [],
+      "concepts": [
+        "measure-words"
+      ],
       "text": "这张照片很漂亮。",
       "means": "This photo is very pretty.",
       "words": [
@@ -13810,7 +14149,9 @@
     {
       "id": "h3-26-4",
       "topic": "travel",
-      "concepts": [],
+      "concepts": [
+        "can"
+      ],
       "text": "他会骑马。",
       "means": "He can ride a horse.",
       "words": [
@@ -13877,7 +14218,9 @@
     {
       "id": "h3-26-5",
       "topic": "travel",
-      "concepts": [],
+      "concepts": [
+        "you"
+      ],
       "text": "山上有很多马。",
       "means": "There are lots of horses on the mountain.",
       "words": [
@@ -13960,7 +14303,10 @@
     {
       "id": "h3-26-6",
       "topic": "travel",
-      "concepts": [],
+      "concepts": [
+        "want",
+        "give-gei"
+      ],
       "text": "我想给你看照片。",
       "means": "I want to show you the photos.",
       "words": [
@@ -14042,7 +14388,11 @@
     {
       "id": "h3-27-1",
       "topic": "free",
-      "concepts": [],
+      "concepts": [
+        "shi",
+        "question-words",
+        "de"
+      ],
       "text": "你的爱好是什么？",
       "means": "What's your hobby?",
       "words": [
@@ -14114,7 +14464,9 @@
     {
       "id": "h3-27-2",
       "topic": "free",
-      "concepts": [],
+      "concepts": [
+        "you"
+      ],
       "text": "我对音乐很有兴趣。",
       "means": "I'm very interested in music.",
       "words": [
@@ -14196,7 +14548,9 @@
     {
       "id": "h3-27-3",
       "topic": "free",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "他常常玩游戏。",
       "means": "He often plays games.",
       "words": [
@@ -14263,7 +14617,9 @@
     {
       "id": "h3-27-4",
       "topic": "free",
-      "concepts": [],
+      "concepts": [
+        "measure-words"
+      ],
       "text": "这个电视节目很好看。",
       "means": "This TV show is very good.",
       "words": [
@@ -14346,7 +14702,10 @@
     {
       "id": "h3-27-5",
       "topic": "free",
-      "concepts": [],
+      "concepts": [
+        "you",
+        "measure-words"
+      ],
       "text": "明天有一个表演。",
       "means": "There's a performance tomorrow.",
       "words": [
@@ -14421,7 +14780,10 @@
     {
       "id": "h3-27-6",
       "topic": "free",
-      "concepts": [],
+      "concepts": [
+        "want",
+        "measure-words"
+      ],
       "text": "我想参加这次比赛。",
       "means": "I want to take part in this competition.",
       "words": [
@@ -14504,7 +14866,9 @@
     {
       "id": "h3-27-7",
       "topic": "free",
-      "concepts": [],
+      "concepts": [
+        "question-words"
+      ],
       "text": "比赛几点开始？",
       "means": "What time does the match start?",
       "words": [
@@ -14571,7 +14935,9 @@
     {
       "id": "h3-28-1",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我以前住在上海。",
       "means": "I used to live in Shanghai.",
       "words": [
@@ -14645,7 +15011,9 @@
     {
       "id": "h3-28-2",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "want"
+      ],
       "text": "以后我想去中国学习。",
       "means": "In the future I want to go to China to study.",
       "words": [
@@ -14728,7 +15096,9 @@
     {
       "id": "h3-28-3",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "hai"
+      ],
       "text": "他刚才还在这儿。",
       "means": "He was still here a moment ago.",
       "words": [
@@ -14803,7 +15173,9 @@
     {
       "id": "h3-28-4",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "please-qing"
+      ],
       "text": "请等一会儿，我马上来。",
       "means": "Please wait a moment, I'll be right there.",
       "words": [
@@ -14886,7 +15258,9 @@
     {
       "id": "h3-28-5",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "le"
+      ],
       "text": "我们等了很久了。",
       "means": "We've waited a long time.",
       "words": [
@@ -14969,7 +15343,9 @@
     {
       "id": "h3-28-6",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "le"
+      ],
       "text": "他终于来了。",
       "means": "He's finally here.",
       "words": [
@@ -15035,7 +15411,9 @@
     {
       "id": "h3-29-1",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我经常在家看电影。",
       "means": "I often watch movies at home.",
       "words": [
@@ -15118,7 +15496,9 @@
     {
       "id": "h3-29-2",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "他总是很忙。",
       "means": "He's always busy.",
       "words": [
@@ -15185,7 +15565,9 @@
     {
       "id": "h3-29-3",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "她一直在学中文。",
       "means": "She's been studying Chinese all along.",
       "words": [
@@ -15259,7 +15641,9 @@
     {
       "id": "h3-29-4",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "最近天气很好。",
       "means": "The weather has been nice lately.",
       "words": [
@@ -15325,7 +15709,10 @@
     {
       "id": "h3-29-5",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "question-words",
+        "want"
+      ],
       "text": "周末你想做什么？",
       "means": "What do you want to do at the weekend?",
       "words": [
@@ -15399,7 +15786,10 @@
     {
       "id": "h3-29-6",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "question-words",
+        "le"
+      ],
       "text": "你怎么又来了？",
       "means": "Why are you here again?",
       "words": [
@@ -15474,7 +15864,9 @@
     {
       "id": "h3-29-7",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "他八点才起床。",
       "means": "He doesn't get up until eight.",
       "words": [
@@ -15549,7 +15941,9 @@
     {
       "id": "h3-30-1",
       "topic": "home",
-      "concepts": [],
+      "concepts": [
+        "measure-words"
+      ],
       "text": "我每天刷牙两次。",
       "means": "I brush my teeth twice a day.",
       "words": [
@@ -15640,7 +16034,9 @@
     {
       "id": "h3-30-2",
       "topic": "home",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "他在洗澡。",
       "means": "He's taking a bath.",
       "words": [
@@ -15699,7 +16095,10 @@
     {
       "id": "h3-30-3",
       "topic": "home",
-      "concepts": [],
+      "concepts": [
+        "question-words",
+        "de"
+      ],
       "text": "这里的洗手间在哪儿？",
       "means": "Where's the restroom here?",
       "words": [
@@ -15779,7 +16178,9 @@
     {
       "id": "h3-30-4",
       "topic": "home",
-      "concepts": [],
+      "concepts": [
+        "please-qing"
+      ],
       "text": "请关灯。",
       "means": "Please turn off the light.",
       "words": [
@@ -15837,7 +16238,10 @@
     {
       "id": "h3-30-5",
       "topic": "home",
-      "concepts": [],
+      "concepts": [
+        "le",
+        "suggestion-ba"
+      ],
       "text": "太热了，打开空调吧。",
       "means": "It's too hot, turn on the air conditioning.",
       "words": [
@@ -15920,7 +16324,9 @@
     {
       "id": "h3-30-6",
       "topic": "home",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我晚上常常上网。",
       "means": "I often go online in the evening.",
       "words": [
@@ -15986,7 +16392,11 @@
     {
       "id": "h3-31-1",
       "topic": "shopping",
-      "concepts": [],
+      "concepts": [
+        "shi",
+        "de",
+        "measure-words"
+      ],
       "text": "这件衬衫是蓝的。",
       "means": "This shirt is blue.",
       "words": [
@@ -16069,7 +16479,10 @@
     {
       "id": "h3-31-2",
       "topic": "shopping",
-      "concepts": [],
+      "concepts": [
+        "shi",
+        "de"
+      ],
       "text": "草是绿的。",
       "means": "Grass is green.",
       "words": [
@@ -16136,7 +16549,10 @@
     {
       "id": "h3-31-3",
       "topic": "shopping",
-      "concepts": [],
+      "concepts": [
+        "le",
+        "de"
+      ],
       "text": "我的手机太旧了。",
       "means": "My phone is too old.",
       "words": [
@@ -16216,7 +16632,10 @@
     {
       "id": "h3-31-4",
       "topic": "shopping",
-      "concepts": [],
+      "concepts": [
+        "question-ma",
+        "le"
+      ],
       "text": "下雨了，你带伞了吗？",
       "means": "It's raining. Did you bring an umbrella?",
       "words": [
@@ -16307,7 +16726,10 @@
     {
       "id": "h3-31-5",
       "topic": "shopping",
-      "concepts": [],
+      "concepts": [
+        "want",
+        "give-gei"
+      ],
       "text": "我想给朋友写信。",
       "means": "I want to write my friend a letter.",
       "words": [
@@ -16390,7 +16812,11 @@
     {
       "id": "h3-31-6",
       "topic": "shopping",
-      "concepts": [],
+      "concepts": [
+        "shi",
+        "de",
+        "give-gei"
+      ],
       "text": "这是给你的礼物。",
       "means": "This is a gift for you.",
       "words": [
@@ -16473,7 +16899,10 @@
     {
       "id": "h3-31-7",
       "topic": "shopping",
-      "concepts": [],
+      "concepts": [
+        "want",
+        "measure-words"
+      ],
       "text": "我想买一张画。",
       "means": "I want to buy a picture.",
       "words": [
@@ -16556,7 +16985,9 @@
     {
       "id": "h3-32-1",
       "topic": "shopping",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "现在两点半。",
       "means": "It's half past two.",
       "words": [
@@ -16622,7 +17053,9 @@
     {
       "id": "h3-32-2",
       "topic": "shopping",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "现在三点一刻。",
       "means": "It's a quarter past three.",
       "words": [
@@ -16696,7 +17129,9 @@
     {
       "id": "h3-32-3",
       "topic": "shopping",
-      "concepts": [],
+      "concepts": [
+        "le"
+      ],
       "text": "他数学考了九十分。",
       "means": "He got ninety in math.",
       "words": [
@@ -16779,7 +17214,9 @@
     {
       "id": "h3-32-4",
       "topic": "shopping",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我家离学校三百米。",
       "means": "My home is three hundred meters from school.",
       "words": [
@@ -16870,7 +17307,10 @@
     {
       "id": "h3-32-5",
       "topic": "shopping",
-      "concepts": [],
+      "concepts": [
+        "you",
+        "measure-words"
+      ],
       "text": "这个城市有两百万人。",
       "means": "This city has two million people.",
       "words": [
@@ -16969,7 +17409,9 @@
     {
       "id": "h3-32-6",
       "topic": "shopping",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "一共三十块。",
       "means": "That's thirty yuan altogether.",
       "words": [
@@ -17027,7 +17469,9 @@
     {
       "id": "h3-32-7",
       "topic": "shopping",
-      "concepts": [],
+      "concepts": [
+        "measure-words"
+      ],
       "text": "这本书十块五角。",
       "means": "This book is ten yuan fifty.",
       "words": [
@@ -17118,7 +17562,9 @@
     {
       "id": "h3-33-1",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我一般七点起床。",
       "means": "I usually get up at seven.",
       "words": [
@@ -17193,7 +17639,10 @@
     {
       "id": "h3-33-2",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "shi",
+        "de"
+      ],
       "text": "春节是中国的节日。",
       "means": "Spring Festival is a Chinese holiday.",
       "words": [
@@ -17268,7 +17717,10 @@
     {
       "id": "h3-33-3",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "want",
+        "measure-words"
+      ],
       "text": "学校要举行一个比赛。",
       "means": "The school is going to hold a competition.",
       "words": [
@@ -17351,7 +17803,9 @@
     {
       "id": "h3-33-4",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "question-words"
+      ],
       "text": "会议几点结束？",
       "means": "What time does the meeting end?",
       "words": [
@@ -17418,7 +17872,9 @@
     {
       "id": "h3-33-5",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "measure-words"
+      ],
       "text": "我们一共三位。",
       "means": "There are three of us.",
       "words": [
@@ -17485,7 +17941,9 @@
     {
       "id": "h3-33-6",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "他们明年结婚。",
       "means": "They're getting married next year.",
       "words": [
@@ -17544,7 +18002,9 @@
     {
       "id": "h3-33-7",
       "topic": "time",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "祝你生日快乐！",
       "means": "Happy birthday!",
       "words": [
@@ -17611,7 +18071,9 @@
     {
       "id": "h3-34-1",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我打算明年去北京。",
       "means": "I plan to go to Beijing next year.",
       "words": [
@@ -17686,7 +18148,9 @@
     {
       "id": "h3-34-2",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "你必须马上去医院。",
       "means": "You must go to the hospital right away.",
       "words": [
@@ -17760,7 +18224,9 @@
     {
       "id": "h3-34-3",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "老师要求我们每天练习。",
       "means": "The teacher requires us to practice every day.",
       "words": [
@@ -17843,7 +18309,10 @@
     {
       "id": "h3-34-4",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "question-words",
+        "measure-words"
+      ],
       "text": "这两个办法，你选择哪个？",
       "means": "Of these two ways, which do you choose?",
       "words": [
@@ -17942,7 +18411,9 @@
     {
       "id": "h3-34-5",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "他表示同意。",
       "means": "He said he agreed.",
       "words": [
@@ -18000,7 +18471,9 @@
     {
       "id": "h3-34-6",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我愿意帮你。",
       "means": "I'm willing to help you.",
       "words": [
@@ -18066,7 +18539,10 @@
     {
       "id": "h3-34-7",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "negative-bu",
+        "measure-words"
+      ],
       "text": "他不敢一个人去。",
       "means": "He doesn't dare go alone.",
       "words": [
@@ -18153,7 +18629,9 @@
     {
       "id": "h3-35-1",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "他很关心我。",
       "means": "He cares about me a lot.",
       "words": [
@@ -18219,7 +18697,10 @@
     {
       "id": "h3-35-2",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "want",
+        "measure-words"
+      ],
       "text": "奶奶一个人在家，我们要照顾她。",
       "means": "Grandma is home alone, so we need to look after her.",
       "words": [
@@ -18330,7 +18811,10 @@
     {
       "id": "h3-35-3",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "question-ma",
+        "please-qing"
+      ],
       "text": "请帮忙，好吗？",
       "means": "Please help, okay?",
       "words": [
@@ -18397,7 +18881,9 @@
     {
       "id": "h3-35-4",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我相信你。",
       "means": "I believe you.",
       "words": [
@@ -18456,7 +18942,10 @@
     {
       "id": "h3-35-5",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "de",
+        "can"
+      ],
       "text": "你放心，我会来的。",
       "means": "Don't worry, I'll come.",
       "words": [
@@ -18539,7 +19028,11 @@
     {
       "id": "h3-35-6",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "le",
+        "dou",
+        "ne"
+      ],
       "text": "别人都去了，你呢？",
       "means": "Everyone else went. What about you?",
       "words": [
@@ -18622,7 +19115,9 @@
     {
       "id": "h3-35-7",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我自己做饭。",
       "means": "I cook for myself.",
       "words": [
@@ -18688,7 +19183,9 @@
     {
       "id": "h3-36-1",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "can"
+      ],
       "text": "他会讲中文。",
       "means": "He can speak Chinese.",
       "words": [
@@ -18755,7 +19252,9 @@
     {
       "id": "h3-36-2",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "她教我们中文。",
       "means": "She teaches us Chinese.",
       "words": [
@@ -18822,7 +19321,9 @@
     {
       "id": "h3-36-3",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "want"
+      ],
       "text": "我想了解中国。",
       "means": "I want to learn about China.",
       "words": [
@@ -18889,7 +19390,9 @@
     {
       "id": "h3-36-4",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "measure-words"
+      ],
       "text": "这个故事很有意思。",
       "means": "This story is very interesting.",
       "words": [
@@ -18964,7 +19467,9 @@
     {
       "id": "h3-36-5",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我每天看新闻。",
       "means": "I watch the news every day.",
       "words": [
@@ -19039,7 +19544,10 @@
     {
       "id": "h3-36-6",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "negative-bu",
+        "de"
+      ],
       "text": "我听不清楚他的声音。",
       "means": "I can't hear his voice clearly.",
       "words": [
@@ -19127,7 +19635,9 @@
     {
       "id": "h3-36-7",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "他说普通话说得很好。",
       "means": "He speaks Mandarin very well.",
       "words": [
@@ -19218,7 +19728,9 @@
     {
       "id": "h3-37-1",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "这里很安静。",
       "means": "It's very quiet here.",
       "words": [
@@ -19282,7 +19794,10 @@
     {
       "id": "h3-37-2",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "le",
+        "measure-words"
+      ],
       "text": "这张桌子太低了。",
       "means": "This table is too low.",
       "words": [
@@ -19365,7 +19880,9 @@
     {
       "id": "h3-37-3",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "他的头发很短。",
       "means": "His hair is very short.",
       "words": [
@@ -19437,7 +19954,9 @@
     {
       "id": "h3-37-4",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "坐地铁很方便。",
       "means": "Taking the subway is very convenient.",
       "words": [
@@ -19504,7 +20023,9 @@
     {
       "id": "h3-37-5",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "measure-words"
+      ],
       "text": "这个问题很奇怪。",
       "means": "This question is very strange.",
       "words": [
@@ -19579,7 +20100,11 @@
     {
       "id": "h3-37-6",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "shi",
+        "de",
+        "measure-words"
+      ],
       "text": "他是一个有名的老师。",
       "means": "He's a famous teacher.",
       "words": [
@@ -19670,7 +20195,9 @@
     {
       "id": "h3-37-7",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "measure-words"
+      ],
       "text": "这个菜特别好吃。",
       "means": "This dish is especially tasty.",
       "words": [
@@ -19744,7 +20271,9 @@
     {
       "id": "h3-38-1",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "学中文很重要。",
       "means": "Learning Chinese is very important.",
       "words": [
@@ -19811,7 +20340,10 @@
     {
       "id": "h3-38-2",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "shi",
+        "de"
+      ],
       "text": "他的主要工作是开车。",
       "means": "His main job is driving.",
       "words": [
@@ -19899,7 +20431,9 @@
     {
       "id": "h3-38-3",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我比较喜欢喝茶。",
       "means": "I rather like drinking tea.",
       "words": [
@@ -19973,7 +20507,9 @@
     {
       "id": "h3-38-4",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "我们的手机一样。",
       "means": "Our phones are the same.",
       "words": [
@@ -20037,7 +20573,10 @@
     {
       "id": "h3-38-5",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "de",
+        "measure-words"
+      ],
       "text": "这两个句子的意思相同。",
       "means": "These two sentences mean the same.",
       "words": [
@@ -20128,7 +20667,10 @@
     {
       "id": "h3-38-6",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "de",
+        "comparison-bi"
+      ],
       "text": "他的成绩比我差。",
       "means": "His grades are worse than mine.",
       "words": [
@@ -20207,7 +20749,10 @@
     {
       "id": "h3-38-7",
       "topic": "feelings",
-      "concepts": [],
+      "concepts": [
+        "le",
+        "dou"
+      ],
       "text": "其他人都来了。",
       "means": "The other people have all come.",
       "words": [
@@ -25640,7 +26185,10 @@
     {
       "id": "h3-49-1",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "shi",
+        "measure-words"
+      ],
       "text": "中国是一个大国家。",
       "means": "China is a big country.",
       "words": [
@@ -25723,7 +26271,9 @@
     {
       "id": "h3-49-2",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "you"
+      ],
       "text": "世界上有很多国家。",
       "means": "There are many countries in the world.",
       "words": [
@@ -25806,7 +26356,9 @@
     {
       "id": "h3-49-3",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我喜欢中国文化。",
       "means": "I like Chinese culture.",
       "words": [
@@ -25872,7 +26424,9 @@
     {
       "id": "h3-49-4",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "这里的环境很好。",
       "means": "The environment here is very good.",
       "words": [
@@ -25952,7 +26506,10 @@
     {
       "id": "h3-49-5",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "shi",
+        "measure-words"
+      ],
       "text": "每天运动是一个好习惯。",
       "means": "Exercising every day is a good habit.",
       "words": [
@@ -26051,7 +26608,9 @@
     {
       "id": "h3-49-6",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "can"
+      ],
       "text": "吃太多会影响健康。",
       "means": "Eating too much will affect your health.",
       "words": [
@@ -26133,7 +26692,10 @@
     {
       "id": "h3-49-7",
       "topic": "people",
-      "concepts": [],
+      "concepts": [
+        "you",
+        "measure-words"
+      ],
       "text": "这个药很有作用。",
       "means": "This medicine is very effective.",
       "words": [
@@ -26216,7 +26778,10 @@
     {
       "id": "h3-50-1",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "de",
+        "want"
+      ],
       "text": "我想提高我的中文水平。",
       "means": "I want to improve my Chinese level.",
       "words": [
@@ -26303,7 +26868,9 @@
     {
       "id": "h3-50-2",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "他的中文水平很高。",
       "means": "His Chinese level is very high.",
       "words": [
@@ -26383,7 +26950,9 @@
     {
       "id": "h3-50-3",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "这里的变化很大。",
       "means": "The changes here are big.",
       "words": [
@@ -26463,7 +27032,9 @@
     {
       "id": "h3-50-4",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "le"
+      ],
       "text": "天上出现了很多云。",
       "means": "Lots of clouds have appeared in the sky.",
       "words": [
@@ -26554,7 +27125,9 @@
     {
       "id": "h3-50-5",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "negative-bu"
+      ],
       "text": "我发现手机不在桌子上。",
       "means": "I found that my phone isn't on the table.",
       "words": [
@@ -26645,7 +27218,9 @@
     {
       "id": "h3-50-6",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "每天锻炼对身体好。",
       "means": "Exercising every day is good for your health.",
       "words": [
@@ -26728,7 +27303,9 @@
     {
       "id": "h3-50-7",
       "topic": "work",
-      "concepts": [],
+      "concepts": [
+        "negative-mei"
+      ],
       "text": "过去，这里没有地铁。",
       "means": "In the past, there was no subway here.",
       "words": [
@@ -26800,7 +27377,9 @@
     {
       "id": "h3-51-1",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "我们的关系很好。",
       "means": "Our relationship is very good.",
       "words": [
@@ -26872,7 +27451,11 @@
     {
       "id": "h3-51-2",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "de",
+        "want",
+        "measure-words"
+      ],
       "text": "我想看一本关于中国的书。",
       "means": "I want to read a book about China.",
       "words": [
@@ -26979,7 +27562,9 @@
     {
       "id": "h3-51-3",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "根据地图，银行就在前面。",
       "means": "According to the map, the bank is just ahead.",
       "words": [
@@ -27062,7 +27647,9 @@
     {
       "id": "h3-51-4",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "measure-words"
+      ],
       "text": "这个礼物使她很高兴。",
       "means": "This gift made her very happy.",
       "words": [
@@ -27153,7 +27740,9 @@
     {
       "id": "h3-51-5",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "他像他爸爸。",
       "means": "He's like his dad.",
       "words": [
@@ -27219,7 +27808,9 @@
     {
       "id": "h3-51-6",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "le"
+      ],
       "text": "我在路上遇到了朋友。",
       "means": "I ran into a friend on the road.",
       "words": [
@@ -27310,7 +27901,9 @@
     {
       "id": "h3-51-7",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "question-words"
+      ],
       "text": "我们明天在哪儿见面？",
       "means": "Where shall we meet tomorrow?",
       "words": [
@@ -27385,7 +27978,9 @@
     {
       "id": "h3-52-1",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "今天天气真好啊！",
       "means": "What nice weather today!",
       "words": [
@@ -27460,7 +28055,9 @@
     {
       "id": "h3-52-2",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "这里多么漂亮啊！",
       "means": "How pretty it is here!",
       "words": [
@@ -27532,7 +28129,9 @@
     {
       "id": "h3-52-3",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "measure-words"
+      ],
       "text": "这个菜很好吃，而且很便宜。",
       "means": "This dish is tasty, and cheap too.",
       "words": [
@@ -27631,7 +28230,9 @@
     {
       "id": "h3-52-4",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "dou"
+      ],
       "text": "我几乎每天都去公园。",
       "means": "I go to the park almost every day.",
       "words": [
@@ -27722,7 +28323,9 @@
     {
       "id": "h3-52-5",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "comparison-bi"
+      ],
       "text": "今天比昨天更冷。",
       "means": "Today is even colder than yesterday.",
       "words": [
@@ -27797,7 +28400,9 @@
     {
       "id": "h3-52-6",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "want"
+      ],
       "text": "我只想休息一下。",
       "means": "I just want to rest a bit.",
       "words": [
@@ -27872,7 +28477,9 @@
     {
       "id": "h3-52-7",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我跟朋友去看电影。",
       "means": "I'm going to the movies with a friend.",
       "words": [
@@ -27955,7 +28562,9 @@
     {
       "id": "h3-53-1",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "de"
+      ],
       "text": "我的包在椅子上。",
       "means": "My bag is on the chair.",
       "words": [
@@ -28035,7 +28644,9 @@
     {
       "id": "h3-53-2",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "他在看电子书。",
       "means": "He's reading an e-book.",
       "words": [
@@ -28109,7 +28720,9 @@
     {
       "id": "h3-53-3",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "negative-bu"
+      ],
       "text": "这段话我不明白。",
       "means": "I don't understand this passage.",
       "words": [
@@ -28192,7 +28805,9 @@
     {
       "id": "h3-53-4",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我用手机看书。",
       "means": "I read books on my phone.",
       "words": [
@@ -28267,7 +28882,10 @@
     {
       "id": "h3-53-5",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "question-words",
+        "measure-words"
+      ],
       "text": "你喜欢哪种水果？",
       "means": "What kind of fruit do you like?",
       "words": [
@@ -28342,7 +28960,9 @@
     {
       "id": "h3-53-6",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "svo"
+      ],
       "text": "我去机场接朋友。",
       "means": "I'm going to the airport to pick up a friend.",
       "words": [
@@ -28416,7 +29036,10 @@
     {
       "id": "h3-53-7",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "shi",
+        "de"
+      ],
       "text": "老王是我的邻居。",
       "means": "Old Wang is my neighbor.",
       "words": [
@@ -28496,7 +29119,10 @@
     {
       "id": "h3-53-8",
       "topic": "talk",
-      "concepts": [],
+      "concepts": [
+        "question-words",
+        "negative-bu"
+      ],
       "text": "你为什么不来？",
       "means": "Why aren't you coming?",
       "words": [
@@ -28564,7 +29190,7 @@
     {
       "id": "h3-01",
       "title": "Putting things away",
-      "unit": "home",
+      "unit": "p01",
       "theme": "home",
       "words": [
         {
@@ -28627,7 +29253,7 @@
     {
       "id": "h3-02",
       "title": "In the kitchen",
-      "unit": "home",
+      "unit": "p01",
       "theme": "home",
       "words": [
         {
@@ -28694,7 +29320,7 @@
     {
       "id": "h3-03",
       "title": "Noodles, cake and fruit",
-      "unit": "home",
+      "unit": "p01",
       "theme": "food",
       "words": [
         {
@@ -28768,7 +29394,7 @@
     {
       "id": "h3-04",
       "title": "Taste and hunger",
-      "unit": "home",
+      "unit": "p01",
       "theme": "food",
       "words": [
         {
@@ -28828,7 +29454,7 @@
     {
       "id": "h3-05",
       "title": "Moving, borrowing, breaking",
-      "unit": "home",
+      "unit": "p01",
       "theme": "home",
       "words": [
         {
@@ -28884,7 +29510,7 @@
     {
       "id": "h3-06",
       "title": "Family and neighbors",
-      "unit": "family",
+      "unit": "p01",
       "theme": "people",
       "words": [
         {
@@ -28958,7 +29584,7 @@
     {
       "id": "h3-07",
       "title": "Clothes",
-      "unit": "family",
+      "unit": "p01",
       "theme": "shopping",
       "words": [
         {
@@ -29032,7 +29658,7 @@
     {
       "id": "h3-08",
       "title": "School",
-      "unit": "school",
+      "unit": "p01",
       "theme": "work",
       "words": [
         {
@@ -29100,7 +29726,7 @@
     {
       "id": "h3-09",
       "title": "Studying",
-      "unit": "school",
+      "unit": "p01",
       "theme": "work",
       "words": [
         {
@@ -29167,7 +29793,7 @@
     {
       "id": "h3-10",
       "title": "Understanding",
-      "unit": "school",
+      "unit": "p01",
       "theme": "talk",
       "words": [
         {
@@ -29227,7 +29853,7 @@
     {
       "id": "h3-11",
       "title": "School subjects",
-      "unit": "school",
+      "unit": "p01",
       "theme": "work",
       "words": [
         {
@@ -29287,7 +29913,7 @@
     {
       "id": "h3-12",
       "title": "At work",
-      "unit": "school",
+      "unit": "p01",
       "theme": "work",
       "words": [
         {
@@ -29347,7 +29973,7 @@
     {
       "id": "h3-13",
       "title": "Getting things done",
-      "unit": "school",
+      "unit": "p01",
       "theme": "work",
       "words": [
         {
@@ -29414,7 +30040,7 @@
     {
       "id": "h3-14",
       "title": "What I think",
-      "unit": "school",
+      "unit": "p01",
       "theme": "talk",
       "words": [
         {
@@ -29474,7 +30100,7 @@
     {
       "id": "h3-15",
       "title": "Four seasons",
-      "unit": "nature",
+      "unit": "p02",
       "theme": "time",
       "words": [
         {
@@ -29555,7 +30181,7 @@
     {
       "id": "h3-16",
       "title": "Weather",
-      "unit": "nature",
+      "unit": "p02",
       "theme": "time",
       "words": [
         {
@@ -29622,7 +30248,7 @@
     {
       "id": "h3-17",
       "title": "Nature and animals",
-      "unit": "nature",
+      "unit": "p02",
       "theme": "out",
       "words": [
         {
@@ -29690,7 +30316,7 @@
     {
       "id": "h3-18",
       "title": "How people look",
-      "unit": "nature",
+      "unit": "p02",
       "theme": "people",
       "words": [
         {
@@ -29750,7 +30376,7 @@
     {
       "id": "h3-19",
       "title": "Head to toe",
-      "unit": "nature",
+      "unit": "p02",
       "theme": "people",
       "words": [
         {
@@ -29818,7 +30444,7 @@
     {
       "id": "h3-20",
       "title": "Not feeling well",
-      "unit": "body",
+      "unit": "p02",
       "theme": "health",
       "words": [
         {
@@ -29878,7 +30504,7 @@
     {
       "id": "h3-21",
       "title": "Feelings",
-      "unit": "body",
+      "unit": "p02",
       "theme": "feelings",
       "words": [
         {
@@ -29946,7 +30572,7 @@
     {
       "id": "h3-22",
       "title": "Where is it?",
-      "unit": "around",
+      "unit": "p02",
       "theme": "out",
       "words": [
         {
@@ -30021,7 +30647,7 @@
     {
       "id": "h3-23",
       "title": "By subway",
-      "unit": "around",
+      "unit": "p02",
       "theme": "out",
       "words": [
         {
@@ -30081,7 +30707,7 @@
     {
       "id": "h3-24",
       "title": "Buildings",
-      "unit": "around",
+      "unit": "p02",
       "theme": "out",
       "words": [
         {
@@ -30141,7 +30767,7 @@
     {
       "id": "h3-25",
       "title": "Traveling",
-      "unit": "around",
+      "unit": "p02",
       "theme": "travel",
       "words": [
         {
@@ -30208,7 +30834,7 @@
     {
       "id": "h3-26",
       "title": "A day out",
-      "unit": "around",
+      "unit": "p02",
       "theme": "travel",
       "words": [
         {
@@ -30261,7 +30887,7 @@
     {
       "id": "h3-27",
       "title": "Hobbies",
-      "unit": "habits",
+      "unit": "p02",
       "theme": "free",
       "words": [
         {
@@ -30329,7 +30955,7 @@
     {
       "id": "h3-28",
       "title": "Before and after",
-      "unit": "habits",
+      "unit": "p03",
       "theme": "time",
       "words": [
         {
@@ -30403,7 +31029,7 @@
     {
       "id": "h3-29",
       "title": "How often",
-      "unit": "habits",
+      "unit": "p03",
       "theme": "time",
       "words": [
         {
@@ -30471,7 +31097,7 @@
     {
       "id": "h3-30",
       "title": "Around the house",
-      "unit": "habits",
+      "unit": "p03",
       "theme": "home",
       "words": [
         {
@@ -30531,7 +31157,7 @@
     {
       "id": "h3-31",
       "title": "Colors and things",
-      "unit": "things",
+      "unit": "p03",
       "theme": "shopping",
       "words": [
         {
@@ -30599,7 +31225,7 @@
     {
       "id": "h3-32",
       "title": "Numbers and units",
-      "unit": "things",
+      "unit": "p03",
       "theme": "shopping",
       "words": [
         {
@@ -30667,7 +31293,7 @@
     {
       "id": "h3-33",
       "title": "Special days",
-      "unit": "things",
+      "unit": "p03",
       "theme": "time",
       "words": [
         {
@@ -30735,7 +31361,7 @@
     {
       "id": "h3-34",
       "title": "Wants and plans",
-      "unit": "things",
+      "unit": "p03",
       "theme": "talk",
       "words": [
         {
@@ -30803,7 +31429,7 @@
     {
       "id": "h3-35",
       "title": "Looking after people",
-      "unit": "things",
+      "unit": "p03",
       "theme": "feelings",
       "words": [
         {
@@ -30871,7 +31497,7 @@
     {
       "id": "h3-36",
       "title": "Language and news",
-      "unit": "things",
+      "unit": "p03",
       "theme": "talk",
       "words": [
         {
@@ -30939,7 +31565,7 @@
     {
       "id": "h3-37",
       "title": "What it's like",
-      "unit": "describing",
+      "unit": "p03",
       "theme": "feelings",
       "words": [
         {
@@ -31007,7 +31633,7 @@
     {
       "id": "h3-38",
       "title": "Comparing",
-      "unit": "describing",
+      "unit": "p03",
       "theme": "feelings",
       "words": [
         {
@@ -31075,7 +31701,7 @@
     {
       "id": "h3-39",
       "title": "If this, then that",
-      "unit": "grammar",
+      "unit": "p03",
       "theme": "talk",
       "words": [
         {
@@ -31103,7 +31729,7 @@
     {
       "id": "h3-40",
       "title": "Although… but…",
-      "unit": "grammar",
+      "unit": "p03",
       "theme": "talk",
       "words": [
         {
@@ -31131,7 +31757,7 @@
     {
       "id": "h3-41",
       "title": "Two things at once",
-      "unit": "grammar",
+      "unit": "p04",
       "theme": "free",
       "words": [
         {
@@ -31159,7 +31785,7 @@
     {
       "id": "h3-42",
       "title": "Besides and except",
-      "unit": "grammar",
+      "unit": "p04",
       "theme": "talk",
       "words": [
         {
@@ -31194,7 +31820,7 @@
     {
       "id": "h3-43",
       "title": "In order to",
-      "unit": "grammar",
+      "unit": "p04",
       "theme": "talk",
       "words": [
         {
@@ -31222,7 +31848,7 @@
     {
       "id": "h3-44",
       "title": "First, then",
-      "unit": "grammar",
+      "unit": "p04",
       "theme": "talk",
       "words": [
         {
@@ -31257,7 +31883,7 @@
     {
       "id": "h3-45",
       "title": "More and more",
-      "unit": "grammar",
+      "unit": "p04",
       "theme": "talk",
       "words": [
         {
@@ -31292,7 +31918,7 @@
     {
       "id": "h3-46",
       "title": "This or that",
-      "unit": "grammar",
+      "unit": "p04",
       "theme": "talk",
       "words": [
         {
@@ -31320,7 +31946,7 @@
     {
       "id": "h3-47",
       "title": "How well",
-      "unit": "grammar",
+      "unit": "p04",
       "theme": "talk",
       "words": [
         {
@@ -31355,7 +31981,7 @@
     {
       "id": "h3-48",
       "title": "How it's done",
-      "unit": "grammar",
+      "unit": "p04",
       "theme": "talk",
       "words": [
         {
@@ -31397,7 +32023,7 @@
     {
       "id": "h3-49",
       "title": "Country and culture",
-      "unit": "bigwords",
+      "unit": "p04",
       "theme": "people",
       "words": [
         {
@@ -31465,7 +32091,7 @@
     {
       "id": "h3-50",
       "title": "Getting better",
-      "unit": "bigwords",
+      "unit": "p04",
       "theme": "work",
       "words": [
         {
@@ -31533,7 +32159,7 @@
     {
       "id": "h3-51",
       "title": "Connections",
-      "unit": "bigwords",
+      "unit": "p04",
       "theme": "talk",
       "words": [
         {
@@ -31601,7 +32227,7 @@
     {
       "id": "h3-52",
       "title": "Small words",
-      "unit": "bigwords",
+      "unit": "p04",
       "theme": "talk",
       "words": [
         {
@@ -31662,7 +32288,7 @@
     {
       "id": "h3-53",
       "title": "Odds and ends",
-      "unit": "bigwords",
+      "unit": "p04",
       "theme": "talk",
       "words": [
         {
@@ -31738,48 +32364,20 @@
   ],
   "units": [
     {
-      "id": "home",
-      "title": "At home and around the house"
+      "id": "p01",
+      "title": "HSK 3 · part 1"
     },
     {
-      "id": "family",
-      "title": "Family, neighbors and clothes"
+      "id": "p02",
+      "title": "HSK 3 · part 2"
     },
     {
-      "id": "school",
-      "title": "School, work and opinions"
+      "id": "p03",
+      "title": "HSK 3 · part 3"
     },
     {
-      "id": "nature",
-      "title": "Seasons, weather and nature"
-    },
-    {
-      "id": "body",
-      "title": "Body, feelings and health"
-    },
-    {
-      "id": "around",
-      "title": "Getting around"
-    },
-    {
-      "id": "habits",
-      "title": "Habits and free time"
-    },
-    {
-      "id": "things",
-      "title": "Things, numbers and plans"
-    },
-    {
-      "id": "describing",
-      "title": "Describing things"
-    },
-    {
-      "id": "grammar",
-      "title": "Building longer sentences"
-    },
-    {
-      "id": "bigwords",
-      "title": "Big ideas and small words"
+      "id": "p04",
+      "title": "HSK 3 · part 4"
     }
   ]
 }

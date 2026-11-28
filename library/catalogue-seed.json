@@ -400,6 +400,13 @@
     "words-nl-strong",
     "words-nl-08",
     "path-nl"
+   ],
+   "zh": [
+    "starter-zh",
+    "hsk-zh-3",
+    "hsk-zh-4",
+    "hsk-zh-5",
+    "hsk-zh-6"
    ]
   },
   "optIn": [
