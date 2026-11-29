@@ -1,4 +1,4 @@
-// Renders the app's icons from their SVG sources in public/icons/ (drawn from the ink drop's rig: app-icon.svg, the
+// Renders the app's icons from their SVG sources in public/icons/ (Ama, character/rig/ama/ama.js, since 29 Nov 2026: app-icon.svg, the
 // maskable icon, icon.svg the tab icon, badge.svg, startup.svg the splash's first frame), and writes the iOS launch images' <link> tags into
 // public/index.html and public/app/index.html between their markers. Run by scripts/build-static.sh; safe to re-run.
 //
