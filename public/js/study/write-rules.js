@@ -25,3 +25,14 @@ export function writable(word, lang) {
   const chars = charsOf(word ?? "");
   return lang === "zh" && chars.length > 0 && chars.length <= 4 && chars.length === [...word].length && chars.every((c) => WRITE_CHARS.has(c));
 }
+
+const plain = (text) => text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[\s·'’-]/g, "");
+const FOUND = 40;
+
+/** The words of a level that a typed query finds (its characters, its pinyin without tones, or its English), the list's order, at most `limit`; all of them with nothing typed. */
+export function findWords(words, query, limit = FOUND) {
+  const q = plain(query.trim());
+  if (!q) return words.slice(0, limit);
+  return words.filter(([word, reading, gloss]) => word.includes(query.trim()) || plain(reading).includes(q) || plain(gloss).includes(q)).slice(0, limit);
+}
+

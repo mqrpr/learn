@@ -79,8 +79,35 @@ async function draw(points) {
 }
 
 await page.goto(`${base}/check.html`);
-await page.waitForFunction(() => window.__ready && document.querySelector(".lx-write-board svg"), null, { timeout: 15000 });
-check(true, "the page draws the board");
+await page.waitForFunction(() => window.__ready && document.querySelector(".lx-write-found li"), null, { timeout: 15000 });
+check(true, "the page opens on its choice of what to write");
+
+// Choosing: the level's words listed; a search by pinyin, English or characters; characters typed that aren't on the list offered as your own.
+const found = async () => page.locator(".lx-write-found li").allTextContents();
+const all = (await found()).length;
+check(all > 5, `the list starts with words (${all})`);
+await page.locator('[data-part="search-field"] input').fill("ma");
+await page.waitForTimeout(150);
+check((await found()).some((row) => row.includes("吗")), "a search by pinyin finds 吗");
+await page.locator('[data-part="search-field"] input').fill("mommy");
+await page.waitForTimeout(150);
+check((await found()).some((row) => row.includes("妈妈")), "a search by English finds 妈妈");
+await page.locator('[data-part="search-field"] input').fill("zzzz");
+await page.waitForTimeout(150);
+check((await found()).length === 1 && /Nothing matches/.test((await found())[0]), "a search with no match says so");
+await page.locator('[data-part="search-field"] input').fill("你好");
+await page.waitForTimeout(150);
+const first = (await found())[0];
+check(first.includes("你好") && first.includes("Write what you typed"), `typed characters are offered as your own: ${first}`);
+await page.locator(".lx-write-found button").first().click();
+await page.waitForFunction(() => document.querySelector(".lx-write-board svg"), null, { timeout: 8000 });
+check((await page.locator(".lx-write-gloss").textContent()) === "Your own word", "your own word is written under that name");
+await page.locator("button", { hasText: "Choose a word" }).click();
+await page.waitForFunction(() => document.querySelector(".lx-write-found li"), null, { timeout: 5000 });
+check(true, "Choose a word goes back to the list");
+await page.locator("button", { hasText: "Surprise me" }).click();
+await page.waitForFunction(() => document.querySelector(".lx-write-board svg"), null, { timeout: 8000 });
+check(true, "Surprise me starts a word");
 
 for (let round = 0; round < WORDS; round++) {
   const reading = await page.locator(".lx-write-reading").textContent();
@@ -102,7 +129,7 @@ for (let round = 0; round < WORDS; round++) {
       const said = (await page.locator(".lx-write-status").textContent()).trim();
       check(/stroke to fix/.test(said), `a wrong stroke is told: "${said}"`);
       await page.locator("button", { hasText: "Show me" }).click();
-      await page.waitForTimeout(10000); // its strokes play (a long character takes seconds), then the character is drawn fresh
+      await page.waitForTimeout(Math.max(4000, 1800 * data.medians.length)); // its strokes play (a long character takes seconds), then the character is drawn fresh
       check(errors.length === 0, "Show me plays with no error");
       await page.screenshot({ path: join(OUT, "mistake.png") });
     }

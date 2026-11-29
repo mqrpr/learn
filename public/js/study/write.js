@@ -6,7 +6,7 @@ import * as ui from "../lx/ui.js";
 import { el } from "../lx/ui.js";
 import { t } from "../lx/i18n.js";
 import { learning } from "./learning.js";
-import { WRITE_LEVELS, charsOf, shuffled } from "./write-rules.js";
+import { WRITE_LEVELS, charsOf, findWords, writable } from "./write-rules.js";
 
 const SIZE = 280;
 
@@ -88,11 +88,10 @@ export function writeWord(HanziWriter, host, word, { onChar = () => {}, onMistak
   };
 }
 
-/** Draws the page into `page`; returns { dispose }. */
+/** Draws the page into `page`: pick what to write (a level, a search, your own characters, or a random word), then write it. Returns { dispose }. */
 export function writePage(page, { level = savedLevel() } = {}) {
   let gone = false;
   let current = null;
-  const body = el("div", { class: "lx-stack lx-write" });
   const levels = el(
     "div",
     { class: "lx-write-actions" },
@@ -111,6 +110,7 @@ export function writePage(page, { level = savedLevel() } = {}) {
       }),
     ),
   );
+  const body = el("div", { class: "lx-stack lx-write" });
   page.replaceChildren(levels, body);
 
   const fail = (text) => !gone && body.replaceChildren(ui.emptyState(text, { pose: "off" }));
@@ -118,38 +118,63 @@ export function writePage(page, { level = savedLevel() } = {}) {
   Promise.all([library(), fetch(`/hanzi/hsk${level}.json`).then((r) => (r.ok ? r.json() : Promise.reject(new Error("list"))))]).then(
     ([HanziWriter, list]) => {
       if (gone) return;
-      const words = shuffled(list.words);
-      if (!words.length || learning() !== "zh") return fail(t("study.write.none"));
-      run(HanziWriter, words);
+      if (!list.words.length || learning() !== "zh") return fail(t("study.write.none"));
+      run(HanziWriter, list.words);
     },
     () => fail(t("study.write.offline")),
   );
 
   function run(HanziWriter, words) {
-    let index = 0;
     let written = 0;
-    function showWord() {
+    const randomWord = () => words[Math.floor(Math.random() * words.length)];
+
+    // Choosing: a search over the level's words (or characters you type yourself), the list under it, and a random word.
+    function pick() {
       current?.destroy();
-      const [word, reading, gloss] = words[index];
+      current = null;
+      levels.hidden = false;
+      const list = el("ul", { part: "list", class: "lx-write-found" });
+      const draw = (query) => {
+        const typed = query.trim();
+        const own = typed && charsOf(typed).length === [...typed].length && writable(typed, "zh") && !words.some(([word]) => word === typed) ? [[typed, "", ""]] : [];
+        const rows = [...own, ...findWords(words, query)];
+        list.replaceChildren(
+          ...(rows.length
+            ? rows.map((entry) =>
+                ui.listRow({
+                  title: entry[0],
+                  sub: entry[1] ? `${entry[1]} · ${entry[2]}` : t("study.write.yours"),
+                  onclick: () => write(entry),
+                }),
+              )
+            : [el("li", { class: "lx-muted lx-write-none" }, t("study.write.noMatch"))]),
+        );
+      };
+      const search = ui.searchField({ label: t("study.write.find"), oninput: draw, onsubmit: draw });
+      body.replaceChildren(search, ui.button(t("study.write.random"), { variant: "white", size: "lg", block: true, icon: "moved", onclick: () => write(randomWord()) }), list);
+      draw("");
+    }
+
+    // Writing one word: its English and reading over the board.
+    function write([word, reading, gloss]) {
+      current?.destroy();
+      levels.hidden = true;
       const host = el("div", { class: "lx-write-host" });
       const status = el("p", { class: "lx-muted lx-write-status", "aria-live": "polite" });
       const caption = el("p", { class: "lx-muted lx-write-char" });
-      const progress = el("p", { class: "lx-muted lx-write-progress" }, t("study.write.progress", { done: written, total: words.length }));
+      const progress = el("p", { class: "lx-muted lx-write-progress" }, written ? t("study.write.written", { count: written }) : "");
       const hintButton = ui.button(t("study.write.hint"), { variant: "gray", icon: "eye", onclick: () => current?.hint() });
-      const advance = () => {
-        index = (index + 1) % words.length;
-        showWord();
-      };
-      const skipButton = ui.button(t("study.write.skip"), { variant: "fade", icon: "skip", onclick: advance });
-      const nextButton = ui.button(t("study.write.next"), { variant: "white", size: "lg", block: true, onclick: advance });
+      const skipButton = ui.button(t("study.write.skip"), { variant: "fade", icon: "skip", onclick: () => write(randomWord()) });
+      const chooseButton = ui.button(t("study.write.choose"), { variant: "fade", icon: "search", onclick: pick });
+      const nextButton = ui.button(t("study.write.next"), { variant: "white", size: "lg", block: true, onclick: () => write(randomWord()) });
       nextButton.hidden = true;
       body.replaceChildren(
-        el("p", { class: "lx-write-reading", lang: "zh" }, reading),
-        el("h2", { class: "lx-write-gloss" }, gloss),
+        ...(reading ? [el("p", { class: "lx-write-reading", lang: "zh" }, reading)] : []),
+        el("h2", { class: "lx-write-gloss" }, gloss || t("study.write.custom")),
         caption,
         host,
         status,
-        el("div", { class: "lx-write-actions" }, hintButton, skipButton),
+        el("div", { class: "lx-write-actions" }, hintButton, skipButton, chooseButton),
         nextButton,
         progress,
       );
@@ -165,11 +190,11 @@ export function writePage(page, { level = savedLevel() } = {}) {
           hintButton.hidden = true;
           skipButton.hidden = true;
           nextButton.hidden = false;
-          progress.textContent = t("study.write.progress", { done: written, total: words.length });
+          progress.textContent = t("study.write.written", { count: written });
         },
       });
     }
-    showWord();
+    pick();
   }
 
   return {

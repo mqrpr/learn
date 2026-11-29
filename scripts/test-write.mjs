@@ -5,7 +5,7 @@
 import { readFileSync, existsSync, readdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { charsOf, shuffled, WRITE_LEVELS } from "../public/js/study/write-rules.js";
+import { charsOf, findWords, shuffled, WRITE_LEVELS } from "../public/js/study/write-rules.js";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 let failed = 0;
@@ -22,6 +22,14 @@ const rnd = (() => { let s = 7; return () => ((s = (s * 16807) % 2147483647) / 2
 const a = [1, 2, 3, 4, 5, 6];
 const b = shuffled(a, rnd);
 check(a.join() === "1,2,3,4,5,6" && b.slice().sort().join() === a.join() && b.join() !== a.join(), "shuffled is a copy with the same words, moved");
+
+const sample = [["吗", "ma", "(question particle)"], ["妈妈", "mā ma", "mama, mommy"], ["好", "hǎo", "good"], ["你好", "nǐ hǎo", "hello"]];
+check(findWords(sample, "ma").map((w) => w[0]).join() === "吗,妈妈", "findWords: pinyin without tones, in the list's order");
+check(findWords(sample, "hao").map((w) => w[0]).join() === "好,你好", "findWords: tones and spaces ignored (hao, nihao)");
+check(findWords(sample, "nihao").map((w) => w[0]).join() === "你好", "findWords: pinyin across a space");
+check(findWords(sample, "MOMMY").map((w) => w[0]).join() === "妈妈", "findWords: English, any case");
+check(findWords(sample, "好").map((w) => w[0]).join() === "好,你好", "findWords: characters");
+check(findWords(sample, "").length === 4 && findWords(sample, "", 2).length === 2 && findWords(sample, "zzz").length === 0, "findWords: nothing typed is all, a limit, no match is none");
 
 for (const level of WRITE_LEVELS) {
   const list = read(`public/hanzi/hsk${level}.json`);
