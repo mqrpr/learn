@@ -1,3 +1,4 @@
+import { createRequire } from "node:module";
 // The Worker's server code in Node, for the relay tests (test-text-relay.mjs, test-pack-relay.mjs): its TypeScript
 // loaded through Node's own transform (its imports have no extension: wrangler's bundler adds it), D1 as SQLite on the
 // real migrations, R2 buckets in memory, and faults on cue:
@@ -18,13 +19,14 @@ import { DatabaseSync } from "node:sqlite";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-/** Node 22 to 24 offer mode "transform"; newer Node takes only "strip" (types erased in place), which is enough for the Worker's files. */
+/** Node 22 to 24 offer mode "transform"; newer Node takes only "strip", which can't do parameter properties (flags.ts, looks.ts), so TypeScript itself (a dev dependency) makes the code there. */
 function stripTs(source, url) {
   try {
     return stripTypeScriptTypes(source, { mode: "transform", sourceUrl: url });
   } catch (error) {
     if (error?.code !== "ERR_INVALID_ARG_VALUE") throw error;
-    return stripTypeScriptTypes(source, { mode: "strip" });
+    const ts = createRequire(import.meta.url)("typescript");
+    return ts.transpileModule(source, { fileName: url, compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022, verbatimModuleSyntax: false } }).outputText;
   }
 }
 
