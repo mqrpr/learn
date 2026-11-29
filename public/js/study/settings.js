@@ -35,6 +35,7 @@ export const WAYS = {
   repeat: "Repeat after",
   "say-word": "Say the word",
   "repeat-word": "Repeat the word",
+  "write-word": "Write the character",
 };
 
 const DEFAULTS = {
@@ -50,7 +51,7 @@ const DEFAULTS = {
   quick: {
     length: "standard",
     newPerSession: 3,
-    include: { see: true, word: true, translate: true, cards: true, choose: true, arrange: true, place: true, fill: true, meaning: true, match: true, type: true, "type-word": true, "type-gap": true, "hear-gap": true, listen: true, say: true, repeat: true, "say-word": true, "repeat-word": true },
+    include: { see: true, word: true, translate: true, cards: true, choose: true, arrange: true, place: true, fill: true, meaning: true, match: true, type: true, "type-word": true, "type-gap": true, "hear-gap": true, listen: true, say: true, repeat: true, "say-word": true, "repeat-word": true, "write-word": true },
   },
   cards: {
     literal: true, // show the Dutch-order line with the meaning

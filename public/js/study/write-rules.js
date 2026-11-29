@@ -1,5 +1,7 @@
 // What Write the characters (write.js) decides without a page: which characters of a word are drawn, and a round's order. Pure.
 
+import { WRITE_CHARS } from "./write-chars.js";
+
 /** The HSK levels with a list of words to write (public/hanzi/hsk<level>.json, made by scripts/hanzi/build-hanzi.mjs). */
 export const WRITE_LEVELS = [1, 2, 3, 4, 5, 6];
 
@@ -16,4 +18,10 @@ export function shuffled(words, random = Math.random) {
     [out[i], out[j]] = [out[j], out[i]];
   }
   return out;
+}
+
+/** Whether a word can be written here: Mandarin in simplified characters (zh), every character with strokes, at most 4 characters. */
+export function writable(word, lang) {
+  const chars = charsOf(word ?? "");
+  return lang === "zh" && chars.length > 0 && chars.length <= 4 && chars.length === [...word].length && chars.every((c) => WRITE_CHARS.has(c));
 }

@@ -215,6 +215,7 @@
   .lx-write-reading { margin: 0; font-size: var(--size-20, 20px); color: var(--ink-2); }
   .lx-write-gloss { margin: 0; }
   .lx-write-char, .lx-write-status, .lx-write-progress { margin: 0; min-height: 1.4em; }
+  .lx-write-host { display: flex; justify-content: center; }
   .lx-write-board { width: 280px; height: 280px; border: 1px solid var(--ink-4); border-radius: var(--radius-12); background: var(--fill); touch-action: none; user-select: none; -webkit-user-select: none; }
   .lx-write-board[data-state="right"] { border-color: var(--go); }
   .lx-write-board svg { display: block; }

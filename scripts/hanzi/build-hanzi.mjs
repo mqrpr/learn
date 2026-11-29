@@ -2,7 +2,7 @@
 // (public/hanzi/<level>.json) and the stroke data of every character they use (public/hanzi/strokes/<char>.json), copied from the
 // hanzi-writer-data package (Arphic Public License: public/hanzi/ARPHICPL.TXT ships beside it).
 //   node scripts/hanzi/build-hanzi.mjs --data <unpacked hanzi-writer-data/package dir> [--levels 1,2,3]   (default: 1)
-import { readFileSync, writeFileSync, copyFileSync, mkdirSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, copyFileSync, mkdirSync, existsSync, readdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -38,4 +38,10 @@ for (const level of levels) {
   writeFileSync(join(outDir, `hsk${level}.json`), JSON.stringify({ format: "lexicommons-write", level, words }) + "\n");
   console.log(`HSK ${level}: ${words.length} words`);
 }
+// The characters that have strokes here, for the plan (study/write-rules.js writable): a game asks only for a word it can check.
+const have = readdirSync(join(outDir, "strokes")).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5)).sort();
+writeFileSync(
+  join(root, "public", "js", "study", "write-chars.js"),
+  `// The characters with stroke data in public/hanzi/strokes (${have.length}): made by scripts/hanzi/build-hanzi.mjs, never edited by hand.\nexport const WRITE_CHARS = new Set([...${JSON.stringify(have.join(""))}]);\n`,
+);
 process.exit(missing ? 1 : 0);

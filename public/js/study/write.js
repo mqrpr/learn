@@ -1,6 +1,6 @@
 // Write the characters (#study/write): the learner draws a Chinese character by hand, with a finger or a mouse, and each stroke is checked as
 // it's drawn, its order and its shape (HanziWriter, vendored in public/vendor/hanzi-writer, MIT; its stroke data in public/hanzi/strokes, the
-// Arphic Public License, public/hanzi/CREDITS.md). Loaded only when the page opens. For now a separate practice: it records no study evidence.
+// Arphic Public License, public/hanzi/CREDITS.md). Loaded only when the page or the game opens (session.js writeWordStep: the game Write the character).
 
 import * as ui from "../lx/ui.js";
 import { el } from "../lx/ui.js";
@@ -22,7 +22,7 @@ function savedLevel() {
 const inkOf = (name, fallback) => getComputedStyle(document.documentElement).getPropertyValue(name).trim() || fallback;
 
 let libraryLoad = null;
-const library = () => (libraryLoad ??= import("../../vendor/hanzi-writer/index.mjs").then((m) => m.default));
+export const library = () => (libraryLoad ??= import("../../vendor/hanzi-writer/index.mjs").then((m) => m.default));
 
 async function strokesOf(char) {
   const response = await fetch(`/hanzi/strokes/${encodeURIComponent(char)}.json`);
@@ -30,10 +30,68 @@ async function strokesOf(char) {
   return response.json();
 }
 
+/**
+ * Draws `word` into `host`, one character after another, each stroke checked as it's drawn. Handlers: onChar(at, total) as a character starts,
+ * onMistake(count) after a wrong stroke (count of this word so far), onDone({ mistakes }) once every character is written. Returns { hint(), destroy() }:
+ * hint plays the character's strokes, then the character is drawn fresh; destroy stops it all (nothing is called after).
+ */
+export function writeWord(HanziWriter, host, word, { onChar = () => {}, onMistake = () => {}, onDone = () => {}, size = SIZE } = {}) {
+  const chars = charsOf(word);
+  let gone = false;
+  let writer = null;
+  let at = 0;
+  let mistakes = 0;
+  const board = el("div", { class: "lx-write-board", "aria-label": t("study.write.draw") });
+  board.style.width = `${size}px`;
+  board.style.height = `${size}px`;
+  host.replaceChildren(board);
+
+  function drawChar() {
+    if (gone) return;
+    board.replaceChildren();
+    const ink = inkOf("--ink-1", "#111");
+    writer = HanziWriter.create(board, chars[at], {
+      width: size,
+      height: size,
+      padding: 12,
+      showCharacter: false,
+      showOutline: true,
+      strokeColor: ink,
+      outlineColor: inkOf("--ink-4", "#bbb"),
+      highlightColor: inkOf("--go", "#2a8"),
+      drawingColor: ink,
+      drawingWidth: 6,
+      showHintAfterMisses: 2,
+      highlightOnComplete: true,
+      charDataLoader: (char, onLoad, onError) => strokesOf(char).then(onLoad, onError),
+    });
+    onChar(at, chars.length);
+    writer.quiz({
+      onMistake: () => !gone && onMistake(++mistakes),
+      onComplete: () => {
+        if (gone) return;
+        at++;
+        if (at < chars.length) return void setTimeout(drawChar, 450);
+        board.dataset.state = "right";
+        onDone({ mistakes });
+      },
+    });
+  }
+  drawChar();
+  return {
+    // Show me plays the character's strokes (which ends the quiz in progress), then it's drawn fresh from its first stroke.
+    hint: () => writer?.animateCharacter({ onComplete: drawChar }),
+    destroy() {
+      gone = true;
+      writer = null;
+    },
+  };
+}
+
 /** Draws the page into `page`; returns { dispose }. */
 export function writePage(page, { level = savedLevel() } = {}) {
   let gone = false;
-  let writer = null;
+  let current = null;
   const body = el("div", { class: "lx-stack lx-write" });
   const levels = el(
     "div",
@@ -46,6 +104,7 @@ export function writePage(page, { level = savedLevel() } = {}) {
           try {
             localStorage.setItem(LEVEL_KEY, String(n));
           } catch {}
+          current?.destroy();
           gone = true;
           writePage(page, { level: n });
         },
@@ -69,89 +128,46 @@ export function writePage(page, { level = savedLevel() } = {}) {
   function run(HanziWriter, words) {
     let index = 0;
     let written = 0;
-
     function showWord() {
-      writer = null;
+      current?.destroy();
       const [word, reading, gloss] = words[index];
-      const chars = charsOf(word);
-      let at = 0;
-      const board = el("div", { class: "lx-write-board", "aria-label": t("study.write.draw") });
+      const host = el("div", { class: "lx-write-host" });
       const status = el("p", { class: "lx-muted lx-write-status", "aria-live": "polite" });
-      // Show me plays the character's strokes (which ends a quiz in progress), then the character is drawn fresh, from its first stroke.
-      const hintButton = ui.button(t("study.write.hint"), { variant: "gray", icon: "eye", onclick: () => writer?.animateCharacter({ onComplete: () => !gone && writer && drawChar() }) });
+      const caption = el("p", { class: "lx-muted lx-write-char" });
+      const progress = el("p", { class: "lx-muted lx-write-progress" }, t("study.write.progress", { done: written, total: words.length }));
+      const hintButton = ui.button(t("study.write.hint"), { variant: "gray", icon: "eye", onclick: () => current?.hint() });
+      const advance = () => {
+        index = (index + 1) % words.length;
+        showWord();
+      };
       const skipButton = ui.button(t("study.write.skip"), { variant: "fade", icon: "skip", onclick: advance });
       const nextButton = ui.button(t("study.write.next"), { variant: "white", size: "lg", block: true, onclick: advance });
       nextButton.hidden = true;
-
-      function advance() {
-        index = (index + 1) % words.length;
-        showWord();
-      }
-
-      function drawChar() {
-        board.replaceChildren();
-        const ink = inkOf("--ink-1", "#111");
-        writer = HanziWriter.create(board, chars[at], {
-          width: SIZE,
-          height: SIZE,
-          padding: 12,
-          showCharacter: false,
-          showOutline: true,
-          strokeColor: ink,
-          outlineColor: inkOf("--ink-4", "#bbb"),
-          highlightColor: inkOf("--go", "#2a8"),
-          drawingColor: ink,
-          drawingWidth: 6,
-          showHintAfterMisses: 2,
-          highlightOnComplete: true,
-          charDataLoader: (char, onLoad, onError) => strokesOf(char).then(onLoad, onError),
-        });
-        mistakes = 0;
-        startQuiz();
-      }
-
-      let mistakes = 0;
-      function startQuiz() {
-        writer.quiz({
-          onMistake: () => {
-            mistakes++;
-            status.textContent = t("study.write.mistakes", { count: mistakes });
-          },
-          onCorrectStroke: () => {
-            if (mistakes) status.textContent = "";
-          },
-          onComplete: () => {
-            at++;
-            if (at < chars.length) {
-              status.textContent = "";
-              setTimeout(() => !gone && drawChar(), 450);
-              caption.textContent = chars.length > 1 ? t("study.write.charOf", { n: at + 1, total: chars.length }) : "";
-              return;
-            }
-            written++;
-            status.textContent = t("study.write.well");
-            hintButton.hidden = true;
-            skipButton.hidden = true;
-            nextButton.hidden = false;
-            progress.textContent = t("study.write.progress", { done: written, total: words.length });
-            board.dataset.state = "right";
-          },
-        });
-      }
-
-      const caption = el("p", { class: "lx-muted lx-write-char" }, chars.length > 1 ? t("study.write.charOf", { n: 1, total: chars.length }) : "");
-      const progress = el("p", { class: "lx-muted lx-write-progress" }, t("study.write.progress", { done: written, total: words.length }));
       body.replaceChildren(
         el("p", { class: "lx-write-reading", lang: "zh" }, reading),
         el("h2", { class: "lx-write-gloss" }, gloss),
         caption,
-        board,
+        host,
         status,
         el("div", { class: "lx-write-actions" }, hintButton, skipButton),
         nextButton,
         progress,
       );
-      drawChar();
+      current = writeWord(HanziWriter, host, word, {
+        onChar: (at, total) => {
+          caption.textContent = total > 1 ? t("study.write.charOf", { n: at + 1, total }) : "";
+          status.textContent = "";
+        },
+        onMistake: (count) => (status.textContent = t("study.write.mistakes", { count })),
+        onDone: () => {
+          written++;
+          status.textContent = t("study.write.well");
+          hintButton.hidden = true;
+          skipButton.hidden = true;
+          nextButton.hidden = false;
+          progress.textContent = t("study.write.progress", { done: written, total: words.length });
+        },
+      });
     }
     showWord();
   }
@@ -159,7 +175,7 @@ export function writePage(page, { level = savedLevel() } = {}) {
   return {
     dispose() {
       gone = true;
-      writer = null;
+      current?.destroy();
     },
   };
 }
