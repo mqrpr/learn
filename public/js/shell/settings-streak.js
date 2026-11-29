@@ -122,7 +122,7 @@ export function streakSettings(page, params = {}) {
   let stateOf = () => "plain";
   const rose = (row) => {
     const grade = gradeOf(row);
-    return grade === "good" || grade === "hard";
+    return grade === "good" || grade === "hard" || grade === "easy";
   };
   // Whether you knew a unit well at a moment, from the evidence before it: a word in your word bank, or the moment inside one of the stretches
   // the word index keeps for it (know/word-index.js: read known at level 3 or more, the rule of summary.js understood, each stretch [from, to)

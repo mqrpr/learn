@@ -16,7 +16,7 @@
 //            27 Oct 2026; absent for a strength's first test)
 //   uid      the row's id on every device (16 hex; rows from one answer in the order they were recorded): rows from
 //            before it have none, and their content stands in (evidenceKey)
-// gradeOf(row) turns a row into a review grade (again · hard · good), or null for exposure and pronunciation: the one
+// gradeOf(row) turns a row into a review grade (again · hard · good · easy: a row marked easy, "I know it"), or null for exposure and pronunciation: the one
 // place that rule lives. Rows from before 27 Oct 2026 (skills reading · listening · writing · speaking, outcomes hint ·
 // seen) read through normalize().
 // Evidence lives in IndexedDB (lexicommons-study); a copy is held in memory in time order (rows of one moment by their
@@ -514,12 +514,14 @@ export function normalize(row) {
   return { ...row, v: 2, skill, test, help: row.help ?? "none" };
 }
 
-/** A row's review grade: again · hard · good, or null when it isn't a review (exposure, pronunciation). */
+/** A row's review grade: again · hard · good · easy, or null when it isn't a review (exposure, pronunciation). */
 export function gradeOf(input) {
   const row = normalize(input);
   if (row.outcome === "met" || row.skill === "sound") return null;
   if (row.outcome === "wrong") return row.test === "free" && row.marked === false ? "hard" : "again";
   if (row.help === "answer") return "again";
+  // "I know it" (session.js knewIt): you said you know it well, as Anki's Easy.
+  if (row.easy === true) return "easy";
   if (row.help === "nudge" || row.test === "pick" || row.test === "self" || row.test === "judged") return "hard";
   return "good";
 }
@@ -1200,6 +1202,7 @@ const ROW_FIELDS = {
   note: text(1200),
   said: text(1200),
   slip: (v) => v === true,
+  easy: (v) => v === true,
   // Read in a romanization instead of the characters (study/script.js); a row with none was read in them.
   script: oneOf("pinyin", "jyutping"),
 };

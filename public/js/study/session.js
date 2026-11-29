@@ -975,7 +975,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     const englishLine = extras.find((part) => part?.classList?.contains("lx-answer-english")) ?? null;
     const parts = spoken && why ? { feedback: fb, why, more: null, holder: el("div", { class: "lx-answer-why" }), after: englishLine ?? spoken, keep: current.answersInEnglish && englishLine ? [spoken, englishLine] : [spoken] } : null;
     current.answerParts = parts;
-    setBar(feedbackMeaning, ask || learnMore ? el("div", { class: "lx-answer-head" }, fb, learnMore, ask?.button) : fb, ask?.status, ...extras, el("div", { class: "lx-answer-actions" }, next));
+    setBar(feedbackMeaning, ask || learnMore ? el("div", { class: "lx-answer-head" }, fb, learnMore, ask?.button) : fb, ask?.status, ...extras, ...[levelLine(asked)].filter(Boolean), el("div", { class: "lx-answer-actions" }, next));
     // It hangs off the sentence: its first word's edge.
     const firstWord = spoken?.querySelector('[data-part="spoken-word"]');
     if (wayIn && firstWord) wayIn.style.setProperty("--hang", `${Math.max(0, firstWord.getBoundingClientRect().left - spoken.getBoundingClientRect().left)}px`);
@@ -1443,7 +1443,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     // The hint shows the language's order, so it's offered only where that's another order than the English.
     // (A placement asks what you can read: no hint, no words' meanings and no other way to ask it, only I don't know.)
     const placing = Boolean(plan.placement);
-    setBar(null, checkNow, el("div", { class: "lx-answer-actions" }, !placing && s.hint && kind !== "listen" && orderDiffers(item) ? hint : null, !placing && wordsShown ? wordsAction(item, wordsShown) : null, skip, !placing && (listening || current.playFirst) ? cantListen() : null));
+    setBar(null, checkNow, el("div", { class: "lx-answer-actions" }, iknowit(step), !placing && s.hint && kind !== "listen" && orderDiffers(item) ? hint : null, !placing && wordsShown ? wordsAction(item, wordsShown) : null, skip, !placing && (listening || current.playFirst) ? cantListen() : null));
   }
 
   // Listening's controls: the sentence plays as the step appears; Play again, and Slower.
@@ -1539,7 +1539,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     show(stepTag(step), prompt(PROMPTS.see, null), el("div", { part: "see-word" }, speak, text), el("div", { class: "lx-stack lx-reach" }, game));
     const plays = Boolean(speak) && settings.listening.cards;
     if (plays) speak.lxPlay?.();
-    setBar(null, el("div", { class: "lx-answer-actions" }, idontknow(step), plays ? cantListen() : null));
+    setBar(null, el("div", { class: "lx-answer-actions" }, iknowit(step), idontknow(step), plays ? cantListen() : null));
   }
 
   // A question about one thing by itself (Pick the word, Type the word, the speaking twins) shows its drawing under the English, where it has
@@ -1577,7 +1577,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     game.classList.add("lx-game");
     current.pick = (n) => game.lxPick(n);
     show(stepTag(step), prompt(PROMPTS.word, step.means), wordPicture(step, pictured), el("div", { class: "lx-stack lx-reach" }, game));
-    setBar(null, el("div", { class: "lx-answer-actions" }, idontknow(step)));
+    setBar(null, el("div", { class: "lx-answer-actions" }, iknowit(step), idontknow(step)));
   }
 
   // Type the word: Pick the word's typing twin. The English (with its drawing), and you type what says it, as it's taught: a noun with its
@@ -1616,7 +1616,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     show(stepTag(step), prompt(PROMPTS.typeWord, step.means), wordPicture(step, pictured), el("div", { class: "lx-stack lx-reach" }, game));
     requestAnimationFrame(() => field.lxInput.focus({ preventScroll: true }));
     const checkNow = ui.button("Check", { variant: "white", size: "lg", block: true, onclick: () => current.check?.() });
-    setBar(null, checkNow, el("div", { class: "lx-answer-actions" }, idontknow(step)));
+    setBar(null, checkNow, el("div", { class: "lx-answer-actions" }, iknowit(step), idontknow(step)));
   }
 
   // Write the character: the English and the word's reading, and you draw its characters, each stroke checked as it's drawn (study/write.js,
@@ -1651,8 +1651,39 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
         }),
       )
       .catch(() => current === here && (status.textContent = t("study.write.offline")));
-    setBar(null, el("div", { class: "lx-answer-actions" }, idontknow(step)));
+    setBar(null, el("div", { class: "lx-answer-actions" }, iknowit(step), idontknow(step)));
   }
+
+  // "I know it", as Anki's Easy: a word or phrase you say you know well. Its strengths get an easy answer each (progress.js gradeOf "easy", pushed
+  // far out by the scheduler), and nothing more about it comes in this session. Only on a step about one word or phrase; never in a placement.
+  const LEVEL_KEYS = ["study.learn.level0", "study.learn.level1", "study.learn.level2", "study.learn.level3", "study.learn.level4"];
+  const knowUnitOf = (step) => (/^[wc]:/.test(step?.unit ?? "") ? step.unit : step?.target && ["card", "meaning", "see", "word"].includes(step.kind) ? `w:${step.target}` : null);
+  const knewIt = (step) => {
+    const unit = knowUnitOf(step);
+    record(["read", "hear", "say"].map((skill) => ({ concept: unit, outcome: "right", activity: step.kind, test: "self", skill, easy: true })));
+    touched.add(unit);
+    for (let i = plan.steps.length - 1; i > index; i--) {
+      if (knowUnitOf(plan.steps[i]) !== unit) continue;
+      if (!plan.steps[i].again) questions--;
+      plan.steps.splice(i, 1);
+    }
+    finishStep("right", { feedbackMeaning: "right", title: t("study.knowIt.title"), text: t("study.knowIt.text"), skipped: true });
+  };
+  const iknowit = (step) =>
+    knowUnitOf(step) && !plan.placement
+      ? ui.button(quiet(t("study.knowIt.button")), {
+          variant: "fade",
+          icon: "check",
+          onclick: () => !current.answered && knewIt(step),
+        })
+      : null;
+  // How well the step's word is known now, under its result (the drawer's five steps: progress.js conceptState's level).
+  const levelLine = (step) => {
+    const unit = knowUnitOf(step);
+    if (!unit || plan.placement) return null;
+    const level = conceptState(unit).level ?? 0;
+    return el("div", { class: "lx-concept-level" }, ui.strengthMeter(level), el("span", {}, t(LEVEL_KEYS[level] ?? LEVEL_KEYS[0])));
+  };
 
   const idontknow = (step) =>
     ui.button(quiet("I don't know"), {
@@ -1725,7 +1756,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     const learnCard = () => learnOf(step, { item, learn: lemma && hasWordPage(`w:${lemma}`) ? wordPage(`w:${lemma}`, { item, practice: drawerPractice, lessonIdea: step.idea ?? null }) : null });
     const afterReveal = () =>
       first
-        ? setBar(null, el("div", { class: "lx-answer-actions" }, learnCard(), ui.button("Continue", { variant: "white", size: "lg", block: true, onclick: met })))
+        ? setBar(null, el("div", { class: "lx-answer-actions" }, learnCard(), iknowit(step), ui.button("Continue", { variant: "white", size: "lg", block: true, onclick: met })))
         : setBar(
             null,
             el(

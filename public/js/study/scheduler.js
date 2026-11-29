@@ -28,8 +28,8 @@ export const LEECH_LAPSES = 8;
 export const LEVEL_DAYS = [2, 10, 40];
 
 const DAY = 86_400_000;
-const RATING = { again: Rating.Again, hard: Rating.Hard, good: Rating.Good };
-const WORST = { again: 0, hard: 1, good: 2 };
+const RATING = { again: Rating.Again, hard: Rating.Hard, good: Rating.Good, easy: Rating.Easy };
+const WORST = { again: 0, hard: 1, good: 2, easy: 3 };
 
 /** A unit's kind: "w" · "p" · "c" · "k" (a pack's plain card, study/deck.js), or null for anything else. */
 export const kindOf = (unit) => (/^[wpck]:/.test(unit) ? unit[0] : null);

@@ -52,6 +52,7 @@ function packToTurnOn(unit) {
 function verdict(test) {
   if (test.grade === "again") return test.help === "answer" ? ["wrong", "Shown the answer"] : ["wrong", "Missed"];
   if (test.grade === "good") return ["right", "Right"];
+  if (test.grade === "easy") return ["right", "You knew it"];
   if (test.outcome === "wrong") return ["hint", "Not quite"];
   if (test.help === "nudge") return ["hint", "Right, with help"];
   return ["hint", "Right, easy to guess"];

@@ -3,6 +3,7 @@
 // move a strength. Pure, so it runs in Node: `node scripts/test-evidence.mjs` (exit 0 = pass).
 
 import { conceptState, gradeOf, normalize, record } from "../public/js/study/progress.js";
+import { nextMemory } from "../public/js/study/scheduler.js";
 import { allWrong, orderOutcome, patternOutcomes, slipBetween, slipOfResult, typedRight, wordOutcomes } from "../public/js/study/attribute.js";
 import { conceptKind } from "../public/js/lang/form-concepts.js";
 import { match } from "../public/js/speech/match.js";
@@ -33,6 +34,9 @@ test("grades: a recall is good, a pick or a self-grade is hard, a hint that show
   eq(gradeOf({ outcome: "right", test: "judged" }), "hard");
   eq(gradeOf({ outcome: "right", test: "recall", help: "nudge" }), "hard");
   eq(gradeOf({ outcome: "right", test: "recall", help: "answer" }), "again");
+  // "I know it" (session.js knewIt): easy, as Anki's Easy; never on a miss.
+  eq(gradeOf({ outcome: "right", test: "self", easy: true }), "easy");
+  eq(gradeOf({ outcome: "wrong", test: "self", easy: true }), "again");
   eq(gradeOf({ outcome: "wrong", test: "pick" }), "again");
 });
 test("grades: your AI's wrong counts fully only with a mark on your words", () => {
@@ -168,6 +172,14 @@ test("typed, with the real matcher: a word out of place is the order's; a wrong 
   eq(patternOutcomes(["v2", "present"], orderOutcome(form), formSlip, { kindOf }), { v2: "right", present: "right" }, "without notes it could be a misspelling: as it always was");
   // Said, a near miss counts as said: no form slip.
   eq(slipOfResult(form, { spoken: true }), null);
+});
+
+test("an easy answer pushes a word further out than a good one", () => {
+  const at = Date.UTC(2026, 10, 1);
+  const first = nextMemory("w", null, at, "good");
+  const good = nextMemory("w", first, at + 3 * 86_400_000, "good");
+  const easy = nextMemory("w", first, at + 3 * 86_400_000, "easy");
+  if (!(easy.card.stability > good.card.stability)) throw new Error(`easy ${easy.card.stability} ≤ good ${good.card.stability}`);
 });
 
 console.log(`\n${passed}/${passed + failed} passed`);
