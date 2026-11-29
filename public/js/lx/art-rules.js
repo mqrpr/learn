@@ -13,6 +13,8 @@ export const ART_TOKENS = {
   violet: "#7C5CE6", "violet-lit": "#A68CFF", "violet-deep": "#5E40C4",
   teal: "#37B39B", "teal-lit": "#6FD0BD", "teal-deep": "#25907B",
   skin: "#E9B48A", "skin-deep": "#CF9468",
+  // The black-and-white drawings (29 Nov 2026).
+  "mono-white": "#FFFFFF", "mono-light": "#EBEBEB", "mono-mid": "#C8C8C8", "mono-deep": "#8C8C8C", "mono-ink": "#111111",
   wood: "#DCA063", "wood-deep": "#B97F45", bark: "#7A4E2D", "bark-deep": "#4B2F24",
   // The lesson path's stops (lx/stop-art.js): the path sets these on each button per state; these are done, in violet, on a gold grand stop.
   "stop-face": "#7C5CE6", "stop-wall": "#5E40C4", "stop-wall-dark": "#45309A", "stop-mark": "#FFFFFF", "stop-rim": "#F7BE45", "stop-rim-wall": "#DB9A22", "stop-rim-wall-dark": "#B47A12",

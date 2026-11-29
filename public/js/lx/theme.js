@@ -43,7 +43,7 @@ export const PRESETS = {
   card: { label: "Cards", options: [["filled", "Filled"], ["outlined", "Outlined"], ["flat", "Flat"]] },
   reader: { label: "Reader", options: [["pages", "Pages"], ["scroll", "Scroll"]] },
   motion: { label: "Animations", options: [["system", "Match device"], ["on", "On"], ["off", "Off"]] },
-  art: { label: "Drawings", options: [["color", "In color"], ["theme", "In the theme's ink"]] },
+  art: { label: "Drawings", default: "theme", options: [["color", "In color"], ["theme", "In the theme's ink"]] },
 };
 
 /** Photos bigger than this (either side) are scaled down when they're added, and so are files over the size limit. */

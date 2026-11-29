@@ -14,7 +14,7 @@
 
 import { motionOn, registerTicker } from "../lx/motion.js";
 import { performCharacter } from "../lx/ui.js";
-import { shake } from "./rig/splat/acts.js";
+import { shake } from "./rig/ama/acts.js";
 import { splatField } from "./rig/splat/throw.js";
 import { contour, thin } from "./rig/splat/field.js";
 import { smoothPath } from "./rig/kit/geom.js";

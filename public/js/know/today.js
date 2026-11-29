@@ -388,7 +388,7 @@ function throwWhenSeen(tinta, progressSlot, now) {
         if (tinta.getAttribute("data-state") !== "throw") open();
       });
       timer = setTimeout(open, 4000);
-      Promise.all([import("../character/rig/inkdrop/today-throw.js"), customElements.whenDefined("lx-tinta")])
+      Promise.all([import("../character/rig/ama/today-throw.js"), customElements.whenDefined("lx-tinta")])
         .then(([{ throwToday, THROW_IMPACT }]) => {
           if (!day.isConnected || !tinta.isConnected) return open();
           // It settles where the spot is now, counted or the calm pose that holds today (mended), its throw ending

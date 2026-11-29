@@ -65,7 +65,7 @@ export function weekTinta({ slot, glass, week, arriving }) {
           resolve();
         };
         if (!glass.isConnected || !tinta.isConnected || !motion.motionOn()) return land();
-        Promise.all([import("../character/rig/inkdrop/today-throw.js"), customElements.whenDefined("lx-tinta")])
+        Promise.all([import("../character/rig/ama/today-throw.js"), customElements.whenDefined("lx-tinta")])
           .then(([{ throwToday, THROW_IMPACT }]) => {
             if (!glass.isConnected || !tinta.isConnected || !motion.motionOn()) return land();
             // He goes on idle after it: the throw's last frame is idle's own drawing.

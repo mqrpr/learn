@@ -16,7 +16,7 @@ const ease = (u) => 1 - (1 - clamp01(u)) ** 3;
 const bump = (u) => Math.sin(Math.PI * clamp01(u));
 
 /** The theme's ink and ground: read off the page where there is one, else by the palette's name (a still drawn in Node). */
-function colorsOf(palette) {
+export function colorsOf(palette) {
   const light = palette === "light" || palette === "mono-light";
   if (typeof document !== "undefined" && typeof getComputedStyle === "function" && typeof palette !== "string") {
     const css = getComputedStyle(document.documentElement);
@@ -37,7 +37,7 @@ const blinkAt = (T) => {
  * eyes ("open" | "happy" | "shut" | "sad" | "wide" | "half"), mouth ("smile" | "open" | "o" | "flat" | "frown" | "grin"), look [-1..1, -1..1],
  * open (0..1, the mouth's opening while speaking), extra (markup drawn in VIEW units, after the letter, in the ink), behind (the same, before it).
  */
-function drawAma(pose, C) {
+export function drawAma(pose, C) {
   const { x = 0, y = 0, rot = 0, sx = 1, sy = 1, eyes = "open", mouth = "smile", look = [0, 0], open = 0, extra = "", behind = "", front = "" } = pose;
   const ink = C.ink, bg = C.ground;
   const lx = look[0] * 2.2, ly = -look[1] * 1.6;

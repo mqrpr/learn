@@ -12,6 +12,8 @@
     --art-violet: #7C5CE6; --art-violet-lit: #A68CFF; --art-violet-deep: #5E40C4;
     --art-teal: #37B39B; --art-teal-lit: #6FD0BD; --art-teal-deep: #25907B;
     --art-skin: #E9B48A; --art-skin-deep: #CF9468;
+    /* The black-and-white drawings (29 Nov 2026): a white tile, a black object, three greys between. */
+    --art-mono-white: #FFFFFF; --art-mono-light: #EBEBEB; --art-mono-mid: #C8C8C8; --art-mono-deep: #8C8C8C; --art-mono-ink: #111111;
     --art-wood: #DCA063; --art-wood-deep: #B97F45; --art-bark: #7A4E2D; --art-bark-deep: #4B2F24;
     /* The path's stops: the path sets these on each button per state (done, your place, ahead); these are done, in violet. */
     --art-stop-face: #7C5CE6; --art-stop-wall: #5E40C4; --art-stop-wall-dark: #45309A; --art-stop-mark: #FFFFFF; --art-stop-rim: #F7BE45; --art-stop-rim-wall: #DB9A22; --art-stop-rim-wall-dark: #B47A12;
@@ -31,6 +33,7 @@
     --art-violet: color-mix(in oklab, var(--art-dark) 62%, var(--art-light)); --art-violet-lit: color-mix(in oklab, var(--art-dark) 40%, var(--art-light)); --art-violet-deep: color-mix(in oklab, var(--art-dark) 78%, var(--art-light));
     --art-teal: color-mix(in oklab, var(--art-dark) 48%, var(--art-light)); --art-teal-lit: color-mix(in oklab, var(--art-dark) 28%, var(--art-light)); --art-teal-deep: color-mix(in oklab, var(--art-dark) 66%, var(--art-light));
     --art-skin: color-mix(in oklab, var(--art-dark) 20%, var(--art-light)); --art-skin-deep: color-mix(in oklab, var(--art-dark) 38%, var(--art-light));
+    --art-mono-white: var(--art-light); --art-mono-light: color-mix(in oklab, var(--art-dark) 9%, var(--art-light)); --art-mono-mid: color-mix(in oklab, var(--art-dark) 24%, var(--art-light)); --art-mono-deep: color-mix(in oklab, var(--art-dark) 50%, var(--art-light)); --art-mono-ink: color-mix(in oklab, var(--art-dark) 94%, var(--art-light));
     --art-wood: color-mix(in oklab, var(--art-dark) 32%, var(--art-light)); --art-wood-deep: color-mix(in oklab, var(--art-dark) 52%, var(--art-light)); --art-bark: color-mix(in oklab, var(--art-dark) 72%, var(--art-light)); --art-bark-deep: color-mix(in oklab, var(--art-dark) 90%, var(--art-light));
     --art-stop-face: color-mix(in oklab, var(--art-dark) 62%, var(--art-light)); --art-stop-wall: color-mix(in oklab, var(--art-dark) 78%, var(--art-light)); --art-stop-wall-dark: color-mix(in oklab, var(--art-dark) 88%, var(--art-light)); --art-stop-rim: color-mix(in oklab, var(--art-dark) 30%, var(--art-light)); --art-stop-rim-wall: color-mix(in oklab, var(--art-dark) 50%, var(--art-light)); --art-stop-rim-wall-dark: color-mix(in oklab, var(--art-dark) 64%, var(--art-light)); --art-stop-mark: var(--art-light);
   }

@@ -1792,7 +1792,7 @@ export function downloadBar({ label = t("core.downloading"), share = 0, still = 
   };
   // Tinta's act starts loading as the bar is made (a short download may be over before it could play: then it never
   // does, and the full bar says it all); nothing waits for it.
-  const acts = still || !tinta ? null : import("../character/rig/splat/acts.js");
+  const acts = still || !tinta ? null : import("../character/rig/ama/acts.js");
   const begin = () => {
     if (!acts || act || starting || state !== "running" || !node.isConnected) return;
     starting = true;
@@ -1842,7 +1842,7 @@ export function downloadBar({ label = t("core.downloading"), share = 0, still = 
 export function slumpCharacter(node, retry, words) {
   requestAnimationFrame(() => {
     if (!node.isConnected) return;
-    import("../character/rig/splat/acts.js").then(({ slump }) => node.isConnected && performCharacter(node, slump, [retry, words]));
+    import("../character/rig/ama/acts.js").then(({ slump }) => node.isConnected && performCharacter(node, slump, [retry, words]));
   });
 }
 
@@ -1856,7 +1856,7 @@ export function stampCharacter(node, target) {
   // first frame, and the act lands its seal where this one was (the row moves as one).
   const t = node.getBoundingClientRect();
   const b = target.getBoundingClientRect();
-  import("../character/rig/splat/acts.js").then(({ stamp, VIEW }) => {
+  import("../character/rig/ama/acts.js").then(({ stamp, VIEW }) => {
     if (!node.isConnected || !t.height) return;
     const k = VIEW[3] / t.height;
     const ox = t.left - (VIEW[0] / VIEW[2]) * t.width;
@@ -1873,7 +1873,7 @@ export function stampCharacter(node, target) {
  */
 export function planeCharacter(node, way = "off") {
   if (way === "in") node.setAttribute("data-arriving", "");
-  import("../character/rig/splat/acts.js").then(
+  import("../character/rig/ama/acts.js").then(
     (acts) => {
       if (node.isConnected) performCharacter(node, way === "in" ? acts.planeIn : acts.planeOff);
       // Its first frame (the plane far off) is drawn in the same turn, before anything is painted.
