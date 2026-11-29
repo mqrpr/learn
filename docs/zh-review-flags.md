@@ -23,4 +23,4 @@
 - English `means` mismatches: h6-23-05-2 (says Suzhou, text 北京), h6-23-08-4 (chicken vs 鱼), h6-23-13-2 (old temple vs 他的雕像), h6-23-10-2 (typhoon vs 大雨), h5-5-09-2, h2-1-01-1, h6-9-06-1, h6-5-16-4, h6-2-08-6, h5-6-10-1, h5-9-05-2
 
 ## Review pass (28 Nov 2026)
-Five Haiku readers checked all 4,977 sentences against their English. 12 findings; 10 applied. Not applied (need a Chinese rewrite that adds a word): h6-25-04-1 (他在这次活动中主导作用 needs 起). Only 1 English line was off (h6-15-09-4, fixed).
+Five Haiku readers checked all 4,977 sentences against their English. 12 findings; 10 applied. Applied 29 Nov 2026: h6-25-04-1 now 他在这次活动中起主导作用 (with its notes). Only 1 English line was off (h6-15-09-4, fixed).

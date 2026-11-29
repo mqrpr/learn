@@ -238864,7 +238864,7 @@
         "place-zai",
         "measure-words"
       ],
-      "text": "他在这次活动中主导作用。",
+      "text": "他在这次活动中起主导作用。",
       "means": "He played a leading role in this event.",
       "words": [
         [
@@ -238898,6 +238898,11 @@
           "zhōng"
         ],
         [
+          "起",
+          "起",
+          "qǐ"
+        ],
+        [
           "主导",
           "主导",
           "zhǔ dǎo"
@@ -238929,6 +238934,9 @@
           "has"
         ],
         [
+          "plays"
+        ],
+        [
           "leading"
         ],
         [
@@ -238938,10 +238946,10 @@
       "english": null,
       "moved": [],
       "wrong": [
-        "在他这次活动中主导作用。"
+        "在他这次活动中起主导作用。"
       ],
       "gap": {
-        "index": 6,
+        "index": 7,
         "options": [
           {
             "text": "主导",
