@@ -1,4 +1,4 @@
-// Trying Lexicommons with no account (/try/): pick a language, then its first two lessons, in the real session screen. Nothing is kept as
+// Trying Langy with no account (/try/): pick a language, then its first two lessons, in the real session screen. Nothing is kept as
 // anyone's: the page's address alone puts every store that holds progress in the try-out's own (study/sample-mode.js demoPage), they're
 // emptied as it starts, nothing goes out but error reports, and the packs it fetches are the ones carrying the lessons (packs.js). A quiet
 // band says so, with the way to an account (or, on a browser that's signed in, to the app). After two lessons, a card says that's the
@@ -24,7 +24,7 @@ root.replaceChildren(app);
 const band = el(
   "header",
   { class: "lx-try-band" },
-  el("p", {}, el("strong", {}, "Trying Lexicommons."), " Nothing here is kept."),
+  el("p", {}, el("strong", {}, "Trying Langy."), " Nothing here is kept."),
   // Quiet: the way on is there, never pressed on anyone (the end card has the one strong button).
   signedIn ? ui.button("Go to your app", { size: "sm", onclick: () => location.assign("/app/") }) : ui.button("Make an account", { size: "sm", onclick: () => location.assign(ACCOUNT) }),
 );
@@ -92,7 +92,7 @@ function end({ partway = false } = {}) {
       "section",
       { class: "lx-try-end" },
       tinta,
-      el("h1", { part: "page-title" }, tried ? "That's the try-out" : "Trying Lexicommons"),
+      el("h1", { part: "page-title" }, tried ? "That's the try-out" : "Trying Langy"),
       el(
         "p",
         {},

@@ -138,7 +138,7 @@ app.use("*", async (c, next) => {
 // The cookie session, for the pages and API that need a signed-in person. Never read for an error report (errors.ts).
 /**
  * The routes that may answer from a session this isolate found in the last SESSION_CACHE_MS (sessions.ts): Translate's, which read only
- * public packs (Lexicommons' own, Explore's shared, the library's books) and nothing of the person's, and which a newcomer's device asks up
+ * public packs (Langy's own, Explore's shared, the library's books) and nothing of the person's, and which a newcomer's device asks up
  * to ~3 times a second while it has no index of its own. Exactly these method and path pairs; scripts/test-session-cache.mjs holds the list.
  */
 export const CACHED_SESSION_ROUTES = new Set(["GET /api/translate/languages", "POST /api/translate/find", "POST /api/translate"]);
@@ -323,7 +323,7 @@ app.onError((error, c) => {
   // refused it (errors.ts holdOverload), counted once D1 answers again.
   if (isD1Overloaded(error)) {
     void recordServerError(c.env, "server", error, `${c.req.method} ${routePath(c) || "?"}`);
-    const body = { error: "Lexicommons is very busy for a moment. Try again in a few seconds.", code: "overloaded", ...(c.get("routed") === false ? { applied: false } : {}) };
+    const body = { error: "Langy is very busy for a moment. Try again in a few seconds.", code: "overloaded", ...(c.get("routed") === false ? { applied: false } : {}) };
     return c.json(body, 503, { "Retry-After": String(OVERLOAD.retryAfter), "Cache-Control": "no-store" });
   }
   console.error(JSON.stringify({ app_error: String(error), path: c.req.path }));
@@ -828,7 +828,7 @@ app.post("/api/practice/:id/summary", async (c) => {
 });
 
 // The in-app AI on the plan (src/ai-hosted.ts): a practice's reply and summary as the provider's stream, and Translate with AI,
-// made here on Lexicommons' own key and metered against the account's monthly allowance.
+// made here on Langy's own key and metered against the account's monthly allowance.
 const hostedAnswer = async (c: Context<AppContext>, run: () => Promise<Response | object>) => {
   try {
     const out = await run();
@@ -892,7 +892,7 @@ app.post("/api/ai/requests/:id/cancel", async (c) => {
   return c.json(canceled);
 });
 
-// Translate, online (src/translate.ts): Lexicommons' own and Explore's shared packs and the library's books, searched
+// Translate, online (src/translate.ts): Langy's own and Explore's shared packs and the library's books, searched
 // with the engine the device uses; the device merges it after what it found itself. What someone typed goes in the body and
 // never in a URL, which the host's logs keep: there's no GET for it (privacy.html says so, and privacy-check holds it).
 const TRANSLATE_BODY = 16 * 1024;

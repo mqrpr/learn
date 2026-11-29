@@ -42,8 +42,8 @@ const settings = { kind: "conversation", answer: "both", minutes: 10, topic: "my
 const said = (seq, text) => ({ seq, at: seq, who: "you", type: "said", text, how: "typed" });
 function practice(userId, id, { engine = "plan", state = "live", summarized = false, turns } = {}) {
   roomOf(userId).practices.set(id, {
-    meta: { id, mode: "inapp", engine, state, settings, summarized, client: "Lexicommons AI" },
-    turns: turns ?? [{ seq: 1, at: 1, who: "app", type: "joined", client: "Lexicommons AI" }, said(2, "Ik ben gisteren naar huis gegaan")],
+    meta: { id, mode: "inapp", engine, state, settings, summarized, client: "Langy AI" },
+    turns: turns ?? [{ seq: 1, at: 1, who: "app", type: "joined", client: "Langy AI" }, said(2, "Ik ben gisteren naar huis gegaan")],
   });
 }
 

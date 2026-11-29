@@ -22,8 +22,8 @@ const put = (path, body) => api(path, { method: "PUT", headers: { "Content-Type"
 const post = (path, body) => api(path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
 
 const WHY = {
-  denied: "Notifications are off for Lexicommons on this device. Turn them on in your device's settings, then come back.",
-  home: "On iPhone and iPad, reminders come to Lexicommons on your Home Screen.",
+  denied: "Notifications are off for Langy on this device. Turn them on in your device's settings, then come back.",
+  home: "On iPhone and iPad, reminders come to Langy on your Home Screen.",
   unsupported: "This browser can't show reminders.",
   server: "Reminders aren't set up on this server yet.",
 };
@@ -59,7 +59,7 @@ export function remindersSettings(page, params = {}) {
     if (!support.can || support.permission === "denied") {
       const why = support.needsHomeScreen ? "home" : support.permission === "denied" ? "denied" : "unsupported";
       // Where reminders can't come: Tinta shrugs; on an iPhone or iPad browser tab it points at the way to the Home Screen.
-      const way = why === "home" ? ui.group(null, [ui.listRow({ title: "Add Lexicommons to your Home Screen", href: "#settings/install" })]) : null;
+      const way = why === "home" ? ui.group(null, [ui.listRow({ title: "Add Langy to your Home Screen", href: "#settings/install" })]) : null;
       const empty = ui.emptyState(WHY[why], { pose: way ? "idle" : "shrug" });
       body.replaceChildren(...[empty, way].filter(Boolean));
       if (way) requestAnimationFrame(() => ui.pointCharacter(empty.querySelector('[data-part="character"]'), [way]));
@@ -219,7 +219,7 @@ export function reminderStep({ bar, done, from = null }) {
   if (serverSendsKnown() === false) return null;
   answeredAsk();
   const title = el("h2", {}, "Want a reminder?");
-  const line = el("p", {}, support.needsHomeScreen ? "On iPhone and iPad, reminders come to Lexicommons on your Home Screen." : "One a day at most, only on a day you haven't studied yet.");
+  const line = el("p", {}, support.needsHomeScreen ? "On iPhone and iPad, reminders come to Langy on your Home Screen." : "One a day at most, only on a day you haven't studied yet.");
   const head = el("div", { class: "lx-remind-head" }, title, line, ui.character({ size: 72, hidden: true }));
   const notNow = ui.button("Not now", { variant: "gray", size: "lg", onclick: () => done() });
   // The step's forward button sits where Done was. In a double tap on Done, the second tap lands on it a beat later: that's Done's, never a

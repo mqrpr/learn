@@ -1,5 +1,5 @@
 // The practice room: a live practice with your AI, over the whole screen like a study session. Your AI isn't here:
-// it's in your own AI app, waiting on Lexicommons for your turns (practice_wait) and sending its replies
+// it's in your own AI app, waiting on Langy for your turns (practice_wait) and sending its replies
 // (practice_reply). This page long-polls the same practice, so its replies show the moment they're sent, and sends
 // your turns, typed or said (recognized on this device), the same way. When it ends, the practice (transcript, grades,
 // summary) is saved on this device and the server lets it go. It's in the practice's language (the one you were
@@ -41,7 +41,7 @@ const AWAY = 60_000; // not waiting this long: "isn't answering"
 const SUMMARY_WAIT = 120_000; // after the end, how long to wait for your AI's summary
 
 const waitPhrases = () => [
-  { label: "In any AI app connected to Lexicommons", text: `Practice ${learningName()} with me in Lexicommons` },
+  { label: "In any AI app connected to Langy", text: `Practice ${learningName()} with me in Langy` },
   { label: "Or in Claude Code", text: "/mcp__lexicommons__practise", code: true },
 ];
 
@@ -275,7 +275,7 @@ export function openRoom(host, id, { onClose, base = "#study/practice" } = {}) {
     }
     if (now === "away" && !awayShown) {
       awayShown = true;
-      transcript.node.append(P.eventLine(`${practice.client ?? "Your AI"} has stopped answering. In your AI, say “carry on with the Lexicommons practice”.`, "info"));
+      transcript.node.append(P.eventLine(`${practice.client ?? "Your AI"} has stopped answering. In your AI, say “carry on with the Langy practice”.`, "info"));
     } else if (now !== "away") awayShown = false;
     if (practice.state === "ended" && !ended) onEnded();
     // The in-app AI on this device's key: a reply, or the summary, when one is due.

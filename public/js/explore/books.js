@@ -594,7 +594,7 @@ function refusalOf(answer) {
     e.at === "book.rights" ? t("explore.shareBook.sayRights") :
     e.at === "book.source" ? t("explore.shareBook.badLink") :
     e.at === "book.pictures" ? t("explore.yours.bookPictures") :
-    /on Lexicommons' shelf already/.test(e.message) ? t("explore.shareBook.onShelf") :
+    /on Langy's shelf already/.test(e.message) ? t("explore.shareBook.onShelf") :
     e.message.replace(/\s*\((?:[a-z0-9]+[-_][a-z0-9_-]*)\)/g, ""),
   );
   return [...new Set(said)].join(" ") || answer.error || t("explore.shareBook.failed");

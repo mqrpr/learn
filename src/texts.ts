@@ -211,7 +211,7 @@ async function queue(env: Env, userId: string, { id, textId, kind, body, said, s
 async function roomForMore(env: Env, userId: string) {
   await tidy(env, userId, Date.now());
   const waiting = await env.DB.prepare("SELECT COUNT(*) AS n FROM text_changes WHERE user_id = ? AND body IS NOT NULL").bind(userId).first<{ n: number }>();
-  if ((waiting?.n ?? 0) >= TEXT_RELAY.waiting) throw new LibraryError(`${TEXT_RELAY.waiting} texts are still on their way to their devices. Ask them to open Lexicommons on each device, then go on.`);
+  if ((waiting?.n ?? 0) >= TEXT_RELAY.waiting) throw new LibraryError(`${TEXT_RELAY.waiting} texts are still on their way to their devices. Ask them to open Langy on each device, then go on.`);
 }
 
 export interface AddTextInput {
@@ -611,7 +611,7 @@ export async function serveTextFile(env: Env, userId: string, changeId: string, 
       "Content-Disposition": `attachment; filename="${part}"`,
       "Content-Security-Policy": "default-src 'none'; sandbox",
       "X-Content-Type-Options": "nosniff",
-      "X-Lexicommons-Type": row!.content_type,
+      "X-Langy-Type": row!.content_type,
       "Cache-Control": "private, no-store",
       "Content-Length": String(object.size),
     },
@@ -653,7 +653,7 @@ export async function listTexts(env: Env, userId: string) {
     texts: [...texts.values()],
     on_their_way: waiting.results.map((w) => {
       const labels = (JSON.parse(w.labels) as (string | null)[]).filter((l): l is string => Boolean(l));
-      return { change_id: w.id, text_id: w.text_id, kind: w.kind, said: w.said, waiting_for: labels.length ? labels : ["the next device of theirs to open Lexicommons"] };
+      return { change_id: w.id, text_id: w.text_id, kind: w.kind, said: w.said, waiting_for: labels.length ? labels : ["the next device of theirs to open Langy"] };
     }),
     devices: devices.results.map((d) => ({ device: d.label, last_opened: new Date(d.seen_at).toISOString() })),
   };

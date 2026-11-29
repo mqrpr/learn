@@ -30,7 +30,7 @@ export class DeckError extends Error {
 
 const sizeText = (bytes) => (bytes >= 1e9 ? `${(bytes / 1e9).toFixed(1)} GB` : `${Math.round(bytes / 1e6)} MB`);
 const notAZip = () => new DeckError("not-anki", "That doesn't look like an Anki file. Anki decks end in .apkg, and whole collections in .colpkg.");
-const tooBig = () => new DeckError("too-big", "This deck unpacks to more than Lexicommons can hold on a device, so it wasn't added.");
+const tooBig = () => new DeckError("too-big", "This deck unpacks to more than Langy can hold on a device, so it wasn't added.");
 
 const bytesOf = async (blob, start, end) => new Uint8Array(await blob.slice(start, end).arrayBuffer());
 
@@ -41,7 +41,7 @@ function eocdAt(tail) {
 
 /** The files in a zip: Map(name → { name, method, offset, compressed, size }). Throws DeckError for anything else. */
 export async function readZip(blob) {
-  if (blob.size > CAPS.fileBytes) throw new DeckError("file-too-big", `That file is ${sizeText(blob.size)}; the most Lexicommons can read is ${sizeText(CAPS.fileBytes)}.`);
+  if (blob.size > CAPS.fileBytes) throw new DeckError("file-too-big", `That file is ${sizeText(blob.size)}; the most Langy can read is ${sizeText(CAPS.fileBytes)}.`);
   if (blob.size < 22) throw notAZip();
   const tailStart = Math.max(0, blob.size - 65_557);
   const tail = await bytesOf(blob, tailStart, blob.size);
@@ -65,7 +65,7 @@ export async function readZip(blob) {
     dirSize = Number(record.getBigUint64(40, true));
     dirStart = Number(record.getBigUint64(48, true));
   }
-  if (count > CAPS.entries) throw new DeckError("too-big", "This file holds more files than Lexicommons can go through, so it wasn't added.");
+  if (count > CAPS.entries) throw new DeckError("too-big", "This file holds more files than Langy can go through, so it wasn't added.");
   if (dirSize > CAPS.directoryBytes || dirStart < 0 || dirStart + dirSize > blob.size) throw notAZip();
   const dir = await bytesOf(blob, dirStart, dirStart + dirSize);
   const view = new DataView(dir.buffer);
@@ -138,7 +138,7 @@ export async function readEntry(blob, entry, { max, spending = budget() } = {}) 
     spending.spend(entry.compressed);
     return bytesOf(blob, start, end);
   }
-  if (entry.method !== 8) throw new DeckError("not-anki", "This file is packed in a way Lexicommons can't read.");
+  if (entry.method !== 8) throw new DeckError("not-anki", "This file is packed in a way Langy can't read.");
   if (typeof DecompressionStream !== "function") throw new DeckError("old-browser", "This browser can't unpack Anki files. Updating it should fix that.");
   const reader = blob.slice(start, end).stream().pipeThrough(new DecompressionStream("deflate-raw")).getReader();
   const chunks = [];
@@ -202,7 +202,7 @@ function checkZstd(b, max) {
       const base = 2 ** (10 + (descriptor >> 3));
       window = base + (base / 8) * (descriptor & 7);
     }
-    if (dictionaryBytes) throw new DeckError("broken", "This file is packed in a way Lexicommons can't read.");
+    if (dictionaryBytes) throw new DeckError("broken", "This file is packed in a way Langy can't read.");
     const sizeBytes = contentFlag === 0 ? (single ? 1 : 0) : [0, 2, 4, 8][contentFlag];
     let size = 0;
     for (let i = sizeBytes - 1; i >= 0; i--) size = size * 256 + (b[p + i] ?? 0);

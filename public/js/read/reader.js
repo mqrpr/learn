@@ -1254,7 +1254,7 @@ export function openReader(host, { bookId = null, book: given = null, word: give
   }
   /** A tap on a woven word: its meaning, by the word. A miss on it in your progress, once per sitting. */
   // A text in a language that isn't yours, with no help of its own (one you pasted, say): a tap looks the word up in what
-  // Lexicommons has, as Translate does (your packs and books, and online the library's and shared packs). It isn't a recall,
+  // Langy has, as Translate does (your packs and books, and online the library's and shared packs). It isn't a recall,
   // so it counts for nothing, and when there's nothing to find, or no way to ask, it says which.
   const looksUpOwn = () => !demo && !weaveOn() && (model.book.lang ?? HELP_IN) !== HELP_IN;
   function lookUpOwn(span) {
@@ -1285,8 +1285,8 @@ export function openReader(host, { bookId = null, book: given = null, word: give
         return;
       }
       if (shownMeaning || result?.pending) return;
-      // Nothing found is only "not in Lexicommons" once Lexicommons has answered (Translate's page says the same).
-      said.replaceChildren(result?.online ? "Not in Lexicommons yet." : result?.onlineFailed ? "Not on this device, and Lexicommons didn't answer." : "Not in your packs yet. You're offline, so nothing else was searched.");
+      // Nothing found is only "not in Langy" once Langy has answered (Translate's page says the same).
+      said.replaceChildren(result?.online ? "Not in Langy yet." : result?.onlineFailed ? "Not on this device, and Langy didn't answer." : "Not in your packs yet. You're offline, so nothing else was searched.");
     };
     translate(word, { from, to: "en" }, { onLocal: show })
       .then(show)

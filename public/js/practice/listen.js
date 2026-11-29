@@ -1,6 +1,6 @@
 // The microphone in a practice: free speech for a conversation (no sentence to check against: the words go to your AI
 // as you said them, with the ones the recognizer doubted), or a sentence to say (a Say it card). The recognizer is the
-// one chosen in Settings → Study → Say it (study/speaking.js); nothing goes through Lexicommons' server.
+// one chosen in Settings → Study → Say it (study/speaking.js); nothing goes through Langy's server.
 
 import * as voice from "../study/voice.js";
 import { learningLocale } from "../study/learning.js";

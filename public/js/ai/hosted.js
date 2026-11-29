@@ -1,10 +1,10 @@
-// The in-app AI on the plan (src/ai-hosted.ts): the device asks Lexicommons, which asks the model on its own key and passes the
+// The in-app AI on the plan (src/ai-hosted.ts): the device asks Langy, which asks the model on its own key and passes the
 // answer back as it comes. The request is built on the server from what the practice room holds: the device sends only which
 // practice and the last turn it has seen. Translate with AI (translateWithAi) is here for Translate's page.
 
 import { api, post } from "../shell/api.js";
 
-export const HOSTED_NAME = "Lexicommons AI";
+export const HOSTED_NAME = "Langy AI";
 
 /** Whether this account can use it now, by /api/me: the site offers it, and the plan is active with AI in it. */
 export const hostedReady = (me) => Boolean(me?.features?.hostedAi && me?.plan?.active && Number(me.plan.ai?.allowance) > 0);

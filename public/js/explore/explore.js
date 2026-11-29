@@ -78,7 +78,7 @@ packs.setFollowsSource?.(async () => {
   // Every field the sync reads: a library pack's recordings (audio) too, or the next sync would drop them.
   return (await response.json()).map(({ id, version, url, audio, corrections }) => ({ id, version, url, ...(typeof audio === "string" ? { audio } : {}), corrections }));
 });
-// A default of Lexicommons' that the catalog made opt-in, on this device already: followed, as Add does (packs.js syncNow).
+// A default of Langy's that the catalog made opt-in, on this device already: followed, as Add does (packs.js syncNow).
 packs.setFollowAdder?.(async (id) => {
   const response = await fetch(`/api/community/items/${encodeURIComponent(id)}/follow`, { method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: "{}" });
   if (!response.ok) throw new Error(`follow: ${response.status}`);
@@ -351,7 +351,7 @@ function lessonsCard(lang) {
 
 // How much of a pack you know: lex-lessons' packKnown (study/pack-known.js) over the pack's own words, as a short bar with the share beside it
 // in words ("20% known"), the same size and look everywhere a pack's progress shows. A pack on this device by its
-// id; one of Lexicommons' own that isn't, from its library file, fetched once; a learner's pack that isn't on the device has none (its sample
+// id; one of Langy's own that isn't, from its library file, fetched once; a learner's pack that isn't on the device has none (its sample
 // would give a wrong number), and takes no room.
 // PACK_KNOWN: study/pack-known.js (lex-lessons) is in, so the bars draw. Off would draw none.
 const PACK_KNOWN = true;
@@ -419,7 +419,7 @@ function linkWhole(card, href) {
 /** A drawing's own ground, one of the art's three paints, so a cover never wears the same and swallows it. */
 const groundOf = (node) => /--art-(teal|sun|violet)\b/.exec(node.querySelector("svg rect")?.getAttribute("fill") ?? "")?.[1] ?? null;
 /**
- * A pack's cover, every one in the app's art (no flat designed cover): Lexicommons' own its drawing (pack-format.js coverOfPack); a
+ * A pack's cover, every one in the app's art (no flat designed cover): Langy's own its drawing (pack-format.js coverOfPack); a
  * learner's the drawing it picked, else one of its first topic's by its id (coverByIdOf, skipping those `used` on the same shelf), else a
  * book drawn in hard light; on its paint, never its drawing's own ground, its title printed at its foot (hidden under 96 px, where the
  * name is beside it). The cover comes whole, paint and drawing together, its place held while the drawing is on its way (drawnWhole).
@@ -492,7 +492,7 @@ function allLanguages(page, shown, counts) {
 
 /**
  * The pack to start with: the featured rule (a curated section's first, else the most added, else the language's lessons or the first of
- * Lexicommons' own, a topic pack published to be suggested among them, else a pack someone shared), in the server's order, skipping any
+ * Langy's own, a topic pack published to be suggested among them, else a pack someone shared), in the server's order, skipping any
  * pack this person already has (a learner has the lessons and the word bands, so a topic's pack comes up). Null when there's none left.
  */
 function pickOf(home) {
@@ -772,7 +772,7 @@ function renderTopics(page, params) {
 }
 
 /**
- * A topic, started the way Home is: its name and how many packs are about it; its first pack of Lexicommons' own as the main card, led
+ * A topic, started the way Home is: its name and how many packs are about it; its first pack of Langy's own as the main card, led
  * by its first sentence with its English, with one Add pack; its second pack as the plain stub under the card, by how much more it
  * has; then what learners have shared on it, as rows. Only what's about the topic (community.ts ABOUT_ONE_TOPIC): the language's
  * general packs are on the home. 20 at a time.
@@ -1435,7 +1435,7 @@ async function makeCopy(item) {
   return saved.pack;
 }
 
-// On the page of a pack you can't change: Lexicommons' own, or one you follow.
+// On the page of a pack you can't change: Langy's own, or one you follow.
 addPackAction((pack, info) =>
   (info.kind === "default" || info.kind === "follow") && info.version
     ? [
@@ -1445,7 +1445,7 @@ addPackAction((pack, info) =>
           icon: "copy",
           run: async () => {
             try {
-              const copy = await makeCopy({ id: pack.id, version: info.version, by: info.kind === "default" ? "Lexicommons" : pack.origin?.by ?? "Explore" });
+              const copy = await makeCopy({ id: pack.id, version: info.version, by: info.kind === "default" ? "Langy" : pack.origin?.by ?? "Explore" });
               location.hash = `#settings/study/packs/${encodeURIComponent(copy.id)}/edit`;
             } catch (error) {
               lookToast("wrong", error.message);
@@ -1484,7 +1484,7 @@ async function submit(method, path, body) {
   try {
     response = await fetch(path, { method, credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: body === undefined ? undefined : JSON.stringify(body) });
   } catch {
-    return { ok: false, answer: { error: "Lexicommons couldn't be reached. Try again in a moment." } };
+    return { ok: false, answer: { error: "Langy couldn't be reached. Try again in a moment." } };
   }
   if (response.status === 401) location.assign(`/login?next=${encodeURIComponent(location.pathname + location.hash)}`);
   return { ok: response.ok, answer: await response.json().catch(() => ({})) };
@@ -1777,7 +1777,7 @@ function moreRows(item, ctx) {
   const { msg, close } = ctx;
   return [
     // How the added pack is studied: as its author published it, or with the most-liked fix per sentence in it.
-    // Community packs only: Lexicommons' own are studied as published (a device holds them as its own, the ground every
+    // Community packs only: Langy's own are studied as published (a device holds them as its own, the ground every
     // other pack is checked on), and their fixes come in through new versions.
     ...(item.following && item.state === "live" && !item.curated
       ? [
@@ -2094,7 +2094,7 @@ function renderItem(page, id, { lesson = null, from = null } = {}) {
           item.about ? el("p", { class: "lx-explore-about" }, item.about) : null,
           el("p", { class: "lx-small lx-muted" }, [counts, item.topics.map((t) => t.name).join(", ") || null, item.follows ? `added by ${plural(item.follows, "person", "people")}` : null, `updated ${ago(item.updatedAt)}`].filter(Boolean).join(" · ")),
           patterns.childElementCount ? patterns : null,
-          el("p", { part: "group-note" }, `${item.licence}: anyone may use, change and share it, crediting ${item.curated ? "Lexicommons" : item.by}, under the same license.`),
+          el("p", { part: "group-note" }, `${item.licence}: anyone may use, change and share it, crediting ${item.curated ? "Langy" : item.by}, under the same license.`),
           // Its recordings are under their own terms, with their own credit.
           ...(item.recordings ?? []).map((r) => el("p", { part: "group-note" }, `Recordings: ${r.credit} (${r.license}).`)),
         ].filter(Boolean),

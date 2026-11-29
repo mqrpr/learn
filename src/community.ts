@@ -71,7 +71,7 @@ const itemSentence = itemSentenceJs as unknown as (item: Pack["items"][number], 
 const packVersion = packVersionJs as unknown as (pack: Pack) => Promise<string>;
 const compareVersions = compareVersionsJs as unknown as (previous: Pack, next: Pack) => Changes;
 const packRefs = packRefsJs as unknown as (catalogue: unknown, language: string) => (PackRef & { url: string; audio?: string; optIn?: true; suggest?: true })[];
-/** Lexicommons' opt-in packs (Dutch's strong language): someone adds one by choice, so Explore never suggests it. */
+/** Langy's opt-in packs (Dutch's strong language): someone adds one by choice, so Explore never suggests it. */
 // The opt-in packs Explore never suggests (strong language): all but those published to be suggested (suggest: true, a pack
 // about one topic). They're found by search and listed last.
 const optInPacks = (catalogue: { packs?: Record<string, unknown> }) =>
@@ -159,7 +159,7 @@ async function itemView(env: Env, row: ItemRow, viewerId: string | null) {
     kind: row.kind,
     title: row.title,
     about: row.about,
-    by: row.curated ? "Lexicommons" : (row.owner_name ?? "a former member"),
+    by: row.curated ? "Langy" : (row.owner_name ?? "a former member"),
     curated: row.curated === 1,
     mine: viewerId !== null && row.owner_id === viewerId,
     language: row.language,
@@ -203,7 +203,7 @@ export interface ListQuery {
 
 /** Explore's lists and search: live items, filtered and sorted. */
 /**
- * What's about a topic: anything a person shared with it, and Lexicommons' own about it alone. The language's general packs (its lessons, its
+ * What's about a topic: anything a person shared with it, and Langy's own about it alone. The language's general packs (its lessons, its
  * word bands) are tagged with every topic they touch, so they'd fill every topic and its count; they stay on Explore's home.
  */
 const ABOUT_ONE_TOPIC = "(i.curated = 0 OR json_array_length(i.topics) = 1)";
@@ -229,7 +229,7 @@ export async function listItems(env: Env, viewerId: string | null, query: ListQu
         return `?${binds.length}`;
       }).join(", ")}) THEN 1 ELSE 0 END, `
     : "";
-  // Nobody's added anything yet, so ties are the norm: a language's lessons first, then Lexicommons' own in the order they were published (word bands from the commonest), then the newest of what people share.
+  // Nobody's added anything yet, so ties are the norm: a language's lessons first, then Langy's own in the order they were published (word bands from the commonest), then the newest of what people share.
   // Within a topic, what's about that topic alone comes before what covers many (a food pack before a word band that also has food in it).
   const onTopic = query.topic ? "json_array_length(i.topics) ASC, " : "";
   const order = query.sort === "new" ? "i.created_at DESC" : `${lastFirst}${onTopic}i.curated DESC, i.popular DESC, i.likes DESC, (i.curated = 1 AND i.id LIKE 'path-%') DESC, CASE WHEN i.curated = 1 THEN i.created_at END ASC, i.created_at DESC`;
@@ -303,8 +303,8 @@ export async function getItem(env: Env, id: string, viewerId: string | null) {
 /** Explore's home for a language: its curated sections, then popular and new. */
 /**
  * The pack to feature when no curated section has one, and why it's that one: the most added once enough people have added
- * it; else, for someone signed in, the first pack of Lexicommons' own published to be suggested that they haven't added (the defaults are on
- * their devices already); else the language's lessons, or with none the first of Lexicommons' own (the catalog's order, a starter first);
+ * it; else, for someone signed in, the first pack of Langy's own published to be suggested that they haven't added (the defaults are on
+ * their devices already); else the language's lessons, or with none the first of Langy's own (the catalog's order, a starter first);
  * else a pack someone shared. Never an opt-in pack that isn't published to be suggested.
  */
 async function featureOf(env: Env, viewerId: string | null, language: string, catalogue: { packs?: Record<string, unknown> }, optIn: Set<string>, top: Awaited<ReturnType<typeof itemView>> | undefined) {
@@ -313,7 +313,7 @@ async function featureOf(env: Env, viewerId: string | null, language: string, ca
     .all<ItemRow>();
   const most = added.results.find((row) => !optIn.has(row.id));
   if (most) return { item: await itemView(env, most, viewerId), why: "most-added" as const };
-  // Lexicommons' own, counting the opt-in packs published to be suggested (a pack about one topic): Explore may put one there. The
+  // Langy's own, counting the opt-in packs published to be suggested (a pack about one topic): Explore may put one there. The
   // language's default packs (its lessons, its word bands) are on every device already, so for someone signed in the suggested pack they
   // haven't added whose words are the commonest comes first (its index's meanRank, lowest first: meanRankOf; one with none after, in the
   // catalog's order); then the lessons, as before.
@@ -401,7 +401,7 @@ export async function follow(env: Env, userId: string, id: string, corrections: 
   const already = await env.DB.prepare("SELECT 1 AS y FROM follows WHERE user_id = ? AND item_id = ?").bind(userId, id).first();
   if (!already) await checkLimit(env, userId, "follow");
   const item = await liveItem(env, id);
-  // Community corrections are for community packs: Lexicommons' own are studied as published on every device (they're
+  // Community corrections are for community packs: Langy's own are studied as published on every device (they're
   // the ground other packs are checked on), and their fixes come in through new versions.
   const how = item.curated ? "published" : corrections;
   const guard = await limitGuard(env, userId, "follow");
@@ -532,7 +532,7 @@ export async function checkMeta(env: Env, meta: ShareMeta): Promise<{ problems: 
     if (unknown.length) problems.push({ at: "topics", message: `${unknown.join(", ")} ${unknown.length === 1 ? "isn't a topic" : "aren't topics"}; Explore's topics are ${[...known.keys()].join(", ")}.` });
   }
   if (meta.title !== undefined && !meta.title.trim()) problems.push({ at: "title", message: "title can't be empty." });
-  // A cover is one of the drawings its topics offer: never any picture, and never one of Lexicommons' own packs' (pack-format.js).
+  // A cover is one of the drawings its topics offer: never any picture, and never one of Langy's own packs' (pack-format.js).
   const cover = typeof meta.cover === "string" && meta.cover ? meta.cover : null;
   if (cover && !coverChoices(topics ?? []).includes(cover)) problems.push({ at: "cover", message: `cover must be one of the drawings for its topics${topics?.length ? `: ${coverChoices(topics).join(", ")}` : " (it has none: pick its topics first)"}.` });
   return { problems, level, topics, cover };
@@ -586,7 +586,7 @@ const badgesOf = (pack: Pack) => ({ sentences: sentencesOf(pack).length, ...(car
 
 // A library pack's own topics as Explore's, where one plainly is the other: the same id or name, or one of these. The
 // rest are left out rather than guessed. Every one that matches (a sharer's limit of TOPICS_PER_ITEM is for what they
-// pick; these are Lexicommons' own packs). A shared pack's topics are the ones its author picks.
+// pick; these are Langy's own packs). A shared pack's topics are the ones its author picks.
 const TOPIC_ALIASES: Record<string, string> = { people: "family", "family and people": "family", friends: "family", "at home": "home", "getting around": "travel" };
 const topicKey = (text: string) => text.trim().toLowerCase().replace(/-/g, " ").replace(/\s*&\s*/g, " and ").replace(/\s+/g, " ");
 function exploreTopicsOf(pack: Pack, known: Map<string, string>): string[] {
@@ -1100,7 +1100,7 @@ export async function indexLibraryPack(env: Env, pack: Pack, version: string, ke
        SELECT ?1, 'pack', NULL, 1, ?2, ?3, ?4, ?5, ?15, ?6, ?7, ?8, ?9, ?10, ?11, ?11, ?12 WHERE ${owns.replace("?", "?13")}
        ON CONFLICT(id) DO UPDATE SET title = ?2, about = ?3, topics = ?15, badges = ?6, head_version = ?8, content_hash = ?9, search = ?10, state = 'live', state_reason = NULL, updated_at = ?11, index_token = ?12
        WHERE items.curated = 1 AND items.head_version IS ?14 AND ${owns.replace("?", "?13")}`,
-    ).bind(pack.id, pack.name, pack.about ?? null, pack.language, pack.from, indexed.badges, SHARING_LICENCE, version, await contentHash(pack), searchText(pack.name, pack.about, "Lexicommons", ...(JSON.parse(indexed.topics) as string[])), now, token, owner, existing?.head_version ?? null, indexed.topics),
+    ).bind(pack.id, pack.name, pack.about ?? null, pack.language, pack.from, indexed.badges, SHARING_LICENCE, version, await contentHash(pack), searchText(pack.name, pack.about, "Langy", ...(JSON.parse(indexed.topics) as string[])), now, token, owner, existing?.head_version ?? null, indexed.topics),
   ];
   if (!existing || existing.head_version !== version) {
     // Its place in the history taken in the statement itself (a version already there, as after a restore, stays).

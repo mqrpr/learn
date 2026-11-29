@@ -1,5 +1,5 @@
 // What a site that doesn't offer the paid plan says nowhere a person or an AI reads it (the public pages, every screen, MCP's tools and
-// guides): payments, a plan, prices, Stripe, a trial, receipts, Lexicommons Cloud, the in-app AI or a key of your own for it. gate-check
+// guides): payments, a plan, prices, Stripe, a trial, receipts, Langy Cloud, the in-app AI or a key of your own for it. gate-check
 // holds the public pages to it with the plan off and privacy-check every screen and MCP; with the plan on, the pages must say it (their
 // control). Allowed: the terms' cap on liability, which holds with no plan and names none, and the session tally's look (a strip of paper
 // torn off like a till receipt: the design system's words, in the theming guide), which is no payment.

@@ -133,7 +133,7 @@
      New accounts paused (src/signups.ts): the ways right under the words too, which are the page's point while it lasts. */
   .lx-signin-ways[data-mode="new"],
   .lx-signin-ways[data-mode="paused"] { margin-block-start: var(--space-2); }
-  /* Its heading is the page's (the public page said what Lexicommons is), under a smaller drop: the name field and Create account sit high. */
+  /* Its heading is the page's (the public page said what Langy is), under a smaller drop: the name field and Create account sit high. */
   .lx-signin[data-mode="new"] .lx-signin-mark { width: 72px; height: 72px; margin-inline-start: -8px; }
   .lx-signin-ways[data-mode="new"] { margin-block-start: 0; }
   .lx-signin-ways[data-mode="new"] > [data-part="page-title"] { margin: 0; overflow-wrap: anywhere; color: var(--ink-1); font: 700 var(--size-34, 34px) / 1.1 var(--type-head); letter-spacing: -0.02em; }

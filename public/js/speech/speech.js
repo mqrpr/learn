@@ -125,7 +125,7 @@ async function whisperSupport(lang, gpu, quiet = false) {
   let whisper;
   if (!globalThis.Worker || !globalThis.WebAssembly || !globalThis.caches) whisper = { state: "none", f16: false, why: "This browser can't run a speech model in the app." };
   else if (!whisperKnows(lang)) whisper = { state: "none", f16: false, why: `Whisper doesn't know ${LANGUAGES[languageCode(lang)]?.name ?? lang}.`, unknownLanguage: true };
-  else if (!(await store.siteHasModels(MODELS[0].id))) whisper = { state: "none", f16: false, why: "This copy of Lexicommons doesn't have the speech model. Whoever runs it can add it." };
+  else if (!(await store.siteHasModels(MODELS[0].id))) whisper = { state: "none", f16: false, why: "This copy of Langy doesn't have the speech model. Whoever runs it can add it." };
   else if (gpu) whisper = { state: "webgpu", f16: gpu.f16, ...(gpu.unasked && quiet ? { unasked: true } : {}) };
   else if (probesOff() && navigator.gpu) whisper = { state: "wasm", f16: false, why: SAMSUNG_WHY, samsung: true };
   else whisper = { state: "wasm", f16: false, why: "No WebGPU here, so the speech model runs on the processor: slower." };

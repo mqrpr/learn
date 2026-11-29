@@ -52,7 +52,7 @@ export function aiSection({ section, demo, states }) {
       ["sent", said("right", "Sent to your AI. The answer comes back on the AI tab.", ui.button("Undo", { variant: "fade", size: "sm" }))],
       ["copied", said("right", "Copied. Paste it into any AI.")],
       ["canceled", said(null, "Canceled: no AI will take it.")],
-      ["couldn't", said("wrong", "Couldn't reach Lexicommons, so it wasn't sent. Try again when you're online.")],
+      ["couldn't", said("wrong", "Couldn't reach Langy, so it wasn't sent. Try again when you're online.")],
     ]),
   );
 }

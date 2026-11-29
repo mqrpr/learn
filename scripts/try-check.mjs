@@ -1,4 +1,4 @@
-// Trying Lexicommons with no account (/try/: try/main.js; study/sample-mode.js demoPage; session.js tryOut; packs.js), in Chrome, by real presses:
+// Trying Langy with no account (/try/: try/main.js; study/sample-mode.js demoPage; session.js tryOut; packs.js), in Chrome, by real presses:
 //   - a visitor on a phone: the band ("Make an account"), the first run's chooser, Dutch's lesson 1 to its summary (what it taught, and nothing
 //     that promises more: no streak, no "they're yours", no reminder ask), Next lesson, lesson 2, Done, the end card ("Make an account", "Back
 //     to the home page"); nothing asked of /api/ but error reports, nothing of /login; only the packs that carry Dutch's lessons fetched;
@@ -128,7 +128,7 @@ await stage("a visitor on a phone: the band, the chooser, two lessons with quiet
   await page.goto(`${BASE}/try/`);
   await page.waitForSelector("html[data-app-ready]", { timeout: 40_000 });
   const band = (await page.locator(".lx-try-band").innerText()).replace(/\s+/g, " ").trim();
-  assert(/Trying Lexicommons\. Nothing here is kept\./.test(band) && /Make an account/.test(band), `the band: ${band}`);
+  assert(/Trying Langy\. Nothing here is kept\./.test(band) && /Make an account/.test(band), `the band: ${band}`);
   await shot(page, "phone-1-choose");
   // The control: a real progress key planted is what this stage's reading finds.
   await page.evaluate(() => localStorage.setItem("lx.learning.v1", "planted"));

@@ -18,7 +18,7 @@ const SOUND_FILE = /\.(mp3|m4a)$/i;
 export function politeError(error) {
   if (error instanceof DeckError) return { code: error.code, message: error.message };
   // Out of memory in the database's own space, or a file it can't make sense of.
-  return { code: "broken", message: "This file is damaged, or not one Lexicommons can read, so nothing was added." };
+  return { code: "broken", message: "This file is damaged, or not one Langy can read, so nothing was added." };
 }
 
 /** Reads a file to a deck. openDatabase(bytes): a database over those bytes (sql.js here, the same in the tests). */
@@ -126,7 +126,7 @@ export async function handle(message, port, initSqlJs) {
     }
   } catch (error) {
     // The file's words for the person; the cause for whoever's looking at the console.
-    if (!(error instanceof DeckError)) console.warn("Lexicommons: reading this deck failed:", error);
+    if (!(error instanceof DeckError)) console.warn("Langy: reading this deck failed:", error);
     port.postMessage({ error: politeError(error) });
   }
 }

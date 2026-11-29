@@ -69,7 +69,7 @@ export function registerRequestTools(server: McpServer, env: Env, { caller, sour
     {
       title: "What the person asked you to do",
       annotations: { readOnlyHint: true, openWorldHint: false },
-      description: `Requests the person left in the Lexicommons app for you (${kinds.join(", ")}): the waiting ones first, then ones taken and recently finished. Call it when a conversation starts. take_request one to do it.`,
+      description: `Requests the person left in the Langy app for you (${kinds.join(", ")}): the waiting ones first, then ones taken and recently finished. Call it when a conversation starts. take_request one to do it.`,
     },
     async () =>
       guarded(async () => {
@@ -157,7 +157,7 @@ export function registerRequestTools(server: McpServer, env: Env, { caller, sour
   server.registerPrompt(
     "do_my_requests",
     {
-      title: "Do what I asked for in Lexicommons",
+      title: "Do what I asked for in Langy",
       description: "Your AI does the requests you left in the app, one by one.",
     },
     () => ({
@@ -166,7 +166,7 @@ export function registerRequestTools(server: McpServer, env: Env, { caller, sour
           role: "user" as const,
           content: {
             type: "text" as const,
-            text: "Do what I asked for in Lexicommons: call list_requests, then take_request each waiting one in turn, do it as its how says, and finish_request it with what you did. Tell me briefly what you did at the end.",
+            text: "Do what I asked for in Langy: call list_requests, then take_request each waiting one in turn, do it as its how says, and finish_request it with what you did. Tell me briefly what you did at the end.",
           },
         },
       ],

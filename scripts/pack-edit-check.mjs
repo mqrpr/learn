@@ -184,7 +184,7 @@ const needsCopy = async () => {
   copyId = await one.page.evaluate(() => decodeURIComponent(location.hash.split("/").at(-2)));
 };
 
-await stage("a copy: anyone can make one of a shared pack, and the press says a deck's progress starts again; Lexicommons' own stays read-only, and copying it turns it off so nothing plays twice", async () => {
+await stage("a copy: anyone can make one of a shared pack, and the press says a deck's progress starts again; Langy's own stays read-only, and copying it turns it off so nothing plays twice", async () => {
   // A deck someone shared, found in Explore by someone with no AI. The sharer is an admin, who may share whatever COMMUNITY_SHARING says
   // (community.ts sharingOpenFor): wrangler.jsonc's own "admins", as at launch, refused a learner's share with a 403 here (7 Nov 2026).
   const sharer = account(`Pack Sharer ${run}`, { admin: true });
@@ -214,15 +214,15 @@ await stage("a copy: anyone can make one of a shared pack, and the press says a 
   eq((await stored(page, deckCopy))?.copiedFrom?.id, sharedId, "where the copy came from");
   await page.locator('[data-part="page"]:visible', { hasText: "Changes stay on this device." }).first().waitFor({ timeout: 15_000 });
   await noAi(page, "the edit page");
-  // Lexicommons' own: read-only, and a copy is the way to change it.
+  // Langy's own: read-only, and a copy is the way to change it.
   await until("the band to arrive", () => page.evaluate(async (id) => (await import("/js/study/packs.js")).allPacks().some((pack) => pack.id === id), SOURCE), 60_000);
   await go(page, `#settings/study/packs/${SOURCE}`);
   const action = page.locator('[data-part="page"]:visible [data-part="list-row"]', { hasText: "Make my own copy" });
   await action.waitFor({ timeout: 15_000 });
   const text = await page.locator('[data-part="page"]:visible').innerText();
-  assert(!text.includes("Edit its items"), "Lexicommons' own pack offers an editor");
+  assert(!text.includes("Edit its items"), "Langy's own pack offers an editor");
   assert(!/starts again/.test(await action.innerText()), "a pack of sentences has no cards' progress to lose");
-  await noAi(page, "Lexicommons' pack page");
+  await noAi(page, "Langy's pack page");
   await shot(page, "lexicommons-pack-page");
   await action.click();
   await page.waitForFunction(() => /\/edit$/.test(location.hash), null, { timeout: 60_000 });

@@ -128,9 +128,9 @@ export function checkAbout(value) {
  * shows; check(value) returns what's kept, or throws a PracticeError saying what's wrong. from: where it's asked, when that's
  * somewhere other than its own page in the AI section (#ai/new/<kind>).
  */
-// Read is in the languages Lexicommons lists (v1, 12 Nov 2026): a text or a weave in a language of their own is refused saying so.
-const OWN_NO_READ = "Read and its texts are in the languages Lexicommons lists, so a text can't be added in a language of your own yet. Ask for a pack in it instead.";
-const OWN_NO_WEAVE = "Weaving is into the languages Lexicommons lists, so a text can't be woven into a language of your own yet.";
+// Read is in the languages Langy lists (v1, 12 Nov 2026): a text or a weave in a language of their own is refused saying so.
+const OWN_NO_READ = "Read and its texts are in the languages Langy lists, so a text can't be added in a language of your own yet. Ask for a pack in it instead.";
+const OWN_NO_WEAVE = "Weaving is into the languages Langy lists, so a text can't be woven into a language of your own yet.";
 
 export const REQUEST_KINDS = {
   practice: {
@@ -277,7 +277,7 @@ export function answerParts(answer) {
 export function describeAsk(input) {
   const { what, about } = REQUEST_KINDS.ask.check(isObject(input) ? input : {});
   const name = LANGUAGES[about?.language]?.name ?? "a language";
-  const lines = [`I'm learning ${about ? name : "a language"} with Lexicommons. ${what}`];
+  const lines = [`I'm learning ${about ? name : "a language"} with Langy. ${what}`];
   if (about) {
     const context = [];
     if (about.sentence) {

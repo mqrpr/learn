@@ -238,7 +238,7 @@ await stage("another person's AI suggests a fix over MCP: refused at once with e
 
 await stage("the pattern's page: its explanation, where it's from, the fix waiting; the learner likes it and reports the retirement", async () => {
   await page.goto(`${BASE}/app/#explore/pattern/nl/v2`);
-  await page.getByText("Where it's from: First drafted by Lexicommons, open to correction.").waitFor();
+  await page.getByText("Where it's from: First drafted by Langy, open to correction.").waitFor();
   await page.getByText(/A fix: its explanation/).click();
   await sheet().getByText(V2_FIX).waitFor();
   assert(!(await sheet().getByText("with their AI").count()), "a suggestion names no one's AI");

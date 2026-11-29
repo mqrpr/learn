@@ -1,4 +1,4 @@
-// A learner's own languages on this device: languages Lexicommons doesn't list that a pack of theirs is in (a pack's languageDef;
+// A learner's own languages on this device: languages Langy doesn't list that a pack of theirs is in (a pack's languageDef;
 // lang/index.js useLanguage). Kept in localStorage ("lx.ownLanguages.v1": { code: definition }), so the app knows them from its first line:
 // the language you're learning may be one, so study/learning.js imports this before it reads which. A device keeps one definition of a
 // language: a pack that says another is refused (pack-format.js checkPack). Deleting the account or this device's progress clears it with

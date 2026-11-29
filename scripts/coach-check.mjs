@@ -617,8 +617,8 @@ if (REAL) {
     assert(answer.length > 40, answer);
     return `calls: ${calls.join(", ")}; study_sentence ${calls.includes("study_sentence") ? "used" : "not used"}`;
   });
-  await stage(`a real AI app with nothing set up, asked "what am I struggling with in Lexicommons?": it finds it, and reads the guide`, async () => {
-    const { answer, calls } = await ask("named", "what am I struggling with in Lexicommons?");
+  await stage(`a real AI app with nothing set up, asked "what am I struggling with in Langy?": it finds it, and reads the guide`, async () => {
+    const { answer, calls } = await ask("named", "what am I struggling with in Langy?");
     learnerAnswers.named = { calls, answer };
     assert(calls.includes("study_summary"), `its calls: ${calls.join(", ")}\n${answer.slice(0, 300)}`);
     assert(fromTheirMistakes(answer).length >= 1 || /0\s*(\/|of|out of)\s*\d+|verb.second/i.test(answer), `not from their mistakes: ${answer.slice(0, 700)}`);

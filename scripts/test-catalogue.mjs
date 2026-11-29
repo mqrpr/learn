@@ -32,7 +32,7 @@ const book = (id, version, extra = {}) => ({
   chapters: [{ title: "One", para: 0 }],
   ...extra,
 });
-const layer = (to, sentences, kind = "weave") => ({ kind, to, licence: "CC BY-SA 4.0", credit: "Translated for Lexicommons", made: { pipeline: "1", model: "m", run: "r", at: AT }, sentences: Array.from({ length: sentences }, () => ({})) });
+const layer = (to, sentences, kind = "weave") => ({ kind, to, licence: "CC BY-SA 4.0", credit: "Translated for Langy", made: { pipeline: "1", model: "m", run: "r", at: AT }, sentences: Array.from({ length: sentences }, () => ({})) });
 const entryFor = (b, l) => layerEntry(l, layerKey(b, l, SHA));
 
 await test("keys: a book by its version, a layer and a list by their own bytes' hash", () => {
@@ -92,12 +92,12 @@ await test("definitions: on the layer whose file they're for, or on the book; ne
   const l = layer("en", 3, "help");
   const key = layerKey(b, l, "cd".repeat(32));
   const withLayer = withBook(emptyCatalogue(), b, { en: layerEntry(l, key) }, AT).catalogue;
-  const defs = { lang: "nl", of: "cdcdcdcdcdcd", licence: "CC-BY-SA-4.0", credit: "Definitions written for Lexicommons", entries: { kat: {}, hond: {} } };
+  const defs = { lang: "nl", of: "cdcdcdcdcdcd", licence: "CC-BY-SA-4.0", credit: "Definitions written for Langy", entries: { kat: {}, hond: {} } };
   const dkey = definitionsKey(b, defs, "ef".repeat(32));
   assert.equal(dkey, "books/kat/0123456789abcdef/defs.nl.efefefefefef.json");
   const on = withDefinitions(withLayer, b, defs, dkey);
   assert.deepEqual(on.problems, []);
-  assert.deepEqual(on.catalogue.books[0].layers.en.definitions, { url: `/library/${dkey}`, of: "cdcdcdcdcdcd", lemmas: 2, licence: "CC-BY-SA-4.0", credit: "Definitions written for Lexicommons" });
+  assert.deepEqual(on.catalogue.books[0].layers.en.definitions, { url: `/library/${dkey}`, of: "cdcdcdcdcdcd", lemmas: 2, licence: "CC-BY-SA-4.0", credit: "Definitions written for Langy" });
   assert.match(withDefinitions(on.catalogue, b, { ...defs, entries: { kat: {} } }, dkey).problems[0], /never replaced by fewer/);
   assert.match(withDefinitions(withLayer, b, { ...defs, of: "000000000000" }, dkey).problems[0], /publish the layer first/);
   assert.match(withDefinitions(emptyCatalogue(), b, defs, dkey).problems[0], /publish the book first/);
@@ -109,7 +109,7 @@ await test("a book's own definitions stay when the same version is published aga
   const b = book("kat", "0123456789abcdef");
   const l = layer("en", 3, "help");
   const withLayer = withBook(emptyCatalogue(), b, { en: layerEntry(l, layerKey(b, l, "cd".repeat(32))) }, AT).catalogue;
-  const defs = { lang: "en", of: "book", licence: "CC-BY-SA-4.0", credit: "Definitions written for Lexicommons", entries: { kat: {}, hond: {} } };
+  const defs = { lang: "en", of: "book", licence: "CC-BY-SA-4.0", credit: "Definitions written for Langy", entries: { kat: {}, hond: {} } };
   const own = withDefinitions(withLayer, b, defs, definitionsKey(b, defs, "ef".repeat(32))).catalogue;
   const nl = layer("nl", 3);
   const again = withBook(own, b, { nl: layerEntry(nl, layerKey(b, nl, "aa".repeat(32))) }, AT);

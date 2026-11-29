@@ -218,7 +218,7 @@ if (OFF) {
       await own.checkKeyPresence(me);
     });
     await page.goto(`${BASE}/app/#practice/new/conversation`);
-    await page.getByText("Optional. Everything in Lexicommons works without it.").waitFor();
+    await page.getByText("Optional. Everything in Langy works without it.").waitFor();
     assert(!(await page.getByText("Who you'll practice with").count()), "no choice of who");
     return "nothing shows; 404 for both; a key saved anyway opens nothing";
   });
@@ -229,7 +229,7 @@ if (OFF) {
     await page.getByRole("button", { name: "Connect with OpenRouter" }).waitFor();
     await shot("01-connect");
     await page.goto(`${BASE}/app/#practice/new/conversation`);
-    await page.getByText("Optional. Everything in Lexicommons works without it.").waitFor();
+    await page.getByText("Optional. Everything in Langy works without it.").waitFor();
     assert(!(await page.getByRole("button", { name: "Start" }).count()), "no Start without an AI or a key");
     return "offered; Practice waits for one";
   });
@@ -311,7 +311,7 @@ if (OFF) {
     const sent = JSON.stringify(body);
     const me = await page.evaluate(async () => (await (await fetch("/api/me")).json()).user.id);
     assert(!sent.includes(NAME) && !sent.includes(me), "nothing of the account");
-    assert(/Practicing with someone in Lexicommons/.test(sent) && !/practice_wait/.test(sent), "the in-app guide");
+    assert(/Practicing with someone in Langy/.test(sent) && !/practice_wait/.test(sent), "the in-app guide");
     await shot("04-opened");
     return `practice ${practiceId}; ${provider.chats.length} request`;
   });

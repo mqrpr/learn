@@ -39,7 +39,7 @@ export const learningLocale = () => LANGUAGES[current.lang].locale;
 
 /**
  * The language you learn `lang` from, when you speak `speak` ("I speak", shell/interface-language.js iSpeak): what its packs are
- * written from, and never the language you learned before. Lexicommons' packs for every language are written from English, but
+ * written from, and never the language you learned before. Langy's packs for every language are written from English, but
  * English's own, which are written from the learner's language (a starter for each language its learners speak). So English
  * comes from the language you speak, and every other language from English, until a pack carries a side for each learner
  * language (plan-localization §2.1). null: none to learn it from (English, for someone who speaks it or hasn't said).
@@ -55,7 +55,7 @@ export function fromFor(lang, speak) {
  * language to learn it from, nothing changes (false).
  */
 export function setLearning(lang, from = fromFor(lang, null)) {
-  if (!LANGUAGES[lang]) throw new Error(`Lexicommons doesn't know the language "${lang}".`);
+  if (!LANGUAGES[lang]) throw new Error(`Langy doesn't know the language "${lang}".`);
   const next = { lang, from };
   if (!valid(next)) return false;
   if (next.lang === current.lang && next.from === current.from) return true;

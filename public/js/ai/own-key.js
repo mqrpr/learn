@@ -1,5 +1,5 @@
 // A key of your own for the in-app AI (ai/inapp.js): kept on this device only, for this account, and used only to call the
-// provider straight from here. It's never sent to Lexicommons, never synced and never in an export.
+// provider straight from here. It's never sent to Langy, never synced and never in an export.
 //
 // Kept in IndexedDB, sealed with AES-GCM under a key this browser makes and can't hand out (a non-extractable CryptoKey, kept
 // beside it), so the browser's files, a backup or another program reading them don't hold it in plain text. Script running
@@ -8,7 +8,7 @@
 // Signing out, deleting the account and clearing this device's data take it away (forgetKeys).
 //
 // Connect with OpenRouter is OAuth with PKCE (https://openrouter.ai/docs/guides/overview/auth/oauth): the person approves a key
-// for Lexicommons on OpenRouter's page, and this device trades the code for it. Nothing to copy, and no key ever on screen.
+// for Langy on OpenRouter's page, and this device trades the code for it. Nothing to copy, and no key ever on screen.
 
 import { PROVIDERS } from "./inapp.js";
 
@@ -99,7 +99,7 @@ const lastFour = (key) => key.slice(-4);
  */
 export async function saveKey(accountId, { provider = "openrouter", key, model = DEFAULT_MODEL, limit }) {
   await ready(accountId);
-  if (!PROVIDERS[provider]) throw new Error("That provider isn't one Lexicommons can call.");
+  if (!PROVIDERS[provider]) throw new Error("That provider isn't one Langy can call.");
   const clean = String(key ?? "").trim();
   if (!/^[\x21-\x7e]{20,300}$/.test(clean)) throw new Error("That doesn't look like a key. Copy the whole key and try again.");
   const iv = crypto.getRandomValues(new Uint8Array(12));
@@ -116,7 +116,7 @@ const tags = new Map();
 /** The record's key for an account whose tag is ready. */
 function recordKey(accountId) {
   const tag = tags.get(accountId);
-  if (!tag) throw new Error("Lexicommons couldn't tell which account this key is for. Reload and try again.");
+  if (!tag) throw new Error("Langy couldn't tell which account this key is for. Reload and try again.");
   return `key:${tag}`;
 }
 async function ready(accountId) {
@@ -178,7 +178,7 @@ function base64url(bytes) {
   return btoa(String.fromCharCode(...new Uint8Array(bytes))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 }
 
-/** Leaves for OpenRouter's page, where the person approves a key for Lexicommons (and can set its limit). */
+/** Leaves for OpenRouter's page, where the person approves a key for Langy (and can set its limit). */
 export async function connectOpenRouter() {
   const verifier = base64url(crypto.getRandomValues(new Uint8Array(32)));
   const challenge = base64url(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(verifier)));
@@ -187,7 +187,7 @@ export async function connectOpenRouter() {
   url.searchParams.set("callback_url", `${location.origin}${CALLBACK_PATH}`);
   url.searchParams.set("code_challenge", challenge);
   url.searchParams.set("code_challenge_method", "S256");
-  url.searchParams.set("key_label", "Lexicommons");
+  url.searchParams.set("key_label", "Langy");
   location.assign(url.toString());
 }
 
@@ -273,7 +273,7 @@ export async function callProvider(accountId, body, { signal } = {}) {
   return withKey(accountId, async (key, { provider }) => {
     const response = await providerFetch(PROVIDERS[provider].url, {
       method: "POST",
-      headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json", "X-Title": "Lexicommons" },
+      headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json", "X-Title": "Langy" },
       body: JSON.stringify(body),
       signal,
     });

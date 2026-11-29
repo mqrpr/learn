@@ -1,4 +1,4 @@
-/* Lexicommons design system: layout presets. Each is a data attribute on <html>, set by the theme engine from the
+/* Langy design system: layout presets. Each is a data attribute on <html>, set by the theme engine from the
  * user's settings, and each only changes tokens or a few layout rules, so themes and custom CSS keep working. */
 @layer lx.presets {
   /* Density: how much space and how big the controls are. */

@@ -1,6 +1,6 @@
 // Add your own pack (Explore, #explore/own?lang): for everyone, on Explore's home where Share and Ask for it sit once sharing is open. Its
 // ways to a pack of your own: an Anki deck (the import page), one started by hand (an empty pack of yours, then its editor, where you add
-// words and sentences one at a time), and, only with an AI connected, the words to ask your AI to make one with Lexicommons' tools
+// words and sentences one at a time), and, only with an AI connected, the words to ask your AI to make one with Langy's tools
 // (get_pack_guide, create_pack), on what you say and at a level you pick, with Copy. Nothing here is shared: a pack of yours stays yours.
 // With no AI, nothing on the page names one.
 

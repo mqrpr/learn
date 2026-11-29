@@ -71,7 +71,7 @@
       "allow": {
         "public/js/translate/page.js": [
           {
-            "text": "Lexicommons",
+            "text": "Langy",
             "why": "the app's name, as the credit of a pack whose credit isn't known: a name, never translated"
           }
         ]

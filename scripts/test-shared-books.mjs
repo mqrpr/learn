@@ -227,7 +227,7 @@ await test("refused: the same text in Explore, shared twice by its sharer, on th
   await refused(ann, { book: ALICE }, "book", /You've shared this book already/);
   await env.LIBRARY.put("catalogue.json", JSON.stringify({ format: "lexicommons-catalogue", v: 1, books: [{ id: "elsewhere", version: RAIN.version, title: "De rode regenjas" }], lists: {} }));
   try {
-    await refused(bo, { book: RAIN, layers: [RAIN_HELP] }, "book", /on Lexicommons' shelf already/);
+    await refused(bo, { book: RAIN, layers: [RAIN_HELP] }, "book", /on Langy's shelf already/);
   } finally {
     await env.LIBRARY.delete("catalogue.json");
   }

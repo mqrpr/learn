@@ -2,7 +2,7 @@
 // so it's the same field and the keyboard never drops). The first thing it says is its best guess; the next best guesses
 // are one tap away; under them the main words, each with its meaning and the sentences of your packs that use it, the
 // ones you've studied first. This device answers first and nothing waits on the server: its results are drawn as they're
-// found, Lexicommons' and shared packs merged in when they come. Tinta writes only while there's a wait to see.
+// found, Langy's and shared packs merged in when they come. Tinta writes only while there's a wait to see.
 //
 // The microphone in the box: the browser's recognizer, in one language at a time, with a press to switch; Whisper only for who chose
 // it in Settings, where it hears whether it's English or the language you're learning and sets the way (speaking.js chooseDictation).
@@ -672,7 +672,7 @@ export function translatePage({ host, onChange }) {
       const wide = !inYourPacks && !holding && navigator.onLine !== false && shortEnough ? translateWide({ icon: "compass", word: t("translate.findAPack"), onclick: open(findRows) }) : null;
       // What's answering, on the answer's own line, so nothing moves when the translator arrives; and only when it matters, why it's this and not the translator.
       sourceShown = answer ? "model" : nothing ? "none" : "packs";
-      setSource(sameWord || packBest.kind === "same" ? t("translate.sameInBoth") : answer || nothing ? null : packBest.kind === "line" ? t("translate.wordByWord") : missing ? t("translate.fromSourceCredit", { source: found.sources.find((one) => one.id === missing)?.name ?? t("translate.aPack"), credit: found.sources.find((one) => one.id === missing)?.credit ?? "Lexicommons" }) : bookSource ? t("translate.fromSourceCredit", { source: bookSource.name, credit: bookSource.credit }) : t("translate.fromYourPacks"));
+      setSource(sameWord || packBest.kind === "same" ? t("translate.sameInBoth") : answer || nothing ? null : packBest.kind === "line" ? t("translate.wordByWord") : missing ? t("translate.fromSourceCredit", { source: found.sources.find((one) => one.id === missing)?.name ?? t("translate.aPack"), credit: found.sources.find((one) => one.id === missing)?.credit ?? "Langy" }) : bookSource ? t("translate.fromSourceCredit", { source: bookSource.name, credit: bookSource.credit }) : t("translate.fromYourPacks"));
       const limited = !answer && (nothing || packBest.kind === "line");
       const status =
         answer || !model

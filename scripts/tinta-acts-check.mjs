@@ -448,7 +448,7 @@ await stage("Explain this that can't go: the app's words, Retry and Tinta slumpi
     const LINE = '[data-part="concept-head"] [data-part="ask-status"] [data-part="retry-line"]';
     await page.waitForSelector(LINE, { timeout: 4000 });
     const words = await page.locator(`${LINE} .lx-retry-words`).textContent();
-    assert(/^Couldn't reach Lexicommons, so it wasn't sent/.test(words), `the app's own words: ${words}`);
+    assert(/^Couldn't reach Langy, so it wasn't sent/.test(words), `the app's own words: ${words}`);
     const frames = await watchTinta(`${LINE} > [data-part="character"]`, 1300);
     await page.screenshot({ path: join(OUT, "retry-explain.png") });
     assert(frames.some((f) => f.state === "slump") && frames.some(puddled), "Tinta should slump into a puddle beside the words");

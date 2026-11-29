@@ -1,4 +1,4 @@
-// The languages Lexicommons knows: one module of data per language, here. Pure (no DOM), so the app, the Worker, the
+// The languages Langy knows: one module of data per language, here. Pure (no DOM), so the app, the Worker, the
 // books pipeline and the tests all read the same registry. A new language is a new module here (and a pack of study
 // material for it, study/pack-format.js); code changes only where a language needs it, such as a segmenter for a
 // language written without spaces. How the books pipeline prompts for a language is its own registry; this is what the
@@ -162,7 +162,7 @@ export function withArticle(name, { capital = false } = {}) {
 }
 
 /**
- * A language Lexicommons doesn't list, as a pack of a learner's names it (study/pack-format.js languageDef): an endangered language, a
+ * A language Langy doesn't list, as a pack of a learner's names it (study/pack-format.js languageDef): an endangered language, a
  * dialect, a conlang, one we haven't added. Its code is one of:
  *   an ISO 639 code we don't list, two or three letters, optionally with a script as ours have one ("kw" Cornish, "nap" Neapolitan, "tlh"
  *     Klingon): a real tag, so a device's voice or recognizer for it can be found where there is one;
@@ -176,11 +176,11 @@ export const OWN_LANGUAGE_LIMITS = { code: 32, name: 40, ends: 4, end: 3 };
 const OWN_DEF_FIELDS = new Set(["name", "direction", "written", "case", "ends"]);
 const ours = (code) => typeof code === "string" && Object.hasOwn(LANGUAGES, code) && !LANGUAGES[code].own;
 
-/** Whether a code names one of the languages Lexicommons lists itself (not a learner's own, registered on this device). */
+/** Whether a code names one of the languages Langy lists itself (not a learner's own, registered on this device). */
 export const isOurLanguage = ours;
 /** A learner's own language, registered on this device (useLanguage). */
 export const isOwnLanguage = (code) => typeof code === "string" && Object.hasOwn(LANGUAGES, code) && LANGUAGES[code].own === true;
-/** The languages Lexicommons lists itself, by code: what a list of every language offers (a learner's own are theirs to show apart). */
+/** The languages Langy lists itself, by code: what a list of every language offers (a learner's own are theirs to show apart). */
 export const ourLanguages = () => Object.keys(LANGUAGES).filter((code) => !LANGUAGES[code].own);
 
 /**
@@ -194,16 +194,16 @@ export function ownLanguageProblem(code, def) {
   if (code === "en" || code.startsWith("en-")) return problem("language", "A pack teaches a language other than English.");
   if (/^x-/i.test(code)) return problem("language", `"${code.slice(0, 32)}" is private use alone, which no browser takes as a language: write it und-${code.slice(0, 26).toLowerCase()} ("undetermined", then yours).`);
   if (code === "und") return problem("language", '"und" names no language: give yours after it, und-x-<its name> ("und-x-sindarin").');
-  if (ours(code)) return problem("languageDef", `${LANGUAGES[code].name} is one Lexicommons knows: its pack takes no languageDef.`);
+  if (ours(code)) return problem("languageDef", `${LANGUAGES[code].name} is one Langy knows: its pack takes no languageDef.`);
   if (/^[a-z]{2,3}-[A-Z]{2}$|^[a-z]{2,3}-\d{3}$|-[A-Z]{2}(?:-|$)/.test(code))
     return problem("language", `"${code}" names a region. A dialect is its language's code with private use after it (${code.split("-")[0]}-x-…), or its own ISO 639 code where it has one (Swiss German: gsw).`);
   if (!OWN_LANGUAGE_CODE.test(code))
     return problem("language", `"${code.slice(0, 32)}" isn't a language code: an ISO 639 code we don't list ("kw"), one with none ("und-x-sindarin"), or a dialect of one of ours ("nl-x-gronings"), in small letters.`);
   const base = code.split("-")[0];
   if (base !== "x" && ours(base) && !code.includes("-x-"))
-    return problem("language", `${LANGUAGES[base].name} is one Lexicommons knows: a dialect of it is ${base}-x-… ("${base}-x-${code.slice(base.length + 1).toLowerCase() || "name"}").`);
+    return problem("language", `${LANGUAGES[base].name} is one Langy knows: a dialect of it is ${base}-x-… ("${base}-x-${code.slice(base.length + 1).toLowerCase() || "name"}").`);
   if (!def || typeof def !== "object" || Array.isArray(def))
-    return problem("languageDef", `language "${code.slice(0, 32)}" isn't one Lexicommons knows: a pack in a language of its own carries languageDef: { name, direction, written, case, ends }.`);
+    return problem("languageDef", `language "${code.slice(0, 32)}" isn't one Langy knows: a pack in a language of its own carries languageDef: { name, direction, written, case, ends }.`);
   const other = Object.keys(def).find((key) => !OWN_DEF_FIELDS.has(key));
   if (other !== undefined) return problem(`languageDef.${String(other).slice(0, 20)}`, `languageDef has name, direction, written, case and ends only (not "${String(other).slice(0, 20)}").`);
   const name = typeof def.name === "string" ? def.name.trim() : "";
@@ -253,7 +253,7 @@ function ownEntry(code, def) {
 
 /**
  * Adds a learner's own language to this device's registry, so every place that reads a language reads it (its name, direction, how its
- * words join, its case). "ours" when the code is one Lexicommons lists (nothing changes), "added", "same" when it's there already as this
+ * words join, its case). "ours" when the code is one Langy lists (nothing changes), "added", "same" when it's there already as this
  * definition, "differs" when it's there as another (nothing changes: a device keeps one definition of a language). Never on a server: one
  * serves every account (withOwnLanguage there).
  */
@@ -295,7 +295,7 @@ export function languageShort(code) {
   return (letters || "?").toLocaleUpperCase();
 }
 
-/** A language's name ("Dutch"), or its code when it isn't one Lexicommons knows. */
+/** A language's name ("Dutch"), or its code when it isn't one Langy knows. */
 export const languageName = (code) => LANGUAGES[code]?.name ?? code;
 
 // Voices a language speaks with under another language tag: devices tag Filipino voices fil (fil-PH), and Filipino is
@@ -349,7 +349,7 @@ export function withoutInvisible(text) {
     });
 }
 
-/** Which way a language's text runs: "rtl" or "ltr" (a code Lexicommons doesn't know runs left to right). */
+/** Which way a language's text runs: "rtl" or "ltr" (a code Langy doesn't know runs left to right). */
 export const directionOf = (code) => (typeof code === "string" && Object.hasOwn(LANGUAGES, code) && LANGUAGES[code].direction === "rtl" ? "rtl" : "ltr");
 
 const ENDS = ["...", "?!", "!?", ".", "?", "!", "…"];

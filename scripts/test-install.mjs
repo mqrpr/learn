@@ -107,7 +107,7 @@ test("where progress is kept (shell/keep-rules.js), on a site whose account keep
   eq(kind("androidChrome", { standalone: true }), null);
   // Each one's words: the address to copy for an app's browser, the way to the steps for an iPhone's, neither for the Home Screen app.
   ok(keepWords("in-app", { address: "lexicommons.com" }).copy === "lexicommons.com" && /open lexicommons\.com in Safari/.test(keepWords("in-app", { address: "lexicommons.com" }).text), "an app's browser: the address");
-  ok(/Add Lexicommons to your Home Screen before you go on/.test(keepWords("ios-browser").text) && keepWords("ios-browser").how, "an iPhone's browser: add it first");
+  ok(/Add Langy to your Home Screen before you go on/.test(keepWords("ios-browser").text) && keepWords("ios-browser").how, "an iPhone's browser: add it first");
   ok(/still there, in Safari/.test(keepWords("ios-app").text) && !keepWords("ios-app").how && !keepWords("ios-app").copy, "the Home Screen app: where the lesson is");
   eq(keepWords(null), null);
 });

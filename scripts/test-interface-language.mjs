@@ -1,5 +1,5 @@
 // The rules of the app's own language (public/js/shell/interface-rules.js; Settings → Language, the first run, Grow): the device's languages
-// as Lexicommons knows them, never assuming one; the settings as kept and what they decide (the locale shown, falling back to English for a
+// as Langy knows them, never assuming one; the settings as kept and what they decide (the locale shown, falling back to English for a
 // language the app hasn't got, App language only a shipped one, Grow only into a shipped language you don't speak); Grow's words and which
 // messages have grown, a counting one only where both languages count alike. Each part with a control that shows it can fail.
 // node scripts/test-interface-language.mjs [<app dir>]   (exit 0 = pass)
@@ -26,10 +26,10 @@ const { LANGUAGES } = await import(pathToFileURL(join(APP, "public/js/lang/index
 // ---------- the device's languages ----------
 const tags = { "en-GB": "en", "en-US": "en", "pt-BR": "pt", nl: "nl", "nl-BE": "nl", "zh-TW": "zh-Hant", "zh-HK": "zh-Hant", "zh-Hant": "zh-Hant", "zh-CN": "zh", zh: "zh", "fil-PH": "tl", iw: "he", "no-NO": "nb", "yue-HK": "yue", "sr-Latn-RS": "sr", "xx-YY": null, "": null, "not a tag!": null };
 const tagMiss = Object.entries(tags).filter(([tag, code]) => R.languageOfTag(tag) !== code).map(([tag, code]) => `${tag} → ${R.languageOfTag(tag)}, wanted ${code}`);
-check("a device's language tag as Lexicommons' language (regions, Traditional Chinese, older codes, unknown ones none)", tagMiss.length === 0, tagMiss.join("; "));
-check("control: a code Lexicommons hasn't got is none, never a near one", R.languageOfTag("xh-ZA") === (Object.hasOwn(LANGUAGES, "xh") ? "xh" : null));
+check("a device's language tag as Langy's language (regions, Traditional Chinese, older codes, unknown ones none)", tagMiss.length === 0, tagMiss.join("; "));
+check("control: a code Langy hasn't got is none, never a near one", R.languageOfTag("xh-ZA") === (Object.hasOwn(LANGUAGES, "xh") ? "xh" : null));
 check("the device's languages: known ones once each, in its order", same(R.deviceLanguagesOf(["en-GB", "xx", "nl-NL", "en-US", "zh-TW"]), ["en", "nl", "zh-Hant"]));
-check("a device with no language Lexicommons knows offers none (never English by default)", same(R.deviceLanguagesOf(["xx-YY"]), []) && same(R.deviceLanguagesOf([]), []) && same(R.deviceLanguagesOf(undefined), []));
+check("a device with no language Langy knows offers none (never English by default)", same(R.deviceLanguagesOf(["xx-YY"]), []) && same(R.deviceLanguagesOf([]), []) && same(R.deviceLanguagesOf(undefined), []));
 
 // ---------- the settings as kept ----------
 const blank = { speak: null, app: null, grow: false };
@@ -41,7 +41,7 @@ check("the language you speak: as set, else the device's first, else none", R.sp
 
 // ---------- what they decide ----------
 const cases = [
-  ["nothing set, a device Lexicommons doesn't know: English, not a fallback", blank, { device: [], shipped: ["en"], learning: "nl" }, { code: "en", wanted: "en", fallback: false, canGrow: false, growInto: null }],
+  ["nothing set, a device Langy doesn't know: English, not a fallback", blank, { device: [], shipped: ["en"], learning: "nl" }, { code: "en", wanted: "en", fallback: false, canGrow: false, growInto: null }],
   ["you speak Turkish, which the app hasn't got: English, said as a fallback", { ...blank, speak: "tr" }, { device: ["en"], shipped: ["en"], learning: "nl" }, { code: "en", wanted: "tr", fallback: true, canGrow: false, growInto: null }],
   ["you speak Dutch, which the app has: Dutch", { ...blank, speak: "nl" }, { device: ["en"], shipped: ["en", "nl"], learning: "de" }, { code: "nl", wanted: "nl", fallback: false, canGrow: false, growInto: null }],
   ["the device's language before you've said: it, when shipped", blank, { device: ["nl"], shipped: ["en", "nl"], learning: "de" }, { code: "nl", wanted: "nl", fallback: false, canGrow: false, growInto: null }],

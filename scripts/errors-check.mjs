@@ -246,7 +246,7 @@ await stage("a 500 is counted by its route's pattern, never the path asked for",
 
 await stage("an MCP tool's failure is counted", async () => {
   const answer = await tool(admin.token, "explore_get", { id: "Mijn-geheim" });
-  assert(/went wrong on Lexicommons' side/.test(answer.error ?? ""), `answer: ${JSON.stringify(answer)}`);
+  assert(/went wrong on Langy's side/.test(answer.error ?? ""), `answer: ${JSON.stringify(answer)}`);
   const rows = groups("source = 'mcp'");
   assert(rows.length === 1 && rows[0].place === "mcp tool" && !JSON.stringify(rows).includes("Mijn"), JSON.stringify(rows));
   return `${rows[0].name}: ${rows[0].message}`;

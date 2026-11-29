@@ -245,7 +245,7 @@ await stage("leaving requests in the app: each kind checked, refused in words a 
   const asked = now.requests.find((r) => r.id === ids.ask);
   same([asked.about.language, asked.about.unit.kind], ["nl", "pattern"], "the question's context, its language filled in");
   const copy = await page.evaluate(async (about) => (await import("/js/ai/client.js")).describeAsk({ what: "Why?", about }), about);
-  assert(copy.startsWith("I'm learning Dutch with Lexicommons. Why?") && copy.includes("which was wrong (arrange)"), copy);
+  assert(copy.startsWith("I'm learning Dutch with Langy. Why?") && copy.includes("which was wrong (arrange)"), copy);
   return `5 refused, 4 waiting; "${status.text}"`;
 });
 
@@ -455,22 +455,22 @@ await stage("Translate on this device: nothing typed is null, the starter both w
   const boekRows = boek.words.map((w) => [w.text, w.en, w.source]);
   assert(boekRows.some((row) => JSON.stringify(row) === '["boek","book","pack:starter-word-order"]'), `boek: the starter's row isn't among ${JSON.stringify(boekRows)}`);
   assert(boek.words.every((w) => boek.sources.some((source) => source.id === w.source)), `boek: a word whose source isn't listed: ${JSON.stringify(boekRows)}`);
-  same(boek.sources.find((source) => source.id === "pack:starter-word-order"), { id: "pack:starter-word-order", kind: "pack", name: "Starter: Dutch word order", credit: "Lexicommons" }, "credited");
+  same(boek.sources.find((source) => source.id === "pack:starter-word-order"), { id: "pack:starter-word-order", kind: "pack", name: "Starter: Dutch word order", credit: "Langy" }, "credited");
   // On a state with a copy of the open library, its books with an English layer say "boek" too, and so do the library's
-  // own Dutch packs (path-nl, the word bands): each credited. A pack the catalog doesn't list as Lexicommons' own, or a
+  // own Dutch packs (path-nl, the word bands): each credited. A pack the catalog doesn't list as Langy's own, or a
   // book with no credit or license, isn't.
   const own = new Set((originalCatalogue ? JSON.parse(originalCatalogue).packs?.nl ?? [] : []).map((entry) => `pack:${entry.id}`));
   const credited = (source, ours = own) =>
     source.id === "pack:starter-word-order" ||
-    (source.kind === "pack" && ours.has(source.id) && source.credit === "Lexicommons") ||
+    (source.kind === "pack" && ours.has(source.id) && source.credit === "Langy") ||
     (source.kind === "book" && Boolean(source.credit) && Boolean(source.license));
   // The rule refuses what it should first: a pack not in the catalog, one in it credited to someone else, a book with no license.
   same(
     [
-      credited({ id: "pack:not-in-the-catalog", kind: "pack", name: "Not ours", credit: "Lexicommons" }, new Set()),
+      credited({ id: "pack:not-in-the-catalog", kind: "pack", name: "Not ours", credit: "Langy" }, new Set()),
       credited({ id: "pack:shared-one", kind: "pack", name: "Someone's", credit: "Shared in Explore (CC BY-SA 4.0)" }, new Set(["pack:shared-one"])),
       credited({ id: "book:x:nl", kind: "book", name: "No license", credit: "Someone" }),
-      credited({ id: "pack:path-nl", kind: "pack", name: "Dutch lessons", credit: "Lexicommons" }, new Set(["pack:path-nl"])),
+      credited({ id: "pack:path-nl", kind: "pack", name: "Dutch lessons", credit: "Langy" }, new Set(["pack:path-nl"])),
     ],
     [false, false, false, true],
     "the credit rule on planted sources",
@@ -555,7 +555,7 @@ await stage("online: a German pack and a Dutch picture book only the library has
     german = await translate(GERMAN_WORD, { from: "de", to: "en" });
   }
   same(german.words.map((w) => [w.text, w.en, w.source]), [[GERMAN_WORD, "umbrella", "pack:ai-check-de"]], "German from its pack");
-  assert(german.sources.length === 1 && german.sources[0].id === "pack:ai-check-de" && german.sources[0].credit === "Lexicommons", `German credited: ${JSON.stringify(german.sources)}`);
+  assert(german.sources.length === 1 && german.sources[0].id === "pack:ai-check-de" && german.sources[0].credit === "Langy", `German credited: ${JSON.stringify(german.sources)}`);
   const langs = await languages();
   languagesAre(langs, "languages: yours first, German online only");
   const wrong = await page.request.post(`${BASE}/api/translate`, { data: { q: "x", from: "nl", to: "de" } });

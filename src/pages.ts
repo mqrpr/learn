@@ -97,9 +97,9 @@ ${body}
 </html>`;
 }
 
-// The Lexicommons mark: the ink drop, Lexicommons' character (public/icons/mark.svg, drawn from its rig), in the tile.
+// The Langy mark: the ink drop, Langy's character (public/icons/mark.svg, drawn from its rig), in the tile.
 const MARK = `<img class="lx-signin-mark" src="/icons/mark.svg" alt="" aria-hidden="true">`;
-const BRAND = `<a class="lx-signin-brand" href="/" aria-label="Lexicommons home">${MARK}<span>Lexicommons</span></a>`;
+const BRAND = `<a class="lx-signin-brand" href="/" aria-label="Langy home">${MARK}<span>Langy</span></a>`;
 
 /** A notice and its sentence: right (a check), wrong (a cross), or info (no meaning color, an info mark). */
 function notice(meaning: "right" | "wrong" | "info", text: string, { id, hidden = false }: { id?: string; hidden?: boolean } = {}): string {
@@ -130,8 +130,8 @@ export function signInErrorText(code: string | null, provider?: Provider): strin
       return SIGNUPS_PAUSED;
     case "taken":
       return name
-        ? `That ${name} account already signs in to another Lexicommons account. Continue with ${name} to use that one.`
-        : "That account already signs in to another Lexicommons account.";
+        ? `That ${name} account already signs in to another Langy account. Continue with ${name} to use that one.`
+        : "That account already signs in to another Langy account.";
     case "signed-out":
       return "You were signed out. Sign in, then try again.";
     case "name":
@@ -173,7 +173,7 @@ export type LoginOptions = {
 /** What a name is for, as it's true now: on what you share once learners can share; until then, only yours. */
 export const nameLine = (sharingOpen: boolean): string => (sharingOpen ? "Shown on anything you share." : "Only you see it, on your account.");
 
-/** On a computer, a quiet line that Lexicommons is made for phones first, and the way onto one, its address and a code for the phone's camera
+/** On a computer, a quiet line that Langy is made for phones first, and the way onto one, its address and a code for the phone's camera
  *  (public/icons/site/qr-lexicommons.svg: https://lexicommons.com). Right after the ways in: a wide window shows it in a column beside them, a
  *  narrower one at the card's end (signin.css). Drawn hidden; login.js shows it only where install-guide.js's detect says it's neither a phone
  *  nor a tablet (nor an app's own browser), so a phone never shows it, and never fetches the code (lazy). */
@@ -191,7 +191,7 @@ export function loginPage(next: string, options: LoginOptions = {}): string {
   const error = signInErrorText(options.error ?? null, options.provider);
   const lead = connecting
     ? `<h1 data-part="page-title">Sign in to connect ${escapeHtml(connecting)}</h1>
-<p class="lx-muted">${escapeHtml(connecting)} wants to use your Lexicommons account. Sign in first; then you choose whether to let it.</p>`
+<p class="lx-muted">${escapeHtml(connecting)} wants to use your Langy account. Sign in first; then you choose whether to let it.</p>`
     : `<h1 data-part="page-title">Learn a language for free.</h1>`;
   const notices = [
     deleted ? notice("right", "Your account has been deleted.") : "",
@@ -211,11 +211,11 @@ export function loginPage(next: string, options: LoginOptions = {}): string {
 ${AGREE}
 </form>`;
   // Someone new: their account first (Google, GitHub or Apple make one as well as sign in), the passkey's form open, signing in under it. They
-  // come from the public page's Start learning, which has just said what Lexicommons is: this page leads with what to do, under a smaller
+  // come from the public page's Start learning, which has just said what Langy is: this page leads with what to do, under a smaller
   // drop (signin.css, data-mode="new"), so the name field and Create account sit high, clear of the keyboard as the name is typed.
   if (newcomer) {
     return lxLayout(
-      "Create your account · Lexicommons",
+      "Create your account · Langy",
       `${notices}
 <section class="lx-signin-ways" aria-labelledby="new-title" id="auth" data-next="${escapeHtml(next)}" data-mode="new">
 <h1 data-part="page-title" id="new-title">Create your account</h1>
@@ -234,7 +234,7 @@ ${options.recovery ? `<p class="lx-signin-note lx-small" id="recover-link"><a hr
     );
   }
   return lxLayout(
-    connecting ? `Sign in to connect ${connecting} · Lexicommons` : "Sign in · Lexicommons",
+    connecting ? `Sign in to connect ${connecting} · Langy` : "Sign in · Langy",
     `<div class="lx-signin-lead">
 ${lead}
 </div>
@@ -268,7 +268,7 @@ ${createForm()}
  */
 export function recoverPage(next: string): string {
   return lxLayout(
-    "Get back in · Lexicommons",
+    "Get back in · Langy",
     `<div class="lx-signin-lead">
 <h1 data-part="page-title">Get back in with your email</h1>
 <p class="lx-muted">If your account has an email, a 6-digit code goes to it. Type it here: no link to click.</p>
@@ -321,10 +321,10 @@ export function newAccountPage(
   const others = (["google", "github", "apple"] as Provider[]).filter((p) => ready[p] && !view.providers.includes(p));
   const joined = names.join(" and ");
   return lxLayout(
-    "Create your account · Lexicommons",
+    "Create your account · Langy",
     `<div class="lx-signin-lead">
 <h1 data-part="page-title">Create your account</h1>
-<p class="lx-muted">No Lexicommons account uses ${names.length > 1 ? "these" : "this"} yet:</p>
+<p class="lx-muted">No Langy account uses ${names.length > 1 ? "these" : "this"} yet:</p>
 <ul class="lx-signin-pending">${which}</ul>
 </div>
 ${
@@ -363,10 +363,10 @@ export function consentPage(user: { name: string }, consent: ConsentDescription,
   const scopes = consent.scope.length ? consent.scope : DEFAULT_SCOPES;
   const initials = user.name.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => [...w][0]!.toUpperCase()).join("") || "?";
   return lxLayout(
-    `Connect ${consent.clientName} · Lexicommons`,
+    `Connect ${consent.clientName} · Langy`,
     `<div class="lx-signin-lead">
 <h1 data-part="page-title">Connect ${escapeHtml(consent.clientName)}?</h1>
-<p class="lx-muted">${escapeHtml(consent.clientName)} wants to use your Lexicommons account.</p>
+<p class="lx-muted">${escapeHtml(consent.clientName)} wants to use your Langy account.</p>
 </div>
 <p class="lx-consent-origin" data-state="${consent.clientDomain ? "verified" : "unverified"}">${verified}</p>
 <section data-part="card" class="lx-consent-card">
@@ -392,12 +392,12 @@ ${hiddenNext(switchNext)}
 export function messagePage(title: string, message: string, status = 400): Response {
   return new Response(
     lxLayout(
-      `${title} · Lexicommons`,
+      `${title} · Langy`,
       `<div class="lx-signin-lead">
 <h1 data-part="page-title">${escapeHtml(title)}</h1>
 <p class="lx-muted">${escapeHtml(message)}</p>
 </div>
-<p><a data-part="button" data-variant="gray" data-size="lg" data-block href="/app/">Back to Lexicommons</a></p>`,
+<p><a data-part="button" data-variant="gray" data-size="lg" data-block href="/app/">Back to Langy</a></p>`,
     ),
     { status, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" } },
   );
@@ -405,9 +405,9 @@ export function messagePage(title: string, message: string, status = 400): Respo
 
 export function gatePage(next: string, error?: string): string {
   return layout(
-    "Lexicommons",
+    "Langy",
     `<img class="gate-mark" src="/icons/mark.svg" alt="" aria-hidden="true">
-<h1 class="head">Lexicommons</h1>
+<h1 class="head">Langy</h1>
 <p class="muted">Enter the password to continue.</p>
 <form method="post" action="/_gate" class="stack">
   <input type="hidden" name="next" value="${escapeHtml(next)}">
@@ -436,7 +436,7 @@ export function reportPage(): string {
   const row = (key: string, along: string, value = "") =>
     `<li data-part="list-row"><span class="lx-row-text"><span class="lx-row-title">${escapeHtml(say(key))}</span></span><span class="lx-row-end lx-row-value" data-along="${along}">${escapeHtml(value)}</span></li>`;
   return lxLayout(
-    `${say("settings.report.title")} · Lexicommons`,
+    `${say("settings.report.title")} · Langy`,
     `<div class="lx-signin-lead">
 <h1 data-part="page-title">${escapeHtml(say("settings.report.title"))}</h1>
 <p class="lx-muted" id="report-lead">${escapeHtml(say("settings.report.signedOutLead"))}</p>
@@ -472,7 +472,7 @@ ${notice("wrong", "", { id: "report-error", hidden: true })}
  */
 export function notFoundPage(): string {
   return lxLayout(
-    `${say("core.notFound.title")} · Lexicommons`,
+    `${say("core.notFound.title")} · Langy`,
     `<div class="lx-signin-lead">
 <h1 data-part="page-title">${escapeHtml(say("core.notFound.title"))}</h1>
 <p class="lx-muted">${escapeHtml(say("core.notFound.sub"))}</p>

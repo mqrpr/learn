@@ -14,7 +14,7 @@ import { connectOpenRouter, forgetKey, keyStanding, keySummary, onKeyChange, sav
 import { aiMark } from "./marks.js";
 
 // For an AI app's own instructions, so a plain question about the language finds your study without being told where to look (coach-check tries it for real).
-const COACH_LINE = "I'm learning a language in Lexicommons. When I ask about a language, or what I'm bad at, or why a word goes where it does, read my study there first and answer from my own sentences and mistakes.";
+const COACH_LINE = "I'm learning a language in Langy. When I ask about a language, or what I'm bad at, or why a word goes where it does, read my study there first and answer from my own sentences and mistakes.";
 
 const dollars = (n) => (Number.isInteger(Number(n)) ? `$${Number(n)}` : `$${Number(n).toFixed(2)}`);
 
@@ -42,7 +42,7 @@ function ownKeyGroup(me, msg) {
         }
       });
       body.replaceChildren(
-        el("p", { class: "lx-small lx-muted" }, "Practice and Ask why can run right here, on your own OpenRouter account: you pay OpenRouter for what you use. Your key stays on this device. Lexicommons never sees it."),
+        el("p", { class: "lx-small lx-muted" }, "Practice and Ask why can run right here, on your own OpenRouter account: you pay OpenRouter for what you use. Your key stays on this device. Langy never sees it."),
         // Not the page's one solid: the page is for connecting your own AI (its address); a key of your own is the other way.
         ui.button("Connect with OpenRouter", { variant: "gray", block: true, onclick: () => connectOpenRouter().catch((error) => msg.say(error.message, "wrong")) }),
         el("details", { class: "lx-quiet-more" }, el("summary", {}, "Or paste a key"), el("div", { class: "lx-quiet-body" }, pasted, el("p", { part: "group-note" }, "Make it a key with a spending limit (OpenRouter → Keys)."))),
@@ -231,8 +231,8 @@ export function connectionPage(page) {
     quiet(
       "Talk about what you're learning",
       el("p", { class: "lx-small lx-muted" }, "Your AI can read your lessons and what you're struggling with. So in your AI's own app, ask: why a verb goes where it does, what the difference is between two words, what you're bad at, what to work on next. It answers from your own sentences and mistakes."),
-      el("p", { class: "lx-small lx-muted" }, "Or ask it to make something, right there: \"make me a Lexicommons pack for my trip to Utrecht\", \"add this article to my Lexicommons reading\", \"give my Lexicommons app autumn colors\". What it makes comes into your app on its own."),
-      el("p", { class: "lx-small lx-muted" }, "Say \"in Lexicommons\" the first time, so it knows where to look. Or give your AI this line once, in its own instructions or memory:"),
+      el("p", { class: "lx-small lx-muted" }, "Or ask it to make something, right there: \"make me a Langy pack for my trip to Utrecht\", \"add this article to my Langy reading\", \"give my Langy app autumn colors\". What it makes comes into your app on its own."),
+      el("p", { class: "lx-small lx-muted" }, "Say \"in Langy\" the first time, so it knows where to look. Or give your AI this line once, in its own instructions or memory:"),
       el("div", { class: "lx-inline-form" }, el("code", { class: "lx-code" }, COACH_LINE), copyButton(() => COACH_LINE)),
     ),
     quiet("What your AI can read", reading, el("p", { part: "group-note" }, "So it can coach you from your own study. It's a copy, replaced each time, and it goes when you disconnect your last AI. With none connected, none of this leaves your device.")),

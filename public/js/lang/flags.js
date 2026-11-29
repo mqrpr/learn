@@ -1,7 +1,7 @@
 // Each language's flag: the country whose flag marks it at a glance. A language is wider than a country, so a flag is
 // only a mark beside the language's name or code, never instead of it, and a language with neither a flag nor a mark
 // here shows its name alone. A language no one country's flag stands for gets a mark of its script instead (MARKS:
-// public/flags/marks/<code>.svg, Lexicommons' own, the same 4:3 size), unless it has a flag of its own that isn't a country's:
+// public/flags/marks/<code>.svg, Langy's own, the same 4:3 size), unless it has a flag of its own that isn't a country's:
 // Esperanto's green star, Brittany's Gwenn ha du, Friesland's, Hawaii's, Kurdistan's. The flags are flag-icons' SVGs (MIT,
 // public/flags/LICENSE), and those five public domain drawings from Wikimedia Commons cut to 4:3 (public/flags/SOURCES.md), all
 // served from public/flags/4x3/ and shown as images.

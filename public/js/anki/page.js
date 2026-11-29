@@ -79,13 +79,13 @@ export function ankiImportPage(page) {
     const { deck } = result;
     if (!deck.cards.length) {
       result.close();
-      start(`${deck.name} has no cards Lexicommons can use: ${leftOutLines(deck).join(" ") || "nothing in it has words on both sides."}`);
+      start(`${deck.name} has no cards Langy can use: ${leftOutLines(deck).join(" ") || "nothing in it has words on both sides."}`);
       return;
     }
     let language = deck.language.language;
     let from = deck.language.from ?? learningFrom();
     let swap = deck.language.swap;
-    // A language Lexicommons doesn't list, named on this page (Another language…): its definition, until the pack keeps it on this device.
+    // A language Langy doesn't list, named on this page (Another language…): its definition, until the pack keeps it on this device.
     let languageDef = null;
     if (from === language) from = language === "en" ? null : "en";
 
@@ -116,7 +116,7 @@ export function ankiImportPage(page) {
             name: languageDef?.name,
             another: (layer) => anotherLanguage(deck, swap, (code, def) => teaches(code, def), layer),
           }),
-          // What its cards are explained in: a language Lexicommons lists (the app's words, and a pack's meanings, are in one).
+          // What its cards are explained in: a language Langy lists (the app's words, and a pack's meanings, are in one).
           languageRow("Explained in", from, (code) => {
             from = code;
             draw();
@@ -157,7 +157,7 @@ export function ankiImportPage(page) {
           el("p", { class: "lx-anki-games" }, el("span", { class: "lx-anki-games-label" }, "Its games"), gameNames.join(", ")),
         ),
         ...(asking ? [] : [languages]),
-        el("ul", { part: "list" }, wordsRow("How its cards are studied", "Each card plays only the games it has what it takes for.", "Everything goes through Lexicommons' own schedule; a deck's history in Anki doesn't come across.")),
+        el("ul", { part: "list" }, wordsRow("How its cards are studied", "Each card plays only the games it has what it takes for.", "Everything goes through Langy's own schedule; a deck's history in Anki doesn't come across.")),
         ...(left.length ? [ui.group("Left out", left.map((text) => ui.listRow({ title: text })))] : []),
         el("div", { class: "lx-stack lx-anki-other" }, say, ui.button("Choose another file", { variant: "fade", onclick: () => { result.close(); start(); } }), input),
         ui.pinnedActions([add]),
@@ -196,7 +196,7 @@ export function ankiImportPage(page) {
               }),
             ),
           ),
-          // One Lexicommons doesn't list: named here, its pack's own.
+          // One Langy doesn't list: named here, its pack's own.
           another
             ? el("ul", { part: "list" }, ui.listRow({ title: "Another language…", sub: "One that isn't listed: a dialect, a language few speak, one you're making", onclick: () => another(layer) }))
             : null,
@@ -209,7 +209,7 @@ export function ankiImportPage(page) {
   }
 
   /**
-   * Another language…: a language Lexicommons doesn't list, for this deck. Its name; its code, made from the name (und-x-…) until one is
+   * Another language…: a language Langy doesn't list, for this deck. Its name; its code, made from the name (und-x-…) until one is
    * typed (its ISO 639 code where it has one: kw for Cornish); and how it's written, guessed from the side of its cards in it
    * (own-language.js guessDefinition), each changeable. Checked by a pack's rules (lang/index.js ownLanguageProblem) before it's used:
    * onUse(code, definition). In the sheet the list was in (host), which it fills: one sheet, never one opened over another as it closes.
@@ -234,7 +234,7 @@ export function ankiImportPage(page) {
       const tag = code.value.trim();
       if (!named) return void wrong.replaceChildren("Give it a name.");
       const listed = ourLanguages().find((one) => languageName(one).toLowerCase() === named.toLowerCase());
-      if (listed) return void wrong.replaceChildren(`${languageName(listed)} is one Lexicommons lists: choose it in the list.`);
+      if (listed) return void wrong.replaceChildren(`${languageName(listed)} is one Langy lists: choose it in the list.`);
       if (!tag) return void wrong.replaceChildren("Give it a code: its ISO 639 code if it has one (kw for Cornish), else und-x- and its name (und-x-sindarin).");
       const definition = { name: named, ...def, ends: ends.value.trim() ? ends.value.trim().split(/\s+/) : [] };
       const problem = ownLanguageProblem(tag, definition);

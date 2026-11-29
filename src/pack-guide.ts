@@ -163,7 +163,7 @@ export const OTHER_GENDER = {
   words: { estar: "to be (a state)", listo: "ready", para: "for", el: "the", viaje: "trip" },
 };
 
-/** A new pack in a language Lexicommons doesn't list (Cornish: an ISO 639 code it doesn't list), with its definition and its own pattern. */
+/** A new pack in a language Langy doesn't list (Cornish: an ISO 639 code it doesn't list), with its definition and its own pattern. */
 export const OWN_LANGUAGE = {
   name: "Cornish greetings",
   language: "kw",
@@ -239,7 +239,7 @@ export const REFUSALS: { id: string; says: string; fix: string }[] = [
   { id: "words-join", says: "words, joined, give", fix: "Joined with nothing between them, words must be the sentence without its end punctuation." },
   { id: "words-spaced", says: "words is only for a language written without spaces", fix: "Leave words out: the sentence is split at its spaces." },
   { id: "reading", says: "the reading \"…\" must be", fix: "A reading must fit its word: kana for the word's kanji (its own kana kept), pinyin a syllable per character; the message says which." },
-  { id: "language", says: "isn't one Lexicommons knows", fix: "language is the code of the language it teaches: one Lexicommons lists (nl, de, es…), or one it doesn't with language_def (A language Lexicommons doesn't list)." },
+  { id: "language", says: "isn't one Langy knows", fix: "language is the code of the language it teaches: one Langy lists (nl, de, es…), or one it doesn't with language_def (A language Langy doesn't list)." },
   { id: "too-many-words", says: "words has … entries; keep it to", fix: `Keep a sentence to ${PACK_LIMITS.words} words.` },
   { id: "pack-id", says: "\"…\" is taken (a pack of theirs, or a public one)", fix: "Leave pack_id out (one is made from the name), or choose another." },
 ];
@@ -257,14 +257,14 @@ const WHAT_THEY_SEE = `## What they see
 
 const GUIDE = `# Making study material for the person
 
-What they study in Lexicommons comes in packs: sentences in the language they're learning, each one playable in every game the app has. You write the sentences; the app teaches their words and plays them, and every answer they give counts in their progress.
+What they study in Langy comes in packs: sentences in the language they're learning, each one playable in every game the app has. You write the sentences; the app teaches their words and plays them, and every answer they give counts in their progress.
 
-You make sentences, not lessons: each sentence is written for one word (the word in its gap), and the app makes the lessons from those words. There's no lessons or units field to fill in: the hand-built lessons of Lexicommons' own courses aren't something you make here.
+You make sentences, not lessons: each sentence is written for one word (the word in its gap), and the app makes the lessons from those words. There's no lessons or units field to fill in: the hand-built lessons of Langy's own courses aren't something you make here.
 
 ## The steps
-1. get_learner: their language, their level, what's due and weak. It's empty until their app has opened Practice with you: then list_packs says which language they're learning (the language of Lexicommons' own packs on their devices), study_summary what they've studied once their app has opened with you connected, and if both are empty, ask them, and write as for a beginner.
+1. get_learner: their language, their level, what's due and weak. It's empty until their app has opened Practice with you: then list_packs says which language they're learning (the language of Langy's own packs on their devices), study_summary what they've studied once their app has opened with you connected, and if both are empty, ask them, and write as for a beginner.
 2. get_pack_guide with language (nl, es…): this guide with that language's pattern ids at the end, what each sentence is tagged with.
-3. list_packs: their packs, Lexicommons' own among them. To add to a pack: get_pack, so you add new sentences rather than repeat them.
+3. list_packs: their packs, Langy's own among them. To add to a pack: get_pack, so you add new sentences rather than repeat them.
 4. Write the sentences (below). check_items checks them as add_items or create_pack would, and keeps nothing: use it while you work.
 5. add_items to a pack of theirs, or create_pack for a new one. Every problem comes back at once; fix them all and send it again.
 6. list_pack_changes: how each of their devices took it. undo_pack_change undoes it.
@@ -314,7 +314,7 @@ Worth giving:
 - otherGender: where the sentence is said differently by the other gender, or to them (Portuguese Obrigado / Obrigada; Spanish ¿Estás listo? / ¿Estás lista?): { "text": that sentence, "gender": "f" or "m" (whose it is), "who": "speaker" (they say it) or "listener" (it's said to them) }. From the English, it's right too, and the answer names it:
 ${block(OTHER_GENDER)}
 - shapes: how its rule is drawn (below).
-- copyOf (Lexicommons' own packs carry it): the id of the pack this item is a copy from, unchanged, so what they learned on it there counts here too, and it shows once when both packs are on. Don't add it to anything you write; a copy you change becomes a sentence of its own, and loses it.
+- copyOf (Langy's own packs carry it): the id of the pack this item is a copy from, unchanged, so what they learned on it there counts here too, and it shows once when both packs are on. Don't add it to anything you write; a copy you change becomes a sentence of its own, and loses it.
 
 @@LANGUAGES@@## What a pack names
 - topics: { id: name }, what its sentences are about ({ "travel": "Travel" }), ${PACK_LIMITS.topics} at most.
@@ -337,14 +337,14 @@ Nothing is kept until everything passes. Each problem comes back with where it i
 Warnings (it's kept): "No gloss for …" (add those lemmas to words); "you already have this sentence, in …" (they have it in another pack: write another); "No reading for …" (add the readings); a shape that doesn't fit (it's left out; the sentence is kept).
 
 ## How a change reaches them
-- Every change is checked here first, then it's on its way to each of their devices. A device that's open takes it within seconds; one that's closed takes it the next time Lexicommons opens. Each checks it again, applies it, and reports back. A change waits ${PACK_RELAY.keep / 86_400_000} days for every device.
+- Every change is checked here first, then it's on its way to each of their devices. A device that's open takes it within seconds; one that's closed takes it the next time Langy opens. Each checks it again, applies it, and reports back. A change waits ${PACK_RELAY.keep / 86_400_000} days for every device.
 - list_pack_changes shows how each device took a change (applied, refused with why, or missing: a device that doesn't have that pack).
 - Every change can be undone: undo_pack_change (the latest change to a pack first), or Undo in the app.
 
 ${WHAT_THEY_SEE}
 
 ## Sharing in Explore
-- Sharing a pack of theirs in Explore (share_upload, then share_pack) is open only to Lexicommons' admins for now: if those tools aren't among yours, it isn't open to this person yet.
+- Sharing a pack of theirs in Explore (share_upload, then share_pack) is open only to Langy's admins for now: if those tools aren't among yours, it isn't open to this person yet.
 - request_upload and list_uploads are a connection test, not a way to add a pack: packs go in with create_pack and add_items.
 
 ## Good sentences
@@ -388,9 +388,9 @@ ${block(READINGS)}
 - A word written the same way more than once in a sentence and read differently takes a list, one reading per time in order (null for a time with none), as lemmas do.
 - gap's options too: each { text, reading } (gap: { word: "أذهب", options: [{ "text": "أذهب", "reading": "أَذْهَبُ" }, { "text": "ذهبت", "reading": "ذَهَبْتُ" }] }), the right one with its reading in the sentence. Fill shows the choices with their marks until the learner knows the word; give every choice its reading, or none.
 
-## A language Lexicommons doesn't list
+## A language Langy doesn't list
 For a language it doesn't list (an endangered one, a dialect, a conlang, one not added yet), a pack carries the language itself.
-- language: an ISO 639 code Lexicommons doesn't list (kw Cornish, nap Neapolitan, gsw Swiss German, tlh Klingon); for one with no code, und-x- and its name (und-x-sindarin: "undetermined", then theirs); for a dialect of one it lists, that code, -x- and its name (nl-x-gronings: its own language in the app, never mixed into Dutch). Never a region tag (de-CH) or English.
+- language: an ISO 639 code Langy doesn't list (kw Cornish, nap Neapolitan, gsw Swiss German, tlh Klingon); for one with no code, und-x- and its name (und-x-sindarin: "undetermined", then theirs); for a dialect of one it lists, that code, -x- and its name (nl-x-gronings: its own language in the app, never mixed into Dutch). Never a region tag (de-CH) or English.
 - language_def: { "name": "Cornish", "direction": "ltr" or "rtl", "written": "spaces" or "unspaced", "case": "lower" or "any", "ends": ["።"] }. Only name is needed; the rest default to ltr, spaces, lower and no other ends. unspaced: written without spaces, so each sentence carries its words, as Japanese's do. case any: dictionary forms as written, for a script with no small and capital letters (Burmese, Amharic, Thai) or a language that writes some words with a capital (German's nouns, Toki Pona's names); lower refuses both. ends: up to 4 marks that end a sentence besides . ? ! …
 - create_pack and check_items take language_def; add_items and the rest need none (the pack has it). Every pack of theirs in one language gives the same definition: a second that says another is refused.
 - It has no shared grammar: what a sentence is an example of is a pattern the pack declares (patterns: { "id": { "name", "about" } }), and get_pack_guide with its code lists no pattern ids.

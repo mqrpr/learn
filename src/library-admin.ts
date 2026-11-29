@@ -574,7 +574,7 @@ interface Plan {
  */
 export async function catalogueGrammar(env: Env, catalogue: Catalogue, language: string): Promise<{ grammar: Grammar } | { problem: string }> {
   const seed = seedGrammar(language);
-  if (!seed) return { problem: `language "${language.slice(0, 20)}" isn't one Lexicommons knows.` };
+  if (!seed) return { problem: `language "${language.slice(0, 20)}" isn't one Langy knows.` };
   const ref = grammarRef(catalogue, language);
   if (!ref) return { grammar: seed };
   const object = await env.LIBRARY.get(grammarKey(language, ref.version));
@@ -816,7 +816,7 @@ async function planFiles(env: Env, userId: string, input: PublishInput): Promise
     for (const e of checked.errors) problem(`forms.${e.at}`, e.message);
     if (!checked.forms) return out;
     const language = checked.forms.language;
-    if (!Object.hasOwn(LANGUAGES, language)) return problem("forms.language", `"${language.slice(0, 20)}" isn't a language Lexicommons knows.`), out;
+    if (!Object.hasOwn(LANGUAGES, language)) return problem("forms.language", `"${language.slice(0, 20)}" isn't a language Langy knows.`), out;
     const { catalogue } = await currentCatalogue(env);
     const text = notesTextJs(checked.forms) as string;
     const version = (await sha256Hex(text)).slice(0, 12);

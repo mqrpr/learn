@@ -1,6 +1,6 @@
 // Bug reports (src/bug-reports.ts, lx/bug-rules.js) on the real migrations, R2 in memory: every refusal writing nothing (not a form, too big,
 // nothing written, too long, a screenshot that isn't a PNG, JPEG or WebP whatever it's called, one too big); what's kept (what was written,
-// what came along cleaned to its route names, version, device, languages Lexicommons knows and the browser from the request; nothing else
+// what came along cleaned to its route names, version, device, languages Langy knows and the browser from the request; nothing else
 // sent survives); the limits (an account's day, every signed-out report's day together, both held when reports are sent at once); the
 // export and the screenshot for its owner only; deleting an account taking its reports and their screenshots and no one else's; the
 // sweep after 90 days; the admin's tools through their own schemas (list, one with its screenshot, close, a learner refused, logged); and

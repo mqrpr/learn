@@ -11,7 +11,7 @@
 // second account signed in on the same browser never gets the first one's.
 // What a change did is kept before the pack is touched (packs.js keepChange, with the pack as it was), so a page that
 // closes mid-change picks up where it was. One round at a time across the device's tabs (a Web Lock).
-// A change from your AI shows a toast with Undo. A pack your AI made before this device first opened Lexicommons isn't
+// A change from your AI shows a toast with Undo. A pack your AI made before this device first opened Langy isn't
 // here: the packs page says it's on your other device. While the page is visible and an AI is connected it checks every 5 s
 // (every 30 once nobody has touched it for 2 minutes); with none connected, once a minute. Always at once when it comes
 // back into view, the network returns or an AI connects, and never while hidden; a check that finds nothing is one 204. It says it's here again at least every 6 hours.
@@ -175,7 +175,7 @@ async function sendCopy(id, gone) {
   const response = await send("PUT", `/api/packs/copies/${encodeURIComponent(id)}`, { device: state.device, through: record.through ?? 0, pack: record.pack, audio: record.audio?.manifest ?? null });
   if (response.ok) state.sent[id] = hash;
   else if (refusedForGood(response)) {
-    console.warn(`Lexicommons: the account didn't keep this device's copy of "${id}":`, await errorOf(response));
+    console.warn(`Langy: the account didn't keep this device's copy of "${id}":`, await errorOf(response));
     state.rejected[id] = hash;
   } else throw new Error(`copy: ${await errorOf(response)}`);
   keep();
@@ -364,7 +364,7 @@ async function take(relayed) {
   await sendCopy(relayed.packId, receipt.outcome === "applied" && !yourPack(relayed.packId) ? relayed.seq : undefined);
   const response = await send("POST", `/api/packs/changes/${encodeURIComponent(relayed.id)}/report`, { device: state.device, state: receipt.outcome, errors: receipt.errors, warnings: receipt.warnings });
   if (!response.ok && !refusedForGood(response)) throw new Error(`report: ${await errorOf(response)}`);
-  if (!response.ok) console.warn(`Lexicommons: the account didn't take this device's report on ${relayed.id}:`, await errorOf(response));
+  if (!response.ok) console.warn(`Langy: the account didn't take this device's report on ${relayed.id}:`, await errorOf(response));
   // A toast for what your AI did (what you did in the app says so where you did it).
   if (!fresh || relayed.source.startsWith("device:")) return;
   const who = whoMade(relayed.source);
@@ -421,7 +421,7 @@ export function checkPackInbox() {
 /** How the last round went: { at, ok, error }. */
 export const packInboxStatus = () => ({ ...status });
 
-/** Packs a change from your AI named that aren't on this device (made before it first opened Lexicommons): [{ id, name }]. */
+/** Packs a change from your AI named that aren't on this device (made before it first opened Langy): [{ id, name }]. */
 export const missingPacks = () => (state?.missing ?? []).filter((m) => !yourPack(m.id)).map((m) => ({ ...m }));
 
 // ---------- from the app: Undo, and deleting a pack ----------

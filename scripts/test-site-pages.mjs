@@ -3,7 +3,7 @@
 // search engines and the first paint, and public/js/site.js puts a shipped locale's words in by each piece's key. So every piece of text
 // on it carries its key (data-t, data-t-alt for an image's description, data-t-label for what a screen reader says for a video or a
 // button, data-t-content for a meta's), says exactly its key's English (a number in it as public/js/site-facts.js has it: written by
-// scripts/site-facts.mjs), and every key of the catalog is on the page; only the name Lexicommons stands as it is. Each rule refuses a
+// scripts/site-facts.mjs), and every key of the catalog is on the page; only the name Langy stands as it is. Each rule refuses a
 // planted page.
 // Usage: node scripts/test-site-pages.mjs (exit 0 = pass)
 import { readFileSync } from "node:fs";
@@ -16,7 +16,7 @@ const page = readFileSync(join(APP, "public/index.html"), "utf8");
 const { SITE_FACTS, siteValues } = await import(pathToFileURL(join(APP, "public/js/site-facts.js")).href);
 const { factWords } = await import(pathToFileURL(join(APP, "scripts/site-facts.mjs")).href);
 // Words that stand as they are in every language: the app's name.
-const AS_IS = new Set(["Lexicommons"]);
+const AS_IS = new Set(["Langy"]);
 
 const decode = (text) => text.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/[ \t\n\r]+/g, " ").replace(/^ | $/g, "");
 const attr = (attrs, name) => {

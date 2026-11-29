@@ -159,7 +159,7 @@ await stage("the notices are doors: a border and a hard edge; Reminders says wha
   const paused = items.find((one) => one.card === "paused");
   assert(paused.text.includes("Turn them back on anytime") && !/unanswered/i.test(paused.text), `paused: ${paused.text}`);
   const install = page.locator(`${CARDS} [data-part="home-card"][data-variant="install"]`);
-  assert((await install.getByRole("link", { name: /Add Lexicommons to your Home Screen/ }).count()) === 1, "the install card's link");
+  assert((await install.getByRole("link", { name: /Add Langy to your Home Screen/ }).count()) === 1, "the install card's link");
   assert((await install.getByRole("button", { name: "Not now" }).count()) === 1, "Not now");
   await install.scrollIntoViewIfNeeded();
   await shot("01-notices");

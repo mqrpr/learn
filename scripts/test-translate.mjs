@@ -35,7 +35,7 @@ const HELP = {
   kind: "help",
   from: "nl",
   to: "en",
-  credit: "Translated for Lexicommons",
+  credit: "Translated for Langy",
   licence: "CC BY-SA 4.0",
   made: { pipeline: "lexicommons-books 1", model: "gpt-6-astra", run: "help-en-2" },
   sentences: [
@@ -48,14 +48,14 @@ const WEAVE = {
   kind: "weave",
   from: "en",
   to: "nl",
-  credit: "Translated for Lexicommons",
+  credit: "Translated for Langy",
   licence: "CC BY-SA 4.0",
   made: { pipeline: "lexicommons-books 1", model: "gpt-6-astra", run: "pilot-nl-5" },
   sentences: [{ s: 0, e: 3, t: [["In", "in"], ["het", "het"], ["Konijnenhol", "konijnenhol"]], text: "Het konijnenhol in", m: [["Het", "the", [1], "het"], ["konijnenhol", "rabbit-hole", [2], "konijnenhol"], ["in", "into", [0], "in"]] }],
 };
 const BOOK = bookSource(HELP_BOOK, HELP);
 const WOVEN = bookSource(WEAVE_BOOK, WEAVE);
-const index = buildIndex([packSource(STARTER, "Lexicommons"), packSource(DE, "Lexicommons"), BOOK, WOVEN]);
+const index = buildIndex([packSource(STARTER, "Langy"), packSource(DE, "Langy"), BOOK, WOVEN]);
 
 let failed = 0;
 let passed = 0;
@@ -140,7 +140,7 @@ test("a help layer: its sentences both ways, each word's gloss without the book'
   const r = search(index, "regenjas", { from: "nl", to: "en" });
   eq(r.words.map((w) => [w.text, w.en, w.source]), [["regenjas", "raincoat", "book:regenjas:nl"]]);
   eq(r.sentences.map((s) => [s.item, s.natural]), [[null, "The red raincoat hangs on the door."]]);
-  eq(r.sources, [{ id: "book:regenjas:nl", kind: "book", name: "De rode regenjas", credit: "Story by A. Writer, StoryWeaver · English: Made for Lexicommons with an AI model and checked sentence by sentence (CC BY-SA 4.0)", license: "CC BY 4.0" }]);
+  eq(r.sources, [{ id: "book:regenjas:nl", kind: "book", name: "De rode regenjas", credit: "Story by A. Writer, StoryWeaver · English: Made for Langy with an AI model and checked sentence by sentence (CC BY-SA 4.0)", license: "CC BY 4.0" }]);
   eq(search(index, "the red raincoat hangs on the door", { from: "en", to: "nl" }).whole.text, "De rode regenjas hangt aan de deur.");
   eq(search(index, "hangt", { from: "nl", to: "en" }).words.map((w) => [w.text, w.lemma, w.en]), [["hangt", "hangen", "hangs"]]);
 });
@@ -150,7 +150,7 @@ test("a weave from English: the language's sentence in its own order, its words 
   eq(WOVEN.sentences, [{ text: "Het konijnenhol in", translation: "Down the Rabbit-Hole", words: [["het", "het", "the"], ["konijnenhol", "konijnenhol", "rabbit-hole"], ["in", "in", "into"]] }]);
   const r = search(index, "konijnenhol", { from: "nl", to: "en" });
   eq(r.words.map((w) => [w.text, w.en]), [["konijnenhol", "rabbit-hole"]]);
-  eq(r.sources.map((s) => [s.credit, s.license]), [["Lewis Carroll · Dutch: Made for Lexicommons with an AI model and checked sentence by sentence (CC BY-SA 4.0)", "Public domain"]]);
+  eq(r.sources.map((s) => [s.credit, s.license]), [["Lewis Carroll · Dutch: Made for Langy with an AI model and checked sentence by sentence (CC BY-SA 4.0)", "Public domain"]]);
   eq(search(index, "Down the rabbit-hole", { from: "en", to: "nl" }).whole.text, "Het konijnenhol in");
   // Only a layer between a language and English is a source.
   eq([bookSource(HELP_BOOK, { ...HELP, to: "de" }), bookSource(WEAVE_BOOK, { ...WEAVE, to: "en" }), bookSource({ ...HELP_BOOK, lang: "en" }, HELP)], [null, null, null]);
@@ -228,7 +228,7 @@ test("one source per layer: an English book woven into two languages credits eac
   // The German layer is someone else's (no record of the books pipeline): its own credit, beside the pipeline's Dutch one.
   const de = { ...WEAVE, to: "de", credit: "Ins Deutsche übertragen", made: undefined, sentences: [{ ...WEAVE.sentences[0], text: "In den Kaninchenbau", m: [["In", "Down", [0], "in"], ["den", "the", [1], "der"], ["Kaninchenbau", "Rabbit-Hole", [2], "Kaninchenbau"]] }] };
   const both = buildIndex([bookSource(WEAVE_BOOK, WEAVE), bookSource(WEAVE_BOOK, de)]);
-  eq(search(both, "konijnenhol", { from: "nl", to: "en" }).sources.map((s) => [s.id, s.credit]), [["book:alice:nl", "Lewis Carroll · Dutch: Made for Lexicommons with an AI model and checked sentence by sentence (CC BY-SA 4.0)"]]);
+  eq(search(both, "konijnenhol", { from: "nl", to: "en" }).sources.map((s) => [s.id, s.credit]), [["book:alice:nl", "Lewis Carroll · Dutch: Made for Langy with an AI model and checked sentence by sentence (CC BY-SA 4.0)"]]);
   eq(search(both, "Kaninchenbau", { from: "de", to: "en" }).sources.map((s) => [s.id, s.credit]), [["book:alice:de", "Lewis Carroll · German: Ins Deutsche übertragen (CC BY-SA 4.0)"]]);
 });
 
@@ -314,7 +314,7 @@ const WORDS_NL = (() => {
   items.push(item("both-1", [["Hallo", "hallo"], ["en", "en"], ["hoi", "hoi"]], "Hello and hi.", 1));
   return { id: "words-nl-test", name: "Dutch words (test)", language: "nl", from: "en", items, words: { hoi: "hi, hello; bye", hallo: "hello, hi", zeggen: "to say", allemaal: "all, everyone" }, chunks: {} };
 })();
-const WORDS_INDEX = buildIndex([packSource(WORDS_NL, "Lexicommons")]);
+const WORDS_INDEX = buildIndex([packSource(WORDS_NL, "Langy")]);
 
 test("one word typed (hi): its translations first, then up to 6 sentences, each word's own sentence first", () => {
   const found = search(WORDS_INDEX, "hi", { from: "en", to: "nl" });
@@ -340,7 +340,7 @@ test("several things typed: 3 sentences, as before; nothing found: none", () => 
 
 test("a word's own sentence stays kept however many sentences before it use the word", () => {
   const busy = { ...WORDS_NL, items: [...Array.from({ length: 40 }, (_, n) => ({ ...WORDS_NL.items[0], id: `busy-${n}`, words: [["Hoi", "hoi"], ["zegt", "zeggen"], [`kind${n}`, `kind${n}`]], means: `Child ${n} says hi.` })), ...WORDS_NL.items.slice(7)] };
-  const found = search(buildIndex([packSource(busy, "Lexicommons")]), "hoi", { from: "nl", to: "en" });
+  const found = search(buildIndex([packSource(busy, "Langy")]), "hoi", { from: "nl", to: "en" });
   eq([found.sentences.length, found.sentences[0].text, found.sentences[0].own], [6, "Hoi allemaal.", true]);
 });
 
@@ -359,7 +359,7 @@ test("merging: the server's own sentence goes before the device's others, up to 
 test("one word that's both a Dutch word and English (hi), no direction given: a commoner word for it leads, from English", () => {
   // The Dutch hi (said in Dutch too), with its own sentence, beside the English hi's hoi and hallo.
   const withHi = { ...WORDS_NL, items: [...WORDS_NL.items, { ...WORDS_NL.items[8], id: "hi", words: [["Hi", "hi"], ["buurman", "buurman"]], means: "Hi, neighbor." }], words: { ...WORDS_NL.words, hi: "hi, hello", buurman: "neighbor" } };
-  const found = search(buildIndex([packSource(withHi, "Lexicommons")]), "hi", { language: "nl" });
+  const found = search(buildIndex([packSource(withHi, "Langy")]), "hi", { language: "nl" });
   eq([found.led, found.from, found.to], [true, "en", "nl"]);
   eq([...found.words.map((w) => w.lemma)].sort(), ["hallo", "hi", "hoi"]);
   ok(found.words[0].lemma !== "hi", `the lead echoes what was typed: ${found.words[0].lemma}`);
@@ -368,7 +368,7 @@ test("one word that's both a Dutch word and English (hi), no direction given: a 
   eq([...found.sentences.slice(0, 3).map((s) => s.own === true)], [true, true, true]);
   eq(found.sentences.slice(0, 3).map((s) => s.text).sort(), ["Hallo daar.", "Hi buurman.", "Hoi allemaal."]);
   // A direction given is one direction, as before.
-  eq(search(buildIndex([packSource(withHi, "Lexicommons")]), "hi", { from: "nl", to: "en" }).words.map((w) => w.lemma), ["hi"]);
+  eq(search(buildIndex([packSource(withHi, "Langy")]), "hi", { from: "nl", to: "en" }).words.map((w) => w.lemma), ["hi"]);
   // Only one side knowing it: that side alone (hoi isn't English; book isn't Dutch).
   eq([search(WORDS_INDEX, "hoi", { language: "nl" }).both, search(index, "book", { language: "nl" }).both], [undefined, undefined]);
 });
@@ -378,7 +378,7 @@ test("one word that's both a Dutch word and English (hi), no direction given: a 
 const assert = ok;
 const item = (natural, nl) => ({ id: natural, words: nl, means: natural, punct: "" });
 const DUTCH = readdirSync(join(HERE, "../packs")).filter((f) => /^words-nl-0\d\.json$/.test(f)).sort().map((f) => JSON.parse(readFileSync(join(HERE, "../packs", f), "utf8")));
-const DUTCH_INDEX = buildIndex(DUTCH.map((pack) => packSource(pack, "Lexicommons")));
+const DUTCH_INDEX = buildIndex(DUTCH.map((pack) => packSource(pack, "Langy")));
 
 test("a form's dictionary word: the one the packs use it as most, not the first one seen", () => {
   if (!DUTCH.length) return;
@@ -500,7 +500,7 @@ test("the best guess: the sentence, the word, the labeled word-by-word line, or 
   eq(firstSense("beer (a glass or bottle)"), "beer");
   eq(firstSense("I; me"), "I");
   eq(firstSense(null), null);
-  const index = buildIndex([packSource(STARTER, "Lexicommons")]);
+  const index = buildIndex([packSource(STARTER, "Langy")]);
   const sentence = STARTER.items[0];
   const text = sentence.words.map(([t]) => t).join(" ") + (sentence.punct ?? "");
   const fromNl = bestGuess(search(index, text, { from: "nl", to: "en" }));
@@ -534,7 +534,7 @@ test("merged with the server's: its alternatives and main words fill in, nothing
 
 const PATH_NL = existsSync(join(HERE, "../packs/path-nl.json")) ? JSON.parse(readFileSync(join(HERE, "../packs/path-nl.json"), "utf8")) : null;
 if (PATH_NL) {
-  const lexi = (pack) => packSource(pack, "Lexicommons");
+  const lexi = (pack) => packSource(pack, "Langy");
   const leadIn = (index, word) => search(index, word, { from: "en", to: "nl", language: "nl" }).words[0]?.lemma;
   const withPath = buildIndex([STARTER, ...DUTCH, PATH_NL].map(lexi));
   test("a lesson pack has no say in how common a word is: girl leads with meisje, kill with doden, hi with hoi", () => {
@@ -560,7 +560,7 @@ if (PATH_NL) {
     for (const id of ["aaa-first", "words-aaa", "words-nl-00"]) eq(leadIn(buildIndex([shared(id), STARTER && lexi(STARTER), ...DUTCH.map(lexi)]), "girl"), "meisje", id);
   });
   test("a language with no word series goes by its other packs, lessons left out", () => {
-    const of = (id, lemma, en) => ({ id: `pack:${id}`, kind: "pack", name: id, credit: "Lexicommons", language: "de", words: { [lemma]: en }, chunks: {}, items: [{ id: `${id}-1`, words: [["Ein", null], [lemma, lemma]], punct: ".", means: `A ${en}.`, gap: { index: 1, options: [lemma, "x"] } }] });
+    const of = (id, lemma, en) => ({ id: `pack:${id}`, kind: "pack", name: id, credit: "Langy", language: "de", words: { [lemma]: en }, chunks: {}, items: [{ id: `${id}-1`, words: [["Ein", null], [lemma, lemma]], punct: ".", means: `A ${en}.`, gap: { index: 1, options: [lemma, "x"] } }] });
     const index = buildIndex([of("path-de", "Maid", "girl"), of("starter-de", "Mädchen", "girl")]);
     eq(search(index, "girl", { from: "en", to: "de", language: "de" }).words[0]?.lemma, "Mädchen");
   });
@@ -583,7 +583,7 @@ const answerOf = async (said, id) => {
 let lookId = 0;
 await testAsync("a pack sent to the worker in parts is the pack sent whole: every answer the same, and one with a part left out isn't", async () => {
   const send = (data) => globalThis.self.onmessage({ data });
-  const sources = DUTCH.slice(0, 3).map((pack) => ({ id: `pack:${pack.id}`, kind: "pack", name: pack.name, credit: "Lexicommons", language: pack.language, items: pack.items, words: pack.words, chunks: pack.chunks }));
+  const sources = DUTCH.slice(0, 3).map((pack) => ({ id: `pack:${pack.id}`, kind: "pack", name: pack.name, credit: "Langy", language: pack.language, items: pack.items, words: pack.words, chunks: pack.chunks }));
   const queries = ["hallo", "de hond loopt naar huis", "ik wil graag een biertje", "girl", "to say", "thee", "huis", "where is the station", "zeggen", "allemaal"];
   const PART = 200;
   const answers = (key, { parts = false, leaveOut = -1 } = {}) => {
@@ -616,7 +616,7 @@ await testAsync("a pack sent to the worker in parts is the pack sent whole: ever
 await testAsync("an index made a piece at a time: a look meanwhile answered from it once built, as from one made at once; no hold near a whole build's; a newer build or a new set drops the one under way", async () => {
   const { buildIndex, lookBothWays } = await import("../public/js/translate/engine.js");
   const send = (data) => globalThis.self.onmessage({ data });
-  const sources = DUTCH.slice(0, 4).map((pack) => ({ id: `pack:${pack.id}`, kind: "pack", name: pack.name, credit: "Lexicommons", language: pack.language, items: pack.items, words: pack.words, chunks: pack.chunks }));
+  const sources = DUTCH.slice(0, 4).map((pack) => ({ id: `pack:${pack.id}`, kind: "pack", name: pack.name, credit: "Langy", language: pack.language, items: pack.items, words: pack.words, chunks: pack.chunks }));
   const order = sources.map((x) => x.id);
   const t0 = performance.now();
   const atOnce = buildIndex(sources);
@@ -721,7 +721,7 @@ await testAsync("an index made a piece at a time: a look meanwhile answered from
     }
     return null;
   };
-  const sources = DUTCH.slice(0, 2).map((pack) => ({ id: `pack:${pack.id}`, kind: "pack", name: pack.name, credit: "Lexicommons", language: pack.language, items: pack.items, words: pack.words, chunks: pack.chunks }));
+  const sources = DUTCH.slice(0, 2).map((pack) => ({ id: `pack:${pack.id}`, kind: "pack", name: pack.name, credit: "Langy", language: pack.language, items: pack.items, words: pack.words, chunks: pack.chunks }));
   const queries = ["hallo", "ik wil graag een biertje", "girl", "to say", "huis", "zeggen"];
   const looks = (send) =>
     Promise.all(
@@ -811,7 +811,7 @@ await testAsync("an index made a piece at a time: a look meanwhile answered from
   await import("../public/js/translate/worker.js?quiet-keep");
   const handle = globalThis.self.onmessage;
   const send = (data) => handle({ data });
-  const sources = DUTCH.slice(0, 1).map((pack) => ({ id: `pack:${pack.id}`, kind: "pack", name: pack.name, credit: "Lexicommons", language: pack.language, items: pack.items, words: pack.words, chunks: pack.chunks }));
+  const sources = DUTCH.slice(0, 1).map((pack) => ({ id: `pack:${pack.id}`, kind: "pack", name: pack.name, credit: "Langy", language: pack.language, items: pack.items, words: pack.words, chunks: pack.chunks }));
   send({ type: "begin", key: "q", keep: [] });
   for (const source of sources) send({ type: "source", source });
   send({ type: "end", key: "q", order: sources.map((x) => x.id), kept: "kept-q" });

@@ -8,7 +8,7 @@
 // recordings your AI makes for a pack of yours, uploaded and checked, on both devices before the server lets them go,
 // played from each device's own copy, undone, taken away, deleted with the pack);
 // a stored pack that no longer passes left out; another tab following; public packs from the
-// open library (Lexicommons' own arriving; its recordings with it, played from the library, kept for offline and
+// open library (Langy's own arriving; its recordings with it, played from the library, kept for offline and
 // credited on its page; a new version keeping your progress, a file that doesn't match its version
 // refused, following one, a first start offline on the starter inside the app); and export and account deletion
 // covering packs. Fails on any console error. Chrome runs muted: nothing is heard.
@@ -432,7 +432,7 @@ await stage("a pack's page shows what the rest of the app offers for it (pack-ac
   await settingsPage().locator('[data-part="list-row"]', { hasText: "A check action" }).click();
   assert((await page.evaluate(() => document.documentElement.dataset.checkAction)) === "check-nl", "the action didn't run");
   await goSettings("#settings/study/packs/starter-word-order", "About it");
-  assert(!(await settingsPage().textContent()).includes("A check action"), "an action for yours showed on Lexicommons' own");
+  assert(!(await settingsPage().textContent()).includes("A check action"), "an action for yours showed on Langy's own");
   return "shown and run on a pack of yours; not on the starter";
 });
 
@@ -541,7 +541,7 @@ await stage("your AI's side names the language: the guide, the prompts, get_lear
   const guide = await tool("get_practice_guide");
   assert(guide.guide.includes("## The language") && !/Grading their Dutch|Natural everyday Dutch/.test(guide.guide), "the guide is the same for every language");
   const prompts = (await mcp("prompts/list", {})).prompts.filter((p) => p.name.startsWith("practise")).map((p) => p.title);
-  assert(JSON.stringify(prompts) === '["Practice with me in Lexicommons","Practice with me here"]', JSON.stringify(prompts));
+  assert(JSON.stringify(prompts) === '["Practice with me in Langy","Practice with me here"]', JSON.stringify(prompts));
   return `prompts: ${prompts.join(" · ")}`;
 });
 
@@ -552,7 +552,7 @@ await stage("a practice in German: your AI is told the language, the room draws 
   try {
     for (let i = 0; i < 25 && (await view()).language !== "de"; i++) await page.waitForTimeout(100);
     await page.goto(`${BASE}/app/#study/practice/new/conversation`);
-    await page.getByText("Then tell your AI to practice German with you in Lexicommons.", { exact: false }).waitFor();
+    await page.getByText("Then tell your AI to practice German with you in Langy.", { exact: false }).waitFor();
     const waiting = tool("practice_wait", { wait_seconds: 40 });
     await page.getByRole("button", { name: "Start" }).click();
     await page.locator(ROOM).waitFor();
@@ -1016,7 +1016,7 @@ starterV2.items.push({
 });
 const v2 = await packVersion(checkPack(starterV2).pack);
 
-await stage("Lexicommons' own packs come from the open library: the starter's copy arrives and takes the app's place", async () => {
+await stage("Langy's own packs come from the open library: the starter's copy arrives and takes the app's place", async () => {
   const before = (await view()).packs.find((p) => p.id === "starter-word-order");
   // The app's own copy on a fresh state; on a state with a copy of the live library, already the library's.
   assert(before.origin?.kind === "app" || before.origin?.kind === "default", `before: ${JSON.stringify(before.origin)}`);

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Runs a copy of Lexicommons on this computer: its own database and library in .state-local/ (gitignored), nothing on any
+// Runs a copy of Langy on this computer: its own database and library in .state-local/ (gitignored), nothing on any
 // account. docs/self-host.md is the guide.
 //
 //   npm run local                      http://localhost:8787 (Ctrl-C stops it); --port <n> for another
@@ -191,7 +191,7 @@ async function run() {
     "--var", "OWN_KEY_ENABLED:true"];
   const env = { ...process.env, WRANGLER_SEND_METRICS: "false" };
   const banner = () => {
-    say(`\nLexicommons is running: ${origin}/app/`);
+    say(`\nLangy is running: ${origin}/app/`);
     say("Create an account with a passkey, then Study has lesson 1 waiting, and Translate and Read work.");
     say("Your copy only: docs/self-host.md says what's different here.\n");
   };

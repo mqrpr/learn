@@ -529,7 +529,7 @@ async function twinOf(env: Env, version: string, exceptId = ""): Promise<{ probl
   if (row) return { problem: `This is the same text as "${row.title}" (${row.id}), already in Explore: add it to your library from there.` };
   const catalogue = await env.LIBRARY.get("catalogue.json");
   const onShelf = catalogue ? ((JSON.parse(await catalogue.text()) as { books?: { version?: string; title?: string }[] }).books ?? []).find((b) => b.version === version) : undefined;
-  if (onShelf) return { problem: `This is the same text as "${onShelf.title}", on Lexicommons' shelf already: open it in Read. To ask for its layer in another language, post a request (post_explore_request).` };
+  if (onShelf) return { problem: `This is the same text as "${onShelf.title}", on Langy's shelf already: open it in Read. To ask for its layer in another language, post a request (post_explore_request).` };
   return null;
 }
 

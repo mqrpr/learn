@@ -22,7 +22,7 @@ import { LANGUAGES } from "../lang/index.js";
 const KEY = "lx.interface.v1";
 const listeners = new Set();
 
-/** The device's own languages Lexicommons knows, in its order ("en-GB" is en, "zh-TW" zh-Hant): what the first run offers first. */
+/** The device's own languages Langy knows, in its order ("en-GB" is en, "zh-TW" zh-Hant): what the first run offers first. */
 export const deviceLanguages = () =>
   deviceLanguagesOf(typeof navigator !== "undefined" ? (navigator.languages?.length ? navigator.languages : [navigator.language]) : []);
 
@@ -44,7 +44,7 @@ const save = (next) => {
   for (const fn of listeners) fn(interfaceLanguage());
 };
 
-/** The language you speak, as set; before that, the device's first language Lexicommons knows, or null (for the app's own words). */
+/** The language you speak, as set; before that, the device's first language Langy knows, or null (for the app's own words). */
 export const iSpeak = () => speakerOf(current, deviceLanguages());
 /** Whether you've said which language you speak (a first run before 11 Nov 2026 asked; Settings → Language will, once it has the row). */
 export const saidISpeak = () => current.speak !== null;

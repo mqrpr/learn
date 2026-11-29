@@ -81,7 +81,7 @@ const options = {
   refreshTokenIdleTTL: 60 * 60 * 24 * 90,
   scopesSupported: ["learn:read", "learn:write"],
   requiredScopes: ["learn:read", "learn:write"],
-  resourceMetadata: { resource: RESOURCE, resource_name: "Lexicommons" },
+  resourceMetadata: { resource: RESOURCE, resource_name: "Langy" },
 };
 const provider = new OAuthProvider(options);
 const helpers = getOAuthApi(options, env);

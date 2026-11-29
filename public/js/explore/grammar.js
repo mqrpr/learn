@@ -39,14 +39,14 @@ const REPORT_REASONS = [
 ];
 
 /** What went wrong with a request to the server, in words (one that can't reach it too). */
-const wordsFor = (error) => (error instanceof TypeError ? "Lexicommons couldn't be reached. Try again in a moment." : error.message);
+const wordsFor = (error) => (error instanceof TypeError ? "Langy couldn't be reached. Try again in a moment." : error.message);
 /** A write to the server: { ok, answer }, never a throw (the answer's words say what went wrong). */
 async function submit(method, path, body) {
   let response;
   try {
     response = await fetch(path, { method, credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: body === undefined ? undefined : JSON.stringify(body) });
   } catch {
-    return { ok: false, answer: { error: "Lexicommons couldn't be reached. Try again in a moment." } };
+    return { ok: false, answer: { error: "Langy couldn't be reached. Try again in a moment." } };
   }
   if (response.status === 401) location.assign(`/login?next=${encodeURIComponent(location.pathname + location.hash)}`);
   return { ok: response.ok, answer: await response.json().catch(() => ({})) };
@@ -316,7 +316,7 @@ function suggestSheet({ lang, kind, pattern, patterns, ctx }) {
     el("p", { class: "lx-small lx-muted" }, `How you know ${languageName(lang)}`),
     el("ul", { part: "list" }, knows),
     note,
-    el("p", { class: "lx-small lx-muted" }, "An admin of Lexicommons accepts or declines it; what's accepted goes to everyone learning the language, under CC BY-SA 4.0. The grammar says how you know the language, never who you are."),
+    el("p", { class: "lx-small lx-muted" }, "An admin of Langy accepts or declines it; what's accepted goes to everyone learning the language, under CC BY-SA 4.0. The grammar says how you know the language, never who you are."),
     ui.pinnedActions([send], { status }),
   );
   const sheet = openSheet(kind === "new" ? "Suggest a new pattern" : kind === "retire" ? "Suggest retiring it" : "Suggest a fix", null, { content: el("div", {}, form, picker) });

@@ -129,7 +129,7 @@ async function stageGrammar(token, grammar) {
 
 // Dutch's revision 1 as the app has it (lang/grammar.js's seed, built here from the registry so this check runs on an
 // app from before grammar files too, and fails there in words).
-const SEED_SOURCE = { by: "Lexicommons", note: "First drafted by Lexicommons, open to correction." };
+const SEED_SOURCE = { by: "Langy", note: "First drafted by Langy, open to correction." };
 const seedNl = () => ({
   format: "lexicommons-grammar",
   version: 1,
@@ -357,7 +357,7 @@ await stage("another tab follows a newer revision this tab syncs: revision 3, in
 
 // A pattern's short name and rule, and what's longer about it: what a tap on a concept after a question opens.
 const stageMore = (token, more) => stageGrammar(token, more);
-const MORE = { explain: "The verb comes second. English keeps the word for who does it first.", examples: [{ text: "Morgen werk ik thuis.", means: "Tomorrow I'm working at home.", literal: "Tomorrow work I at-home.", marks: [0, 1] }], contrasts: [{ with: "English", says: "English says I work, whatever comes first." }], mistakes: [{ wrong: "Morgen ik werk thuis.", right: "Morgen werk ik thuis.", why: "the verb comes second" }], source: { by: "Lexicommons", drafted: "with AI", note: "Open to correction." } };
+const MORE = { explain: "The verb comes second. English keeps the word for who does it first.", examples: [{ text: "Morgen werk ik thuis.", means: "Tomorrow I'm working at home.", literal: "Tomorrow work I at-home.", marks: [0, 1] }], contrasts: [{ with: "English", says: "English says I work, whatever comes first." }], mistakes: [{ wrong: "Morgen ik werk thuis.", right: "Morgen werk ik thuis.", why: "the verb comes second" }], source: { by: "Langy", drafted: "with AI", note: "Open to correction." } };
 const moreFile = (concepts) => ({ format: "lexicommons-grammar-more", version: 1, language: "nl", concepts });
 const moreHere = (id, on = page) => on.evaluate(async (id) => (await import("/js/study/grammar.js")).patternMore("nl", id), id);
 
@@ -396,7 +396,7 @@ await stage("what's longer about a pattern: refused in words when it's wrong; pu
   assert(served.ok && (await served.json()).concepts.v2.explain === MORE.explain, `served ${served.status}`);
   await page.evaluate(async () => (await import("/js/study/packs.js")).syncLibraryPacks());
   const got = await moreHere("v2");
-  assert(got?.examples?.[0]?.marks?.join() === "0,1" && got.mistakes[0].right === MORE.mistakes[0].right && got.source?.by === "Lexicommons", JSON.stringify(got));
+  assert(got?.examples?.[0]?.marks?.join() === "0,1" && got.mistakes[0].right === MORE.mistakes[0].right && got.source?.by === "Langy", JSON.stringify(got));
   assert((await moreHere("question")) === null, "a pattern it says nothing about");
   const kept = await page.evaluate(() => localStorage.getItem("lx.grammar.v1") ?? "");
   assert(kept.includes("Verb second") && !kept.includes(MORE.explain), "the grammar's own key took the long text");

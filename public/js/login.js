@@ -14,7 +14,7 @@ const errorBox = document.getElementById("auth-error");
 const register = document.getElementById("register");
 
 // On a computer (install-guide.js: not a phone or a tablet, an iPad asking for desktop pages included, nor an app's own browser), the quiet
-// line that Lexicommons is made for phones first, with the way onto one (src/pages.ts computerNote). Nothing kept; nothing waits for it.
+// line that Langy is made for phones first, with the way onto one (src/pages.ts computerNote). Nothing kept; nothing waits for it.
 const device = detect({ ua: navigator.userAgent, maxTouchPoints: navigator.maxTouchPoints ?? 0 });
 if (!device.mobile && device.id !== "in-app") document.getElementById("on-a-computer")?.removeAttribute("hidden");
 

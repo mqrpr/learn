@@ -120,11 +120,11 @@ await stage("once something's finished, Today offers it; its steps are Safari's 
   await page.reload();
   await page.waitForSelector("html[data-app-ready]");
   const row = await keepGoing();
-  assert((await row.count()) === 1 && (await row.textContent()).includes("Add Lexicommons to your Home Screen"), `row: ${await row.textContent().catch(() => "none")}`);
+  assert((await row.count()) === 1 && (await row.textContent()).includes("Add Langy to your Home Screen"), `row: ${await row.textContent().catch(() => "none")}`);
   await row.scrollIntoViewIfNeeded();
   await shot("01-today-row-iphone");
   // The card is the way to the steps; its cross is Not now.
-  await row.getByRole("link", { name: /Add Lexicommons to your Home Screen/ }).click();
+  await row.getByRole("link", { name: /Add Langy to your Home Screen/ }).click();
   await opened("#settings/install", "Add to Home Screen");
   const label = await page.locator('[data-part="page"] [data-part="group-label"]').first().textContent();
   assert(label === "On iPhone or iPad, in Safari", `heading: ${label}`);
@@ -176,7 +176,7 @@ await stage("Android, in Chrome without its own prompt: the menu's steps", async
 await stage("another app's browser (Instagram): open it in the browser first", async () => {
   await become(UA.instagram, { touch: true });
   const row = await keepGoing();
-  assert((await row.textContent()).includes("Open Lexicommons in your browser"), await row.textContent());
+  assert((await row.textContent()).includes("Open Langy in your browser"), await row.textContent());
   await page.goto(`${BASE}/app/#settings/install`);
   await opened("#settings/install", "Add to Home Screen");
   const label = await page.locator('[data-part="page"] [data-part="group-label"]').first().textContent();
@@ -197,7 +197,7 @@ await stage("a computer with the browser's own install prompt: its button calls 
   });
   await page.goto(`${BASE}/app/#settings/install`);
   await opened("#settings/install", "Add to Home Screen");
-  await page.getByRole("button", { name: "Install Lexicommons" }).click();
+  await page.getByRole("button", { name: "Install Langy" }).click();
   assert(await page.evaluate(() => window.__prompted === true), "the prompt wasn't called");
   const label = await page.locator('[data-part="page"] [data-part="group-label"]').first().textContent();
   assert(label === "Or by hand: on a computer, in Chrome", label);
@@ -220,7 +220,7 @@ await stage("already added (opened from the Home Screen): no row on Today, and t
   assert((await row.count()) === 0, "a row in the installed app");
   await page.goto(`${BASE}/app/#settings/install`);
   await opened("#settings/install", "Add to Home Screen");
-  assert((await page.locator('[data-part="page"] .lx-install-done').textContent()).includes("using Lexicommons as an app"), "says it's added");
+  assert((await page.locator('[data-part="page"] .lx-install-done').textContent()).includes("using Langy as an app"), "says it's added");
   await page.goto(`${BASE}/app/#settings/about`);
   const value = await page.locator('[data-part="list-row"][href="#settings/install"] .lx-row-value').textContent();
   assert(value === "Added", value);

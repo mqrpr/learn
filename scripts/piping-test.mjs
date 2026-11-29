@@ -245,7 +245,7 @@ await stage("MCP over HTTP with the token: initialize, list, call", async () => 
   const prompts = await mcp(token, "prompts/list");
   const resource = await mcp(token, "resources/read", { uri: "lexicommons://about" });
   assert(prompts.prompts.some((p) => p.name === "connection_check"), "prompt missing");
-  assert(resource.contents?.[0]?.text?.includes("Lexicommons"), "resource missing");
+  assert(resource.contents?.[0]?.text?.includes("Langy"), "resource missing");
   return `server ${init.serverInfo?.name} ${init.protocolVersion}; ${names.length} tools, prompt + resource`;
 });
 

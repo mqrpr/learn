@@ -55,7 +55,7 @@ export default {
   "translate.otherWords": ["Other words", "Translate's page (translate/page.js): a small heading in the sheet over other words that mean what was typed. Two words."],
   "translate.lookingThroughPacks": ["Looking through the packs…", "Translate's page (translate/page.js), Find a pack's sheet: beside Tinta while the packs are searched. Short."],
   "translate.needsConnection": ["This needs a connection.", "Translate's page (translate/page.js), Find a pack's sheet: offline, finding a pack needs the internet. One short sentence under Tinta."],
-  "translate.serverDidntAnswer": ["Lexicommons didn't answer.", "Translate's page (translate/page.js), Find a pack's sheet: beside a Retry button when the server didn't answer. “Lexicommons” is the app's name. Short."],
+  "translate.serverDidntAnswer": ["Langy didn't answer.", "Translate's page (translate/page.js), Find a pack's sheet: beside a Retry button when the server didn't answer. “Langy's�� is the app's name. Short."],
   "translate.stillIndexing": ["Still going through the packs.", "Translate's page (translate/page.js), Find a pack's sheet: the server is still going through the packs; look again soon. One short sentence under Tinta."],
   "translate.lookAgain": ["Look again", "Translate's page (translate/page.js), Find a pack's sheet: a button to search again. Two words."],
   "translate.noPackYet": ["No pack has this yet.", "Translate's page (translate/page.js), Find a pack's sheet: no pack in Explore has these words yet. One short sentence under Tinta."],

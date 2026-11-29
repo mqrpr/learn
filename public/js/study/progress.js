@@ -451,7 +451,7 @@ async function commit(changes) {
         break;
       } catch (error) {
         tried();
-        console.warn("Lexicommons: progress couldn't be saved on this device; trying again:", error);
+        console.warn("Langy: progress couldn't be saved on this device; trying again:", error);
         await new Promise((resolve) => setTimeout(resolve, wait));
       }
     }

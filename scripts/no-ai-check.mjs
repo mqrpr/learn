@@ -1,4 +1,4 @@
-// Lexicommons with no AI connected, as a fresh account on a phone: outside the AI section (the AI tab's pages, Practice,
+// Langy with no AI connected, as a fresh account on a phone: outside the AI section (the AI tab's pages, Practice,
 // Settings → Your AI) nothing offers an AI. It follows every link in the app, plays the flows behind buttons (a session's
 // result and its word, Read's sheet, the reader, Explore with no pack, every pack off) and fails on any line, button,
 // field or label that names an AI, and on an AI tab; then with an AI connected (a personal token) the tab comes, and with
@@ -52,13 +52,13 @@ const READ = () => {
   // How a book's layer was made is its credit, said in About this book in the format's own words (book-format.js MADE_WITH_AI): what a
   // person is owed, and no offer of an AI. Only that line, whole, and only there: any other mention in the credits is still found, and
   // so are those words anywhere else (the stage's planted lines hold both).
-  const CREDIT = /^Its [\p{L} ]+: Made for Lexicommons with an AI model and checked sentence by sentence(?:, [^,]+)?\.$/u;
+  const CREDIT = /^Its [\p{L} ]+: Made for Langy with an AI model and checked sentence by sentence(?:, [^,]+)?\.$/u;
   // Read's Weave your own (read/weave-own.js): the reader's main use needs an AI of your own, so that one part says so to everyone, with its
   // one press to connect. Only its own lines, each whole, and only inside that part: another line there, or these words anywhere else, is still
   // found (the Read stage's planted lines hold both).
   const WEAVE_OWN = [
     /^Read what you'd read anyway, an article or a chapter, with [\p{L} ]+ woven in as far as you know it: first the words you've learned, each in its place, then whole sentences\. Your own AI does the weaving\.$/u,
-    /^It's as good as your AI: expect the odd mistake, and tap any word to check it\. It isn't quick, and a long text takes a lot of your AI's usage, so start with a page or two\. It needs an AI of your own, connected to Lexicommons\.$/,
+    /^It's as good as your AI: expect the odd mistake, and tap any word to check it\. It isn't quick, and a long text takes a lot of your AI's usage, so start with a page or two\. It needs an AI of your own, connected to Langy\.$/,
     /^Connect your AI$/,
   ];
   const out = [];
@@ -315,7 +315,7 @@ await stage("Read: Add a book or text offers what works, and a book's word names
     await page.waitForSelector(`${READER}[data-ready]`, { timeout: 20_000 });
     await look("the reader", { outside: true });
     // The credit's allowance can fail: a line offering an AI planted in the credits, and the credit's own words planted outside them, are both found.
-    const LINES = ["Ask your AI about this book.", "Its English help: Made for Lexicommons with an AI model and checked sentence by sentence, CC BY-SA 4.0."];
+    const LINES = ["Ask your AI about this book.", "Its English help: Made for Langy with an AI model and checked sentence by sentence, CC BY-SA 4.0."];
     const hasCredits = await page.evaluate(
       ([sel, lines]) => {
         const reader = document.querySelector(sel);
@@ -411,7 +411,7 @@ await stage("your own text: pasted in the language you're learning, it says so; 
   await page.mouse.click(195, 700);
   await page.waitForTimeout(300);
   const unknown = await tapWord("blorpje");
-  assert(/Not in Lexicommons yet/.test(unknown) && !/grandma/i.test(unknown), `blorpje: ${unknown}`);
+  assert(/Not in Langy yet/.test(unknown) && !/grandma/i.test(unknown), `blorpje: ${unknown}`);
   await page.screenshot({ path: join(OUT, "shots", "own-text-word-unknown.png") });
   assert((await pageNow()) === before, `a tap on a word turned the page: ${before} → ${await pageNow()}`);
   assert(!/\bAI\b/.test(oma + unknown), `the look-up names an AI: ${oma} ${unknown}`);

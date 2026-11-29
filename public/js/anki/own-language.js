@@ -1,4 +1,4 @@
-// A deck in a language Lexicommons doesn't list (12 Nov 2026, packs in any language, part 4): how its cards suggest the language is written
+// A deck in a language Langy doesn't list (12 Nov 2026, packs in any language, part 4): how its cards suggest the language is written
 // (guessDefinition), shown and changeable before it's added, and a code made from the name the person gives it (suggestCode). Pure:
 // test-anki.mjs holds each. The definition's rules are lang/index.js's (ownLanguageProblem); a pack in it carries the definition.
 

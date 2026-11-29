@@ -205,7 +205,7 @@ export function readCollection(db) {
   const kinds = tablesOf(db);
   const { types, decks } = kinds.has("notetypes") && rowsOf(db, "select count(*) from notetypes")[0]?.[0] > 0 ? newNoteTypes(db, kinds) : oldNoteTypes(db);
   const total = Number(rowsOf(db, "select count(*) from notes")[0]?.[0] ?? 0);
-  if (total > CAPS.notes) throw new DeckError("too-big", `This deck has ${total.toLocaleString()} notes, more than Lexicommons can go through on a device, so it wasn't added.`);
+  if (total > CAPS.notes) throw new DeckError("too-big", `This deck has ${total.toLocaleString()} notes, more than Langy can go through on a device, so it wasn't added.`);
   // The deck most of its cards are in names it (a deck's own name, its first part when it has sub-decks).
   const inDeck = new Map();
   for (const [did, count] of rowsOf(db, "select did, count(*) from cards group by did")) {

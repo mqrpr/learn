@@ -1,4 +1,4 @@
-// The Lexicommons app: four tabs (Home, Study, Read, Explore; with an AI connected, a setting puts AI in Read's place) and Settings, on
+// The Langy app: four tabs (Home, Study, Read, Explore; with an AI connected, a setting puts AI in Read's place) and Settings, on
 // hash routes:
 //   #today · #study · #study/path[/<lesson>] ·
 //   #study/session/<mode>[/<arg>][?from=today|know|path|explore] ·
@@ -770,7 +770,7 @@ function translateFrame(open) {
     if (state.todayScroll) page.scrollTop = state.todayScroll;
     state.todayScroll = 0;
   }
-  document.title = `${open ? "Translate" : (state.view?.view.title ?? "Home")} · Lexicommons`;
+  document.title = `${open ? "Translate" : (state.view?.view.title ?? "Home")} · Langy`;
 }
 
 /**
@@ -951,7 +951,7 @@ function render(force = false, { kind = null, from = nav.i, replaced = false, sy
     placeAside(tab === "settings" && SPLIT.matches, rest);
     setHeader(entry.view.title, entry.view.back);
     setTabs(litTab({ tab, rest, params }));
-    document.title = `${entry.view.title} · Lexicommons`;
+    document.title = `${entry.view.title} · Langy`;
     if (changed && !inSession && !inBook) {
       // The page scrolls in its own area (shell.css): a page kept goes back to where it was, a new one to the top, and
       // one gone back to where it was left (this entry's scroll).
@@ -1553,5 +1553,5 @@ if ("serviceWorker" in navigator) {
 start().catch((error) => {
   if (error instanceof SignedOut) return;
   console.error("[lexicommons] app start failed:", error);
-  document.getElementById("root").replaceChildren(el("p", { class: "lx-start-error" }, `Lexicommons couldn't start: ${error.message}`));
+  document.getElementById("root").replaceChildren(el("p", { class: "lx-start-error" }, `Langy couldn't start: ${error.message}`));
 });

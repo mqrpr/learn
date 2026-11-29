@@ -61,7 +61,7 @@ export const FORMAT_VERSION = 1;
 export const WEAVE_KINDS = ["weave", "help", "parallel"];
 
 /** What the app says made a layer the books pipeline made (its file names the pipeline and the model), in plain words. */
-export const MADE_WITH_AI = "Made for Lexicommons with an AI model and checked sentence by sentence";
+export const MADE_WITH_AI = "Made for Langy with an AI model and checked sentence by sentence";
 /**
  * A layer's credit as the app shows it: the books pipeline's layers say they were made with an AI model (each file names it, and its
  * judge's pass), whatever their own credit field says; any other layer (someone's own) keeps its own credit.

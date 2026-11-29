@@ -174,14 +174,14 @@ await stage("with an AI connected: the words to send it follow what it's about a
   const ai = page.locator(`${PAGE} .lx-own-ai`);
   await ai.waitFor({ timeout: 10_000 });
   const words = () => ai.locator(".lx-yours-prompt-words").textContent();
-  same(await words(), "Make me a Lexicommons pack for learning Dutch. Ask me what it should be about, then read get_pack_guide and make it with create_pack.", "the words with nothing said");
+  same(await words(), "Make me a Langy pack for learning Dutch. Ask me what it should be about, then read get_pack_guide and make it with create_pack.", "the words with nothing said");
   await ai.locator("input").fill("ordering at a café");
-  same(await words(), "Make me a Lexicommons pack for learning Dutch, about ordering at a café. Read get_pack_guide first, then make it with create_pack.", "the words with what it's about");
+  same(await words(), "Make me a Langy pack for learning Dutch, about ordering at a café. Read get_pack_guide first, then make it with create_pack.", "the words with what it's about");
   await ai.locator('[data-opens="sheet"]').click();
   await page.locator('[data-part="sheet"] .lx-row-title', { hasText: /^A2$/ }).click();
   await page.waitForTimeout(500);
   same((await ai.locator('[data-opens="sheet"] .lx-row-value').textContent()).trim(), "A2", "the level row's value");
-  const want = "Make me a Lexicommons pack for learning Dutch at A2, about ordering at a café. Read get_pack_guide first, then make it with create_pack.";
+  const want = "Make me a Langy pack for learning Dutch at A2, about ordering at a café. Read get_pack_guide first, then make it with create_pack.";
   same(await words(), want, "the words at A2");
   await ai.getByRole("button", { name: "Copy" }).click();
   same(await page.evaluate(() => navigator.clipboard.readText()), want, "what Copy copied");

@@ -104,7 +104,7 @@ if (window.performance && performance.setResourceTimingBufferSize) performance.s
 // of them waits for the app's code to arrive: a press or a key ends it, and that press never reaches the app under it
 // (the overlay stays, invisible, until the press is over); the still goes half a second after the first paint (it
 // never needs splash-run.js); and one the app's code hasn't ended or started within 6 s steps aside, since the app is
-// what matters (its "Loading Lexicommonsâ€¦" is underneath).
+// what matters (its "Loading Langy's€¦" is underneath).
 (function () {
   try {
     if (location.pathname.indexOf("/app") !== 0) return;

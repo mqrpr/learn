@@ -441,7 +441,7 @@ await stage("an iPhone browser tab: Settings and the ask send it to the Home Scr
   await page.goto(`${BASE}/app/#settings/reminders`);
   await page.waitForSelector('[data-part="page"] [data-part="empty-state"]');
   const text = await page.locator('[data-part="page"]').textContent();
-  assert(text.includes("come to Lexicommons on your Home Screen") && (await page.locator('[data-part="list-row"][href="#settings/install"]').count()) === 1, text.slice(0, 200));
+  assert(text.includes("come to Langy on your Home Screen") && (await page.locator('[data-part="list-row"][href="#settings/install"]').count()) === 1, text.slice(0, 200));
   await shot("04-iphone-tab");
   await page.evaluate(() => localStorage.removeItem("lx.reminders.asked"));
   await playSession();
@@ -451,7 +451,7 @@ await stage("an iPhone browser tab: Settings and the ask send it to the Home Scr
   await ask.waitFor({ timeout: 5_000 });
   await page.waitForTimeout(800);
   assert(!(await page.evaluate(() => location.hash)).startsWith("#settings/install") && (await ask.count()) === 1, "a double click on Done opened Show me how");
-  assert((await ask.textContent()).includes("come to Lexicommons on your Home Screen"), "the ask on an iPhone tab");
+  assert((await ask.textContent()).includes("come to Langy on your Home Screen"), "the ask on an iPhone tab");
   const bar = (await page.locator(BAR_BUTTONS).allTextContents()).map((t) => t.trim()).join(" + ");
   assert(bar === "Not now + Show me how", `the iPhone tab's buttons: ${bar}`);
   const tinta = await askTinta();

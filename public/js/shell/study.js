@@ -46,7 +46,7 @@ const MEANING_LABEL = { new: "new", slipping: "slipping", review: "to review" };
 // What the page is running on: the packs that are on, and how many sentences they hold.
 
 // Where a pack is from, in a few words (as Settings → Study → Packs says it).
-const FROM = { app: "Lexicommons", default: "Lexicommons", follow: "Added from Explore", yours: "Yours" };
+const FROM = { app: "Langy", default: "Langy", follow: "Added from Explore", yours: "Yours" };
 const sentences = (n) => `${n} ${n === 1 ? "sentence" : "sentences"}`;
 const cardsText = (n) => `${n.toLocaleString()} ${n === 1 ? "card" : "cards"}`;
 
@@ -66,7 +66,7 @@ function packsSection() {
             ui.switchLinkRow({
               icon: "cards",
               title: pack.name,
-              sub: `${pack.cards && !pack.items ? cardsText(pack.cards) : sentences(pack.items)} · ${FROM[pack.origin?.kind] ?? "Lexicommons"}`,
+              sub: `${pack.cards && !pack.items ? cardsText(pack.cards) : sentences(pack.items)} · ${FROM[pack.origin?.kind] ?? "Langy"}`,
               href: `#settings/study/packs/${encodeURIComponent(pack.id)}`,
               checked: pack.on,
               label: `Study with ${pack.name}`,
@@ -216,7 +216,7 @@ function heldStrip() {
   return strip;
 }
 
-// Study a topic: the packs written for their words that you chose (content.js WORD_PACKS less Lexicommons' own series and starter: a
+// Study a topic: the packs written for their words that you chose (content.js WORD_PACKS less Langy's own series and starter: a
 // topic pack added from Explore, or one of yours), each started by itself (#study/session/pack/<id>: its next lesson not yet done, then a
 // practice on its own words), with how far its lessons are; and a way to Explore's topics for more. With none yet, Tinta says so above it.
 const topicPacks = () => WORD_PACKS.filter((pack) => !pack.builtIn);
@@ -305,7 +305,7 @@ function moreLessonsPage(page) {
       "ul",
       { part: "list", class: "lx-study-rows" },
       !mayShare() ? null : quiet("hint-q", { title: "Ask for more", sub: `What you'd like to learn next in ${name}`, href: `#explore/requests?lang=${encodeURIComponent(lang)}&ask=lessons` }),
-      // With sharing off (for launch), Explore holds Lexicommons' own packs: finding them, not what people shared.
+      // With sharing off (for launch), Explore holds Langy's own packs: finding them, not what people shared.
       quiet("globe-q", { title: mayShare() ? "See what people have shared" : "Find packs in Explore", href: `#explore?lang=${encodeURIComponent(lang)}` }),
       mayShare() ? quiet("share-q", { title: "Share what you've made", href: "#explore/yours" }) : null,
       // The words the list has left, as lessons worked out one after another, for anyone who'd rather carry on.

@@ -1,4 +1,4 @@
-// Putting Lexicommons on your Home Screen: Settings → Add to Home Screen (#settings/install, or #settings/install/<id>
+// Putting Langy on your Home Screen: Settings → Add to Home Screen (#settings/install, or #settings/install/<id>
 // for one device's steps), the row Today shows on a phone that hasn't added it yet, and whether it's installed.
 // Which device and browser this is, and each one's steps, come from install-guide.js (pure). Where the browser offers
 // its own install prompt (Chrome and Edge, beforeinstallprompt), the page's first button is that prompt.
@@ -10,7 +10,7 @@ import { BUTTONS, PLATFORMS, detect, platformById } from "./install-guide.js";
 
 const DISMISSED = "lx.install.dismissed";
 
-/** Whether Lexicommons is open as an installed app (from the Home Screen, the Dock, or as an app window). */
+/** Whether Langy is open as an installed app (from the Home Screen, the Dock, or as an app window). */
 export const isInstalled = () => matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches || navigator.standalone === true;
 
 /** This device and browser: install-guide.js detect() on what the browser says about itself. */
@@ -36,7 +36,7 @@ export const installSteps = (platform) => el("ol", { part: "install-steps", "ari
 // ---------- the row on Today ----------
 
 /**
- * The row Today shows in Keep going on a phone or tablet that hasn't added Lexicommons yet, once you've finished
+ * The row Today shows in Keep going on a phone or tablet that hasn't added Langy yet, once you've finished
  * something (web.dev's advice: after a sign of interest, never in the way), until you add it or say Not now (kept on
  * this device; Settings → About still has the steps). onDismiss is called after Not now. null when it shouldn't show.
  */
@@ -53,7 +53,7 @@ export function installRow({ finishedSomething, onDismiss }) {
     : null;
 }
 
-/** Whether to offer adding Lexicommons to the Home Screen (Home's card): { inApp, dismiss } on a phone that hasn't, once something's finished, until Not now; else null. */
+/** Whether to offer adding Langy to the Home Screen (Home's card): { inApp, dismiss } on a phone that hasn't, once something's finished, until Not now; else null. */
 export function installOffer({ finishedSomething }) {
   const device = thisDevice();
   if (!device.mobile || device.installed || !finishedSomething) return null;
@@ -74,7 +74,7 @@ export function installOffer({ finishedSomething }) {
 export function installRowNode({ inApp = false, onDismiss, href = "#settings/install?from=today" } = {}) {
   const row = ui.listRow({
     icon: "plus-square",
-    title: inApp ? "Open Lexicommons in your browser" : "Add Lexicommons to your Home Screen",
+    title: inApp ? "Open Langy in your browser" : "Add Langy to your Home Screen",
     sub: inApp ? "Then add it to your Home Screen" : "It opens full screen, like an app",
     href,
   });
@@ -105,11 +105,11 @@ export function installSettings(page, id, ctx, params = {}) {
   const prompt = ctx.installPrompt?.();
   const top = [];
   if (device.installed) {
-    top.push(ui.emptyState([icon("check"), "You're using Lexicommons as an app on this device."], { react: "right", class: "lx-install-done" }));
+    top.push(ui.emptyState([icon("check"), "You're using Langy as an app on this device."], { react: "right", class: "lx-install-done" }));
   } else {
     if (prompt) {
       top.push(
-        ui.button("Install Lexicommons", {
+        ui.button("Install Langy", {
           variant: "go",
           block: true,
           onclick: async () => {

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Puts a pack into a LOCAL server's open library as one of Lexicommons' own (a default pack for its language), or takes
+// Puts a pack into a LOCAL server's open library as one of Langy's own (a default pack for its language), or takes
 // one out: for checks and local testing. The live library changes only through an admin's library tools
 // (src/library-admin.ts), and this has no way to reach it: it only ever writes to the wrangler state you name.
 // It runs the same pure code the admin tools do (study/pack-format.js): the pack checked against the language's other

@@ -70,35 +70,35 @@ export const accountEmailStatement = (env: Env, userId: string) => env.DB.prepar
 export const accountEmailFrom = (row: EmailRow | null | undefined) => (row ? { email: row.email, verifiedAt: row.verified_at } : null);
 
 type Mail = { to: string; subject: string; text: string };
-/** One email from Lexicommons. Plain text, with the same words as simple HTML. Throws EmailError when it can't go. */
+/** One email from Langy. Plain text, with the same words as simple HTML. Throws EmailError when it can't go. */
 export async function send(env: Env, { to, subject, text }: Mail) {
   if (!env.EMAIL || !env.EMAIL_FROM) throw new EmailError("This site doesn't send email.", 404);
   const html = `<div style="font-family:system-ui,sans-serif;font-size:16px;line-height:1.5;color:#1d1d1f">${text
     .split("\n\n")
     .map((part) => `<p>${part.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/\n/g, "<br>")}</p>`)
     .join("")}</div>`;
-  await env.EMAIL.send({ to, from: { email: env.EMAIL_FROM, name: "Lexicommons" }, subject, text, html });
+  await env.EMAIL.send({ to, from: { email: env.EMAIL_FROM, name: "Langy" }, subject, text, html });
 }
 
 // The emails. No links: a code is typed in the app. Receipts are named only where the plan is offered (offered.ts): a site without it sends none.
 const signature = (receipts: boolean) =>
-  `Lexicommons uses this address only to help you get back into your account${receipts ? " and to send receipts" : ""}. It never sends a link to sign in.`;
+  `Langy uses this address only to help you get back into your account${receipts ? " and to send receipts" : ""}. It never sends a link to sign in.`;
 export const MAIL = {
   confirm: (code: string, receipts: boolean): Omit<Mail, "to"> => ({
-    subject: `Your Lexicommons code: ${code}`,
-    text: `Your code to add this email to your Lexicommons account is ${code}. It works for ${CODE_MINUTES} minutes.\n\nIf you didn't ask for it, you can ignore this email: nothing changes without the code.\n\n${signature(receipts)}`,
+    subject: `Your Langy code: ${code}`,
+    text: `Your code to add this email to your Langy account is ${code}. It works for ${CODE_MINUTES} minutes.\n\nIf you didn't ask for it, you can ignore this email: nothing changes without the code.\n\n${signature(receipts)}`,
   }),
   recover: (code: string, receipts: boolean): Omit<Mail, "to"> => ({
-    subject: `Your code to get back into Lexicommons: ${code}`,
-    text: `Someone asked to get back into the Lexicommons account that has this email. If it was you, type ${code} in the app. It works for ${CODE_MINUTES} minutes.\n\nIf it wasn't you, ignore this: nobody gets in without the code. Never type it anywhere but the Lexicommons app.\n\n${signature(receipts)}`,
+    subject: `Your code to get back into Langy: ${code}`,
+    text: `Someone asked to get back into the Langy account that has this email. If it was you, type ${code} in the app. It works for ${CODE_MINUTES} minutes.\n\nIf it wasn't you, ignore this: nobody gets in without the code. Never type it anywhere but the Langy app.\n\n${signature(receipts)}`,
   }),
   recovered: (when: number, receipts: boolean): Omit<Mail, "to"> => ({
-    subject: "You got back into Lexicommons with your email",
-    text: `Your Lexicommons account was opened with a code sent to this address, on ${new Date(when).toUTCString()}.\n\nIf that wasn't you, sign in with your passkey and remove this email in Settings, then write to support@lexicommons.com.\n\n${signature(receipts)}`,
+    subject: "You got back into Langy with your email",
+    text: `Your Langy account was opened with a code sent to this address, on ${new Date(when).toUTCString()}.\n\nIf that wasn't you, sign in with your passkey and remove this email in Settings, then write to support@lexicommons.com.\n\n${signature(receipts)}`,
   }),
   replaced: (now: string, receipts: boolean): Omit<Mail, "to"> => ({
-    subject: "Your Lexicommons email was changed",
-    text: `Your Lexicommons account no longer uses this address. Its email is now ${now}.\n\nIf you didn't change it, sign in with your passkey and look at Settings, then write to support@lexicommons.com.\n\n${signature(receipts)}`,
+    subject: "Your Langy email was changed",
+    text: `Your Langy account no longer uses this address. Its email is now ${now}.\n\nIf you didn't change it, sign in with your passkey and look at Settings, then write to support@lexicommons.com.\n\n${signature(receipts)}`,
   }),
 };
 
@@ -180,7 +180,7 @@ export async function finishConfirm(env: Env, userId: string, id: unknown, code:
   const now = Date.now();
   // Only the address's owner can get here (they have its code), so saying it's on another account tells them nothing they couldn't find out.
   const taken = await env.DB.prepare("SELECT user_id FROM account_emails WHERE email = ? AND user_id != ?").bind(row.email, userId).first();
-  if (taken) throw new EmailError("That email is on another Lexicommons account. Remove it there first.", 409);
+  if (taken) throw new EmailError("That email is on another Langy account. Remove it there first.", 409);
   await env.DB.prepare(
     "INSERT INTO account_emails (user_id, email, verified_at, created_at) VALUES (?, ?, ?, ?) ON CONFLICT (user_id) DO UPDATE SET email = excluded.email, verified_at = excluded.verified_at",
   )

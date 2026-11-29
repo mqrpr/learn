@@ -17,7 +17,7 @@ export async function api(path, { stream = false, idempotent = false, ...options
     if (error?.name === "AbortError") throw error;
     // A browser's own words for this differ and say nothing ("Failed to fetch", "Load failed"). The screen shows this one. Still a
     // TypeError, as fetch's is: a caller with better words for it tells it apart that way (ai/ask.js).
-    throw new TypeError(navigator.onLine === false ? "You're offline. Try again once you're back." : "Lexicommons couldn't be reached. Try again in a moment.");
+    throw new TypeError(navigator.onLine === false ? "You're offline. Try again once you're back." : "Langy couldn't be reached. Try again in a moment.");
   }
   if (response.status === 401) {
     forgetMe();
@@ -40,12 +40,12 @@ export async function api(path, { stream = false, idempotent = false, ...options
 // screen. A code that isn't here, or a failure with nothing said, gets plain words by its kind.
 const CODE_WORDS = {
   rate_limited: "That's a lot at once. Try again in a minute.",
-  site_locked: "Lexicommons is closed for a moment. Try again soon.",
+  site_locked: "Langy is closed for a moment. Try again soon.",
 };
 function wordsFor(status, said) {
   if (typeof said === "string" && said && !/^[a-z]+(_[a-z]+)+$/.test(said)) return said;
   if (typeof said === "string" && CODE_WORDS[said]) return CODE_WORDS[said];
-  return status >= 500 ? "Lexicommons had a problem on its side. Try again in a moment." : "Something went wrong. Try again in a moment.";
+  return status >= 500 ? "Langy had a problem on its side. Try again in a moment." : "Something went wrong. Try again in a moment.";
 }
 
 const json = (method) => (path, body) =>

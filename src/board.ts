@@ -209,7 +209,7 @@ export async function getRequest(env: Env, id: string, viewerId: string | null, 
     answeredBy: answers.results.map((a) => ({
       item: a.item_id,
       title: a.title,
-      by: a.curated ? "Lexicommons" : (a.owner_name ?? "a former member"),
+      by: a.curated ? "Langy" : (a.owner_name ?? "a former member"),
       language: a.language,
       ...(a.level ? { level: a.level } : {}),
       likes: a.likes,

@@ -28,7 +28,7 @@ const bare = (words) => /^[a-z0-9_]+$/.test(words);
 const CASES = [
   [{ error: "cross_site", message: "That request didn't come from this site." }, "That request didn't come from this site."],
   [{ error: "That sign-up expired. Try again." }, "That sign-up expired. Try again."],
-  [{ error: "Lexicommons is very busy for a moment. Try again in a few seconds.", code: "overloaded" }, "Lexicommons is very busy for a moment. Try again in a few seconds."],
+  [{ error: "Langy is very busy for a moment. Try again in a few seconds.", code: "overloaded" }, "Langy is very busy for a moment. Try again in a few seconds."],
   [{ error: "internal_error" }, SOMETHING_WRONG],
   [{ error: "rate_limited", message: "  " }, SOMETHING_WRONG],
   [{}, SOMETHING_WRONG],

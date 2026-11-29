@@ -1,8 +1,8 @@
-/* Lexicommons design system: tokens and built-in themes.
+/* Langy design system: tokens and built-in themes.
  *
  * Built on NeedWright's design system (app/ds/tokens.css, design-system branch): monochrome, white ink is the only
  * emphasis, Graphite neutrals on black, Instrument Sans UI, Onest headings, Geist Mono for numbers.
- * Lexicommons adds meaning colors, so every way of studying shows the same signals: right, wrong, slipping, new,
+ * Langy adds meaning colors, so every way of studying shows the same signals: right, wrong, slipping, new,
  * hint and moved words. Meaning never travels by color alone (always an icon, a word or a shape too), and the
  * palette passes scripts/check-palette.py under protanopia, deuteranopia and tritanopia.
  *

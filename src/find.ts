@@ -132,7 +132,7 @@ export async function findPacks(env: Env, text: unknown, language: unknown) {
     packs.push({
       id,
       name: fact.title,
-      credit: fact.curated ? "Lexicommons" : `Shared in Explore by ${fact.owner_name ?? "a former member"}`,
+      credit: fact.curated ? "Langy" : `Shared in Explore by ${fact.owner_name ?? "a former member"}`,
       kind: fact.curated ? "library" : "shared",
       ...(fact.licence ? { license: fact.licence } : {}),
       // What its cover is drawn from (explore.js packCover): its topics' ids, and the drawing a learner picked.

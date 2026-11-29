@@ -1,4 +1,4 @@
-/* Lexicommons design system: Practice with your AI. The room is a study session's frame (session, session-bar,
+/* Langy design system: Practice with your AI. The room is a study session's frame (session, session-bar,
  * activity, answer-bar in components.css); these are its own parts, selected by data-part like every component, so
  * themes and custom CSS style them the same way (registry: the "Practice" group in public/js/lx/parts.js). */
 @layer lx.components {

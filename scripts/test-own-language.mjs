@@ -1,4 +1,4 @@
-// A pack in a language Lexicommons doesn't list (12 Nov 2026), on the server (src/packs.ts) with the real migrations in SQLite
+// A pack in a language Langy doesn't list (12 Nov 2026), on the server (src/packs.ts) with the real migrations in SQLite
 // (scripts/fixtures/worker-env.mjs): made with its definition (create_pack's side), in a language with spaces and in one written right to left
 // without them; checked as a new pack's would be (check_items); a device's copy of it kept; sentences added to it; refused in words when its
 // definition is missing or wrong, when one of ours is given one, and when a second pack of theirs in the same language says another. The
@@ -105,7 +105,7 @@ await test("check_items for a new pack in a made-up language checks it as create
   ok(checked.ok && checked.new === 2, JSON.stringify(checked));
   eq(changes(), n);
   const without = await checkItems(env, OWNER, { language: "und-x-testish", items: testish().items }).then(() => null, (error) => error.message);
-  ok(without?.includes('language "und-x-testish" isn\'t one Lexicommons knows') && without.includes("language_def"), `without a definition: ${without}`);
+  ok(without?.includes('language "und-x-testish" isn\'t one Langy knows') && without.includes("language_def"), `without a definition: ${without}`);
 });
 
 await test("a device's copy of it is kept, and sentences added to it keep its language and definition", async () => {

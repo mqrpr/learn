@@ -1,4 +1,4 @@
-// Lexicommons components as DOM builders. Every screen builds its UI from these, so the markup, the data-part
+// Langy components as DOM builders. Every screen builds its UI from these, so the markup, the data-part
 // names (the theming surface, parts.js), the meaning icons and the motion stay the same everywhere. All text goes in
 // as text. Motion goes through motion.js, so none of it can block a press (see its rules).
 
@@ -1451,7 +1451,7 @@ export function tabBar(tabs, active, { settings } = {}) {
   };
   const bubble = el("span", { class: "lx-tab-bubble", "aria-hidden": "true" });
   const lens = el("span", { class: "lx-tab-lens", "aria-hidden": "true" }, tabs.map(([id, label, iconName]) => el("span", { class: "lx-tab-lens-item" }, tabSymbol(id, iconName), el("span", { class: "lx-tab-label" }, label))));
-  // On a computer the bar is a sidebar, and it leads with Lexicommons' drop and name (components.css draws it from 1024 only; a phone's floating
+  // On a computer the bar is a sidebar, and it leads with Langy's drop and name (components.css draws it from 1024 only; a phone's floating
   // bar never shows it). Not a link: Home is the first tab under it.
   const brand = el("div", { class: "lx-sidebar-brand", "aria-hidden": "true" }, el("img", { class: "lx-sidebar-mark", src: "/icons/mark.svg", alt: "" }), el("span", {}, t("core.appName")));
   const nav = el("nav", { part: "tab-bar", "aria-label": t("core.tabBar") }, brand, bubble, tabs.map((t) => tab(t)), settings ? tab(settings, "settings") : null, lens);
@@ -1640,7 +1640,7 @@ export function arriveIn(place, ...nodes) {
 }
 
 /**
- * Tinta, Lexicommons' character (part character): an ink drop drawn live, `size` px tall (the drop at rest fills it;
+ * Tinta, Langy's character (part character): an ink drop drawn live, `size` px tall (the drop at rest fills it;
  * a hop or a splash draws past it). state: a held state, which loops (idle, loading, or one drafted on the rig, like
  * lex-retention's lounge or sleepy); still: a still (no motion here, whatever the setting). Decoration: it takes no presses, and nothing waits for it. Named "Tinta" to screen readers unless `hidden`
  * (where it repeats, as on every question card). Its drawing (public/js/character/) is loaded by the start (shell/main.js), so it's
@@ -3083,7 +3083,7 @@ export function languageFlag(lang, { size, label = "", lazy = false } = {}) {
 }
 
 /**
- * Where a flag would be, for a learner's own language (one Lexicommons doesn't list has none): the first two letters of its name in a flag's
+ * Where a flag would be, for a learner's own language (one Langy doesn't list has none): the first two letters of its name in a flag's
  * box, quiet, so the name beside it reads as a language's. size lg: larger. label: its alt text, where no name sits beside it.
  */
 export function languageMark(name, { size, label = "" } = {}) {

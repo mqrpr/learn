@@ -58,7 +58,7 @@ export function celebration(m, { sound = true, unit = false } = {}) {
       ? ui.button("Share", {
           icon: "share",
           onclick: async () => {
-            const blob = await drawShareCard({ big: m.milestone.n.toLocaleString(), title: m.milestone.kind === "days" ? "days in a row" : `${learningName()} words`, line: `Learning ${learningName()} on Lexicommons`, character: await tintaForCard() });
+            const blob = await drawShareCard({ big: m.milestone.n.toLocaleString(), title: m.milestone.kind === "days" ? "days in a row" : `${learningName()} words`, line: `Learning ${learningName()} on Langy`, character: await tintaForCard() });
             await shareCard(blob, `lexicommons-${m.milestone.kind}-${m.milestone.n}.png`);
           },
         })

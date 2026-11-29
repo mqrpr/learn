@@ -226,7 +226,7 @@ async function githubIdentity(env: Env, code: string, flow: Flow, app: { id: str
       Authorization: `Bearer ${body.access_token}`,
       Accept: "application/vnd.github+json",
       "X-GitHub-Api-Version": "2022-11-28",
-      "User-Agent": "Lexicommons",
+      "User-Agent": "Langy",
     },
   });
   const user = (await userResponse.json().catch(() => ({}))) as { id?: unknown; login?: unknown; name?: unknown };

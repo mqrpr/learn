@@ -208,7 +208,7 @@ await stage("the plan previewed: its pages and features.plan for this admin, Che
   assert(ada.preview === "COMMUNITY_SHARING,PLAN_ENABLED", `the cookie: ${ada.preview}`);
   assert((await me(ada)).features.plan === true, "features.plan for the admin previewing it");
   const pricing = await app(ada, "GET", "/pricing");
-  assert(pricing.status === 200 && pricing.text.includes("<title>Pricing · Lexicommons</title>"), `/pricing for the admin: ${pricing.status}`);
+  assert(pricing.status === 200 && pricing.text.includes("<title>Pricing · Langy</title>"), `/pricing for the admin: ${pricing.status}`);
   const privacy = await app(ada, "GET", "/privacy");
   assert(privacy.text.includes("If you buy the plan"), "the privacy policy's plan part isn't shown to the admin");
   const checkout = await app(ada, "POST", "/api/billing/checkout", { interval: "month" });

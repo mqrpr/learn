@@ -1,4 +1,4 @@
-// Lexicommons Worker entry. workers-oauth-provider answers the OAuth protocol endpoints (/token, /register,
+// Langy Worker entry. workers-oauth-provider answers the OAuth protocol endpoints (/token, /register,
 // /.well-known/*) and validates every /mcp call before it reaches the MCP server; everything else goes to the app.
 
 import { indexMissing } from "./find";
@@ -53,7 +53,7 @@ const providerOptions = (resource: string): OAuthProviderOptions<Env> => ({
   requiredScopes: ["learn:read", "learn:write"],
   resourceMetadata: {
     resource,
-    resource_name: "Lexicommons",
+    resource_name: "Langy",
     bearer_methods_supported: ["header"],
   },
   // Personal access tokens (lct_…) work at /mcp too, for clients without OAuth.

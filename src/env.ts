@@ -82,7 +82,7 @@ export interface Env {
   // The paid plan's Stripe keys (wrangler secret put): a restricted key, and the webhook endpoint's signing secret.
   STRIPE_SECRET_KEY?: string;
   STRIPE_WEBHOOK_SECRET?: string;
-  /** Lexicommons' own OpenRouter key, for the in-app AI on the plan (src/ai-hosted.ts); unset, the plan has no AI. */
+  /** Langy's own OpenRouter key, for the in-app AI on the plan (src/ai-hosted.ts); unset, the plan has no AI. */
   OPENROUTER_API_KEY?: string;
 
   // Injected by workers-oauth-provider before the default handler runs.

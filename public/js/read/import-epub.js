@@ -20,7 +20,7 @@ export const MAX_EPUB_BYTES = 200_000_000;
 export class EpubError extends Error {}
 
 const DRM_MESSAGE =
-  "This book is locked to the store it came from (DRM), so only that store's own app can open it. Lexicommons opens DRM-free EPUBs: from Project Gutenberg, Standard Ebooks, a DRM-free store, or ones you made.";
+  "This book is locked to the store it came from (DRM), so only that store's own app can open it. Langy opens DRM-free EPUBs: from Project Gutenberg, Standard Ebooks, a DRM-free store, or ones you made.";
 // These scramble embedded fonts so they can't be lifted out of the book. They aren't DRM.
 const FONT_OBFUSCATION = new Set(["http://www.idpf.org/2008/embedding", "http://ns.adobe.com/pdf/enc#RC"]);
 // Publisher boilerplate and navigation, by the EPUB's structural types.
@@ -310,7 +310,7 @@ export async function bookFromEpub(file, { fileName = file.name ?? "book.epub" }
   await refuseDrm(zip);
   const pkg = await readPackage(zip);
   const lang = pkg.language || "en";
-  if (!LANGUAGES[lang]) throw new EpubError(`This book is in a language Lexicommons can't read in yet (${lang}).`);
+  if (!LANGUAGES[lang]) throw new EpubError(`This book is in a language Langy can't read in yet (${lang}).`);
   const toc = await readToc(zip, pkg);
 
   const words = [];

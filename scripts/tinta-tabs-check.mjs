@@ -1116,7 +1116,7 @@ await stage("The shell's loading, before any of the app's code: Tinta writing ab
     const early = await at(300);
     const late = await at(1100);
     assert(early.visible === "hidden", `nothing before a second: ${JSON.stringify(early)}`);
-    assert(late.visible === "visible" && late.svg && late.height > 40 && late.words === "Loading Lexicommonsâ€¦", `Tinta above the words after a second: ${JSON.stringify(late)}`);
+    assert(late.visible === "visible" && late.svg && late.height > 40 && late.words === "Loading Langy's€¦", `Tinta above the words after a second: ${JSON.stringify(late)}`);
     assert(late.ink === "rgb(124, 92, 230)", `in its ink on the dark theme (#7C5CE6): ${late.ink}`);
     assert(late.writing > 0, `its line of loops writing itself: ${JSON.stringify(late)}`);
     await shell.screenshot({ path: join(OUT, "shots", "shell-loading.png") });

@@ -564,7 +564,7 @@ export function renderToday(page, { onTranslate } = {}) {
   const drawBook = () => {
     const language = languageLabel(learning());
     // Reminders paused after going unanswered (src/reminders.ts): said once here, with the way back on. Then, on a phone that hasn't added
-    // Lexicommons to its Home Screen once you've studied, the way to (settings-install.js).
+    // Langy to its Home Screen once you've studied, the way to (settings-install.js).
     const offer = installOffer({ finishedSomething: streakNow().longest > 0 });
     const wanted = [];
     if (remindersPaused) wanted.push({ key: "paused", make: () => ({ node: pausedCard() }) });
@@ -573,7 +573,7 @@ export function renderToday(page, { onTranslate } = {}) {
     const where = reading ? whereIn(reading) : null;
     // With a book, its heading's end is the way to every book (as All of it is on Your progress); with none, the card itself opens Read.
     if (reading) wanted.push({ key: "reading-head", make: () => ({ node: el("div", { class: "lx-hc-head" }, ui.sectionHead(t("home.reading"), { link: { href: "#read", label: t("home.allBooks") } })) }) });
-    // A language of your own has no books (they're in the languages Lexicommons lists): its card only while you're reading one.
+    // A language of your own has no books (they're in the languages Langy lists): its card only while you're reading one.
     if (reading || !isOwnLanguage(learning()))
       wanted.push({
         key: JSON.stringify(["book", reading, cover.picture, where, shelf, language]),

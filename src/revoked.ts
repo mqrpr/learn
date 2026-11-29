@@ -72,7 +72,7 @@ export async function tokenAnswerGuard(env: Env, revoker: Revoker, request: Requ
   }
   if (!revoked) return out();
   await revoker.revokeGrant(grant.grantId, grant.userId).catch((error) => console.warn(JSON.stringify({ revoked_grants: "revoke_again_failed", error: String(error) })));
-  return refusal(request, 400, "invalid_grant", "This connection was removed from Lexicommons. Connect the app again.");
+  return refusal(request, 400, "invalid_grant", "This connection was removed from Langy. Connect the app again.");
 }
 
 /** The cron's sweep: markers past the refresh tokens' lifetime. */

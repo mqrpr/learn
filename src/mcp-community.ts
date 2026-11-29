@@ -43,7 +43,7 @@ export function registerCommunityTools(server: McpServer, env: Env, roles: Set<R
       title: "Find packs and books in Explore",
       annotations: { readOnlyHint: true, openWorldHint: false },
       description:
-        "Searches Explore, Lexicommons' shared library: packs of sentences others made and the library's own (items), and books people shared with their woven layers (books, each kind \"book\"). Filter by language (the one being learned, e.g. nl: a book in it, or one woven into it), level (A1–C2), topic (explore_search with no filters returns the topic list too), and q (words in the title, about, topics, a book's authors or who shared it); sort popular or new; kind pack or book for one of them (both by default). Each result says whether the person already follows it (a pack) or has it in their reading library (a book).",
+        "Searches Explore, Langy's shared library: packs of sentences others made and the library's own (items), and books people shared with their woven layers (books, each kind \"book\"). Filter by language (the one being learned, e.g. nl: a book in it, or one woven into it), level (A1–C2), topic (explore_search with no filters returns the topic list too), and q (words in the title, about, topics, a book's authors or who shared it); sort popular or new; kind pack or book for one of them (both by default). Each result says whether the person already follows it (a pack) or has it in their reading library (a book).",
       inputSchema: z.object({
         kind: z.enum(["pack", "book", "all"]).optional(),
         q: z.string().max(200).optional(),

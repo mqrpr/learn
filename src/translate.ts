@@ -1,20 +1,20 @@
 // Translate, online (GET /api/translate and /api/translate/languages; the device merges it after its own,
-// public/js/translate/translate.js): the same engine (public/js/translate/engine.js) over what Lexicommons has for
-// everyone: Lexicommons' own packs (the catalog's, its source of truth), Explore's live shared packs (at their head
+// public/js/translate/translate.js): the same engine (public/js/translate/engine.js) over what Langy has for
+// everyone: Langy's own packs (the catalog's, its source of truth), Explore's live shared packs (at their head
 // version), and the open library's books with a layer joining their language and English. Only packs explained in
 // English (from "en"): the engine reads a pack's other side as English. Never anyone's own packs or texts: those live
 // on their devices.
 //
 // Each isolate builds a language's index when it's first asked for, and keeps it (TRANSLATE_SERVER.languages languages,
 // keptBytes of sources in all) while what it was built from stays the same: which packs and books, at which versions, credited
-// to whom. That's checked at most every TRANSLATE_SERVER.fresh ms. Sources are read in order (Lexicommons' own, then the most
+// to whom. That's checked at most every TRANSLATE_SERVER.fresh ms. Sources are read in order (Langy's own, then the most
 // popular shared packs, then the shelf's books) until a budget is spent; the rest aren't searched.
 //
 // On this traffic an isolate rarely outlives a minute's quiet (measured on live, 4 Nov 2026), so nearly every first search builds
 // again: 1.3 to 2.9 s at seven word bands, and 72 MB of a 128 MB isolate. So the server reads only the first of a language's
 // default packs (ownDefaults) and its opt-in ones. Every device has the default packs a moment after a first open and searches them
 // itself, so the rest would only slow every cold start; a result names them in notSearched, so a device without them never
-// says a word isn't in Lexicommons.
+// says a word isn't in Langy.
 
 import { upgradePack } from "../public/js/study/pack-format.js";
 import type { Env } from "./env";
@@ -24,8 +24,8 @@ import { packKey as packKeyJs, packRefs as packRefsJs } from "../public/js/study
 import { LibraryError } from "./library";
 
 export const TRANSLATE_SERVER = {
-  ownDefaults: 3, // Lexicommons' default packs read for a language, in the catalog's order (a starter and the first word bands)
-  packs: 300, // shared packs considered, most popular first (after Lexicommons' own)
+  ownDefaults: 3, // Langy's default packs read for a language, in the catalog's order (a starter and the first word bands)
+  packs: 300, // shared packs considered, most popular first (after Langy's own)
   books: 60, // books with a layer considered, in the shelf's order
   bytes: 8_000_000, // pack, book and layer files read for one language, all told
   items: 30_000, // pack sentences
@@ -76,7 +76,7 @@ interface Selection {
   key: string;
   packs: PackRef[];
   books: BookRef[];
-  /** Lexicommons' default packs that aren't read: on every device soon after a first open. */
+  /** Langy's default packs that aren't read: on every device soon after a first open. */
   notSearched: string[];
 }
 
@@ -128,7 +128,7 @@ async function selection(env: Env, language: string): Promise<Selection> {
   const defaults = refs.filter((ref) => !ref.optIn);
   const read = new Set(defaults.slice(0, TRANSLATE_SERVER.ownDefaults).map((ref) => ref.id));
   const notSearched = defaults.filter((ref) => !read.has(ref.id)).map((ref) => ref.id);
-  const own: PackRef[] = refs.filter((ref) => ref.optIn || read.has(ref.id)).map((ref) => ({ id: ref.id, key: packKey(ref.id, ref.version), credit: "Lexicommons", license: null }));
+  const own: PackRef[] = refs.filter((ref) => ref.optIn || read.has(ref.id)).map((ref) => ({ id: ref.id, key: packKey(ref.id, ref.version), credit: "Langy", license: null }));
   const shared: PackRef[] = rows.results
     .filter((row) => !refs.some((o) => o.id === row.id))
     .map((row) => ({ id: row.id, key: row.r2_key, credit: `Shared in Explore by ${row.owner_name ?? "a former member"}`, license: row.licence }));
@@ -253,7 +253,7 @@ async function indexFor(env: Env, language: string, timing?: TranslateTiming): P
   return entry.promise;
 }
 
-/** The languages Lexicommons has something for, online (English isn't listed: everything goes to or from it). */
+/** The languages Langy has something for, online (English isn't listed: everything goes to or from it). */
 export async function translateLanguages(env: Env): Promise<string[]> {
   const [rows, catalogue] = await Promise.all([
     env.DB.prepare("SELECT DISTINCT language FROM items WHERE kind = 'pack' AND curated = 0 AND state = 'live' AND from_lang = 'en'").all<{ language: string }>(),

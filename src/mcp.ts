@@ -55,7 +55,7 @@ const guardedIn =
       if (error instanceof LibraryError) return failure(error.message);
       console.error(JSON.stringify({ mcp_tool_error: String(error) }));
       await recordServerError(env, "mcp", error, "mcp tool");
-      return failure("Something went wrong on Lexicommons' side. Try again in a moment.");
+      return failure("Something went wrong on Langy's side. Try again in a moment.");
     }
   };
 
@@ -106,10 +106,10 @@ const tokenValue = z.union([z.string().max(500), z.null()]);
 function buildServer(env: Env, roles: Set<Role>, canWrite = true): McpServer {
   const guarded = guardedIn(env);
   const server = new McpServer(
-    { name: "lexicommons", title: "Lexicommons: the language you're learning, your lessons and your mistakes", version: "0.3.0" },
+    { name: "lexicommons", title: "Langy: the language you're learning, your lessons and your mistakes", version: "0.3.0" },
     {
       instructions:
-        "This person is learning a language in Lexicommons, a free language-learning app, and you can read what they've studied. When they ask \"what am I bad at?\", " +
+        "This person is learning a language in Langy, a free language-learning app, and you can read what they've studied. When they ask \"what am I bad at?\", " +
         "\"what am I struggling with?\", \"why does the verb go there?\", the difference between two words, a point of grammar, or what to practice next, even with no language named, " +
         "assume they mean the language they're learning: call study_summary first and answer from their own sentences and mistakes, without asking which sentence or language they mean. study_concept, study_lesson, study_sentence and " +
         "study_misses go deeper, and get_coaching_guide says how to coach them. Don't wait to be told: they may not know you can. At the start of a conversation, also call list_requests: the person " +
@@ -147,7 +147,7 @@ function buildServer(env: Env, roles: Set<Role>, canWrite = true): McpServer {
     "whoami",
     {
       title: "Who am I",
-      description: "The Lexicommons account this connection acts as, how it signed in, and any role it acts with (admin, moderator).",
+      description: "The Langy account this connection acts as, how it signed in, and any role it acts with (admin, moderator).",
       annotations: { readOnlyHint: true, openWorldHint: false },
     },
     async () =>
@@ -173,7 +173,7 @@ function buildServer(env: Env, roles: Set<Role>, canWrite = true): McpServer {
     {
       title: "Save a note",
       annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: false },
-      description: "Saves a short note to the user's Lexicommons account. It appears in the app within seconds.",
+      description: "Saves a short note to the user's Langy account. It appears in the app within seconds.",
       inputSchema: { text: z.string().min(1).max(2000) },
     },
     async ({ text }) =>
@@ -228,7 +228,7 @@ function buildServer(env: Env, roles: Set<Role>, canWrite = true): McpServer {
   server.registerTool(
     "get_theming_guide",
     {
-      title: "How to restyle Lexicommons",
+      title: "How to restyle Langy",
       annotations: { readOnlyHint: true, openWorldHint: false },
       description:
         "Everything needed to restyle the app well: how looks work, every part (data-part) and its states, every " +
@@ -479,7 +479,7 @@ function buildServer(env: Env, roles: Set<Role>, canWrite = true): McpServer {
       description:
         "Makes a new theme of the person's and (unless use is false) switches to it, so update_look and " +
         "request_look_image_upload then change it and none of their other themes. Call it first when they ask for a " +
-        "new look (\"make my Lexicommons look like X\"); for a change to the theme in use, just call update_look. from: " +
+        "new look (\"make my Langy look like X\"); for a change to the theme in use, just call update_look. from: " +
         "\"blank\" (the default: a built-in theme as it comes, base or the current one's), \"current\" (a copy of the " +
         "look in use), or one of their themes or a built-in one by id or name. A name they already use gets a number.",
       inputSchema: z.object({
@@ -508,7 +508,7 @@ function buildServer(env: Env, roles: Set<Role>, canWrite = true): McpServer {
   server.registerPrompt(
     "restyle",
     {
-      title: "Restyle my Lexicommons",
+      title: "Restyle my Langy",
       description: "Restyles the app the way you describe: colors, fonts, shapes, a background image.",
       argsSchema: z.object({ request: z.string().min(1).max(2000) }),
     },
@@ -519,7 +519,7 @@ function buildServer(env: Env, roles: Set<Role>, canWrite = true): McpServer {
           content: {
             type: "text" as const,
             text:
-              `Restyle my Lexicommons app: ${request}\n\n` +
+              `Restyle my Langy app: ${request}\n\n` +
               "Read get_theming_guide first, then get_look and list_themes. If this asks for a new look, make it a " +
               "new theme with create_theme first (named for what it is), so my other themes stay as they are; if it " +
               "asks to change the theme in use, change that one. Prefer tokens for colors, and CSS on [data-part] " +
@@ -535,7 +535,7 @@ function buildServer(env: Env, roles: Set<Role>, canWrite = true): McpServer {
 
   server.registerPrompt(
     "connection_check",
-    { title: "Check the Lexicommons connection", description: "Walks through every test tool once." },
+    { title: "Check the Langy connection", description: "Walks through every test tool once." },
     () => ({
       messages: [
         {
@@ -543,7 +543,7 @@ function buildServer(env: Env, roles: Set<Role>, canWrite = true): McpServer {
           content: {
             type: "text" as const,
             text:
-              "Check my Lexicommons connection: call whoami, then echo 'hallo', then save_note with the text " +
+              "Check my Langy connection: call whoami, then echo 'hallo', then save_note with the text " +
               "'Connection check from <your app name> at <time>', then list_notes, and tell me what each returned.",
           },
         },
@@ -572,7 +572,7 @@ function buildServer(env: Env, roles: Set<Role>, canWrite = true): McpServer {
         {
           uri: uri.href,
           mimeType: "text/plain",
-          text: "Lexicommons (working name): a free, community language-learning app. People study ready-made packs and read with no AI at all; connecting one, as this person has connected you, is optional. So far this server can restyle the person's app and keep each look as a theme of theirs (the look and theme tools), practice with them live in the app or log a conversation held elsewhere (the practice tools), make and keep up their study material (the pack tools), and test the connection.",
+          text: "Langy (working name): a free, community language-learning app. People study ready-made packs and read with no AI at all; connecting one, as this person has connected you, is optional. So far this server can restyle the person's app and keep each look as a theme of theirs (the look and theme tools), practice with them live in the app or log a conversation held elsewhere (the practice tools), make and keep up their study material (the pack tools), and test the connection.",
         },
       ],
     }),
@@ -599,7 +599,7 @@ export const mcpApiHandler = {
     if (props?.via !== "pat") {
       const grant = grantOfToken((ctx as ExecutionContext & { auth?: { token?: string } }).auth?.token);
       if (!grant || (await grantRevoked(env, grant.userId, grant.grantId))) {
-        return new Response(JSON.stringify({ error: "invalid_token", error_description: "This connection was removed from Lexicommons. Connect the app again." }), {
+        return new Response(JSON.stringify({ error: "invalid_token", error_description: "This connection was removed from Langy. Connect the app again." }), {
           status: 401,
           headers: { "Content-Type": "application/json", "WWW-Authenticate": 'Bearer error="invalid_token"' },
         });

@@ -17,7 +17,7 @@ type Helpers = {
 };
 
 const NOTHING_YET =
-  "Their app hasn't sent their study yet. It lives on their device, which sends a copy once it has opened with you connected: ask them to open Lexicommons once, and then it's here. Until then, help from what they tell you.";
+  "Their app hasn't sent their study yet. It lives on their device, which sends a copy once it has opened with you connected: ask them to open Langy once, and then it's here. Until then, help from what they tell you.";
 const language = z.string().max(16).optional().describe("A language's code (nl, de…). Leave it out for the one they're learning.");
 
 export function registerCoachTools(server: McpServer, env: Env, { caller, ok, guarded }: Helpers) {
@@ -88,7 +88,7 @@ export function registerCoachTools(server: McpServer, env: Env, { caller, ok, gu
     {
       title: "Why each word of a sentence is there",
       annotations: { readOnlyHint: true, openWorldHint: false },
-      description: "One sentence they've had, by its words or its id: what it means and, word by word, what each word does, which form it is, why it's there, the concept it shows, and where English does something else, as Lexicommons wrote them. words is null where nobody has yet (then forms says which form the words are): explain it yourself and say it's your own reading. Pass a word's concept to study_concept for the whole of it.",
+      description: "One sentence they've had, by its words or its id: what it means and, word by word, what each word does, which form it is, why it's there, the concept it shows, and where English does something else, as Langy wrote them. words is null where nobody has yet (then forms says which form the words are): explain it yourself and say it's your own reading. Pass a word's concept to study_concept for the whole of it.",
       inputSchema: z.object({ sentence: z.string().min(1).max(600), language }),
     },
     async ({ sentence, language: asked }) =>

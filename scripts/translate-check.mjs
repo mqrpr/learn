@@ -1,7 +1,7 @@
 // Translate's page on a phone, in Chrome: the first thing typed in Today's box turns it into a page of its own with the
 // same field (never a blur), every way back; a best guess that's honest about what it is; the next best guesses behind
 // one tap; the main words with the sentences of your packs, studied ones first; speed under a slowed processor; Tinta only
-// while there's a wait; never a false "Not in Lexicommons yet"; the voice asked for the right words in the right language,
+// while there's a wait; never a false "Not in Langy yet"; the voice asked for the right words in the right language,
 // without a sound. What it expects is read from the pack files. LOCAL only: it signs up a test account (deleted at the end),
 // and the local library must have the Dutch words packs as defaults (scripts/packs/seed-local.mjs --default).
 // Usage: node scripts/translate-check.mjs http://localhost:<port> <outDir> --pack packs/words-nl-01.json [--pack …]
@@ -173,7 +173,7 @@ async function today(opened, options) {
   assert(here >= want, `only ${here} of ${want} word bands on the device after 60 s${options?.except ? ` (${options.except} held)` : ""}`);
   return page;
 }
-/** The last of Lexicommons' own Dutch packs a sync fetches, to hold back: the catalog's last default pack that carries no lessons (a pack
+/** The last of Langy's own Dutch packs a sync fetches, to hold back: the catalog's last default pack that carries no lessons (a pack
  * with lessons is fetched first: packs.js lessonPacks, the sync's order). */
 const lastFetched = (catalogue) => {
   const defaults = (catalogue.packs?.nl ?? []).filter((entry) => !entry.optIn);
@@ -2113,7 +2113,7 @@ await stage("truth: a server that's down, or too slow, never makes a false no: t
   await none(page).waitFor({ timeout: 15_000 });
   await none(page).filter({ hasText: "Not in your packs" }).waitFor({ timeout: 15_000 });
   let said = await page.locator(".lx-today-translate").innerText();
-  assert(!/Not in Lexicommons/.test(said), `the server down: ${said}`);
+  assert(!/Not in Langy/.test(said), `the server down: ${said}`);
   await noAi(page, "no answer");
   await page.screenshot({ path: `${OUT}/11-page-no-answer.png` });
   await sheet(page, "11-no-answer");
@@ -2137,7 +2137,7 @@ await stage("truth: a server that's down, or too slow, never makes a false no: t
   await page.locator(FIELD).fill("xyzzyq");
   await none(page).filter({ hasText: "Not in your packs" }).waitFor({ timeout: 5000 });
   said = await page.locator(".lx-today-translate").innerText();
-  assert(!/Not in Lexicommons/.test(said) && !(await page.locator(wide).count()), `offline: ${said}`);
+  assert(!/Not in Langy/.test(said) && !(await page.locator(wide).count()), `offline: ${said}`);
   await page.context().setOffline(false);
   // The online search says how its index came (to measure a first search on live).
   mode = "up";

@@ -298,7 +298,7 @@ function installArt() {
   return art;
 }
 
-/** Adding Lexicommons to the Home Screen (a phone that hasn't, once something's finished), as a door: the phone, its title and one line; the card shows how, its cross is Not now. */
+/** Adding Langy to the Home Screen (a phone that hasn't, once something's finished), as a door: the phone, its title and one line; the card shows how, its cross is Not now. */
 export function installCard({ inApp, onDismiss }) {
   return el(
     "div",

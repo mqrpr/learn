@@ -164,7 +164,7 @@ await stage("Study: Copy the question copies it with what it's about", async () 
   await item("Copy the question").click();
   await page.locator(STATUS, { hasText: "Copied" }).waitFor();
   const text = await page.evaluate(() => navigator.clipboard.readText());
-  assert(/^I'm learning Dutch with Lexicommons\. Explain this sentence/.test(text) && /The sentence: "/.test(text) && /\(Choose\)/.test(text), `copied: ${text}`);
+  assert(/^I'm learning Dutch with Langy\. Explain this sentence/.test(text) && /The sentence: "/.test(text) && /\(Choose\)/.test(text), `copied: ${text}`);
   return text.replace(/\n+/g, " ⏎ ").slice(0, 200);
 });
 

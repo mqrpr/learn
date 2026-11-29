@@ -1,4 +1,4 @@
-/* Lexicommons design system: base. Resets use :where() so they carry no specificity: a theme's custom CSS can
+/* Langy design system: base. Resets use :where() so they carry no specificity: a theme's custom CSS can
  * override anything here without fighting selectors. */
 @layer lx.base {
   *,

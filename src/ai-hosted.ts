@@ -1,4 +1,4 @@
-// The in-app AI on Lexicommons' own key, for an account on the plan (billing.ts): a practice's replies and its summary, and
+// The in-app AI on Langy's own key, for an account on the plan (billing.ts): a practice's replies and its summary, and
 // Translate with AI, made here through OpenRouter. Never packs, texts or looks: those stay with your own AI over MCP.
 //
 // The requests are the ones a key of your own makes (public/js/ai/inapp.js), built here from what the practice room holds, so the
@@ -34,7 +34,7 @@ import { PracticeError } from "../public/js/practice/protocol.js";
 export const HOSTED = {
   model: "openai/gpt-6-luna", // chosen by the bake-off on 5 Nov 2026, at reasoning effort low
   effort: "low",
-  name: "Lexicommons AI",
+  name: "Langy AI",
   // OpenRouter's price for that model on 5 Nov 2026, in micro-dollars a token ($0.10 and $0.50 a million). Only the worst case
   // reserved before a call uses these: a call is charged what OpenRouter says it cost.
   price: { input: 0.1, output: 0.5 },
@@ -180,7 +180,7 @@ async function callProvider(env: Env, userId: string, { messages, schema, name, 
   const body = chatBody({ provider: "openrouter", model: HOSTED.model, effort: HOSTED.effort, messages, schema, name, maxTokens, user: await userTag(env, userId) });
   return fetch(`${apiBase(env)}/api/v1/chat/completions`, {
     method: "POST",
-    headers: { Authorization: `Bearer ${env.OPENROUTER_API_KEY}`, "Content-Type": "application/json", "HTTP-Referer": "https://lexicommons.com", "X-Title": "Lexicommons" },
+    headers: { Authorization: `Bearer ${env.OPENROUTER_API_KEY}`, "Content-Type": "application/json", "HTTP-Referer": "https://lexicommons.com", "X-Title": "Langy" },
     body: JSON.stringify(body),
     signal: AbortSignal.timeout(HOSTED.timeoutMs),
   });

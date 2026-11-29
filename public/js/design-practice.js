@@ -89,7 +89,7 @@ export function practiceSection({ section, demo, states, resettable }) {
     demo(
       "What to tell your AI",
       P.aiWait([
-        { label: "In any AI app connected to Lexicommons", text: "Practice Dutch with me in Lexicommons" },
+        { label: "In any AI app connected to Langy", text: "Practice Dutch with me in Langy" },
         { label: "Or in Claude Code", text: "/mcp__lexicommons__practise", code: true },
       ]),
     ),

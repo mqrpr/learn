@@ -89,7 +89,7 @@ const NEXT = {
   your_move: (after: number) => `Grade their turn(s) and reply in one practice_reply, then call practice_wait with after=${after}.`,
   waiting: "Nothing from them yet. Call practice_wait again now, with the same practice_id, seat and after.",
   no_practice:
-    "No practice is open in their app yet. Call practice_wait again now: it waits for one. If they haven't said they're starting one, ask them to open Lexicommons → Study → Practice with your AI and press Start.",
+    "No practice is open in their app yet. Call practice_wait again now: it waits for one. If they haven't said they're starting one, ask them to open Langy → Study → Practice with your AI and press Start.",
   stop: "Tell them no practice was started, and stop calling practice_wait.",
   ended: "Call practice_end with your summary now, then tell them in one line that it's saved in their app.",
   endedSummarized: "It's over and your summary is saved. Tell them so in one line, and stop.",
@@ -107,7 +107,7 @@ export function registerPracticeTools(server: McpServer, env: Env, { caller, sou
       title: "How to practice with the person",
       annotations: { readOnlyHint: true, openWorldHint: false },
       description:
-        "Read this once before practicing: how a live practice in the Lexicommons app works (practice_wait → practice_reply → … → practice_end), how to grade what they say in the language they're learning, the literal line, the six kinds of practice, the games you can deal (cards), and practice_log for a conversation held in your own app.",
+        "Read this once before practicing: how a live practice in the Langy app works (practice_wait → practice_reply → … → practice_end), how to grade what they say in the language they're learning, the literal line, the six kinds of practice, the games you can deal (cards), and practice_log for a conversation held in your own app.",
     },
     async () => guarded(async () => ok(practiceGuide())),
   );
@@ -123,7 +123,7 @@ export function registerPracticeTools(server: McpServer, env: Env, { caller, sou
     async () =>
       guarded(async () => {
         const found = await room().getLearner();
-        if (!found) return ok({ snapshot: null, note: "Their app hasn't sent this yet: it does when they open Practice with you. list_packs says which language they're learning (the language of Lexicommons' own packs on their devices); study_summary has what they've studied, once their app has opened with you connected; get_pack_guide with that language lists its pattern ids. If both are empty, ask them, and start as for a beginner." });
+        if (!found) return ok({ snapshot: null, note: "Their app hasn't sent this yet: it does when they open Practice with you. list_packs says which language they're learning (the language of Langy's own packs on their devices); study_summary has what they've studied, once their app has opened with you connected; get_pack_guide with that language lists its pattern ids. If both are empty, ask them, and start as for a beginner." });
         return ok({ updatedAt: new Date(found.updatedAt).toISOString(), ...(JSON.parse(found.snapshot) as object) });
       }),
   );
@@ -134,7 +134,7 @@ export function registerPracticeTools(server: McpServer, env: Env, { caller, sou
       title: "Wait for the person's next turn",
       annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: false },
       description:
-        "The heart of a live practice. Without practice_id it joins the practice the person has open in the Lexicommons app (or waits for them to start one). Then it returns their new turns the moment they type or say something, or after up to ~40 s with status waiting. Always pass practice_id, seat and after from the previous answer. status: joined · your_move · waiting · no_practice · ended · stop · taken · not_found; every answer says what to do next. Read get_practice_guide first.",
+        "The heart of a live practice. Without practice_id it joins the practice the person has open in the Langy app (or waits for them to start one). Then it returns their new turns the moment they type or say something, or after up to ~40 s with status waiting. Always pass practice_id, seat and after from the previous answer. status: joined · your_move · waiting · no_practice · ended · stop · taken · not_found; every answer says what to do next. Read get_practice_guide first.",
       inputSchema: z.object({
         practice_id: id.optional(),
         seat: id.optional().describe("From joined: keeps the practice yours"),
@@ -216,7 +216,7 @@ export function registerPracticeTools(server: McpServer, env: Env, { caller, sou
       title: "Log a conversation held here",
       annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: false },
       description:
-        'For practice held right here in your app (typed, or in voice mode) rather than in Lexicommons: log the turns, with your grades on theirs, as you go or after the last message. Their turns: { who: "you", text, how: spoken | typed, grade }; yours: { who: "ai", nl, literal, en } or { who: "ai", explain }. The first call starts a practice (in language, or the one get_learner names) and returns practice_id; pass it to add more; done with a summary ends it. Their app picks it up and counts the grades like a game\'s.',
+        'For practice held right here in your app (typed, or in voice mode) rather than in Langy: log the turns, with your grades on theirs, as you go or after the last message. Their turns: { who: "you", text, how: spoken | typed, grade }; yours: { who: "ai", nl, literal, en } or { who: "ai", explain }. The first call starts a practice (in language, or the one get_learner names) and returns practice_id; pass it to add more; done with a summary ends it. Their app picks it up and counts the grades like a game\'s.',
       inputSchema: z.object({
         practice_id: id.optional(),
         kind: enumOf(KIND_IDS).optional(),
@@ -257,7 +257,7 @@ export function registerPracticeTools(server: McpServer, env: Env, { caller, sou
             kind: p.settings.kind,
             language: p.settings.language ?? "nl",
             state: p.state,
-            in: p.mode === "ai" ? "your app (practice_log)" : p.mode === "inapp" ? "the Lexicommons app, with its in-app AI" : "the Lexicommons app",
+            in: p.mode === "ai" ? "your app (practice_log)" : p.mode === "inapp" ? "the Langy app, with its in-app AI" : "the Langy app",
             ranBy: p.client,
             created: new Date(p.createdAt).toISOString(),
             ended: p.endedAt ? new Date(p.endedAt).toISOString() : null,
@@ -274,8 +274,8 @@ export function registerPracticeTools(server: McpServer, env: Env, { caller, sou
   server.registerPrompt(
     "practise",
     {
-      title: "Practice with me in Lexicommons",
-      description: "A live practice in the Lexicommons app: you talk, type or play there, and this AI answers and grades.",
+      title: "Practice with me in Langy",
+      description: "A live practice in the Langy app: you talk, type or play there, and this AI answers and grades.",
       argsSchema: kindArg,
     },
     ({ kind }) => ({
@@ -285,7 +285,7 @@ export function registerPracticeTools(server: McpServer, env: Env, { caller, sou
           content: {
             type: "text" as const,
             text:
-              `Practice the language I'm learning with me in Lexicommons${kindName(kind) ? ` (${kindName(kind)})` : ""}. I'm in the app. ` +
+              `Practice the language I'm learning with me in Langy${kindName(kind) ? ` (${kindName(kind)})` : ""}. I'm in the app. ` +
               "Read get_practice_guide once, then call practice_wait and keep the loop going exactly as the guide says, without writing to me here, until the practice ends. Then call practice_end with your summary.",
           },
         },
@@ -297,7 +297,7 @@ export function registerPracticeTools(server: McpServer, env: Env, { caller, sou
     "practise_here",
     {
       title: "Practice with me here",
-      description: "A conversation right here (typed, or in voice mode), graded and logged to Lexicommons as it goes.",
+      description: "A conversation right here (typed, or in voice mode), graded and logged to Langy as it goes.",
       argsSchema: kindArg,
     },
     ({ kind }) => ({

@@ -125,7 +125,7 @@ const noteFile = (extra = {}) => ({
   version: 1,
   pack: "path-nl",
   language: "nl",
-  source: { by: "Lexicommons", drafted: "a check", reviewed: "nobody" },
+  source: { by: "Langy", drafted: "a check", reviewed: "nobody" },
   items: Object.fromEntries(take.map((item) => [item.id, { text: item.text, words: item.words.map(([word], i) => ({ role: i ? "a later word" : "the first word", ...(i === 1 && item.concepts?.[0] ? { concept: item.concepts[0], why: `Why ${word} is here.` } : {}) })) }])),
   ...extra,
 });
@@ -275,7 +275,7 @@ await stage("a new version of the pack: the catalog keeps its notes, the same se
 });
 
 await stage("a language's word forms: published on their own, taken by a device with its packs, a line by the word as it's written, a start offline still has them", async () => {
-  const FORMS = { format: "lexicommons-forms", version: 1, language: "nl", source: { by: "Lexicommons", drafted: "a check" }, forms: { huis: { huizen: "plural of huis" }, gaan: { ga: "gaan with ik; with jij or je after the verb; also a command" } } };
+  const FORMS = { format: "lexicommons-forms", version: 1, language: "nl", source: { by: "Langy", drafted: "a check" }, forms: { huis: { huizen: "plural of huis" }, gaan: { ga: "gaan with ik; with jij or je after the verb; also a command" } } };
   const bad = await tool(admin.token, "library_check", { forms: await stageBytes(admin.token, "forms-bad.json", bytesOf({ ...FORMS, language: "dutch" })) });
   assert(/language/.test(JSON.stringify(bad)) && bad.ok !== true, `a bad language: ${JSON.stringify(bad).slice(0, 300)}`);
   const unknown = await tool(admin.token, "library_check", { forms: await stageBytes(admin.token, "forms-unknown.json", bytesOf({ ...FORMS, language: "xq" })) });

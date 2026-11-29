@@ -27,13 +27,13 @@ const sha = z.string().regex(/^[0-9a-f]{64}$/, "a sha256: 64 lowercase hex chara
 const bookRef = z.union([sha, z.string().regex(/^[a-z0-9][a-z0-9-]{1,79}@[0-9a-f]{16}$/, "a staged book's sha256, or <id>@<version> of a library book")]);
 const layersInput = z.array(z.object({ layer: sha, glossary: sha.optional() })).max(12).optional();
 
-export const ADMIN_GUIDE = `How to manage the Lexicommons open library as an admin
+export const ADMIN_GUIDE = `How to manage the Langy open library as an admin
 
 What the library is: the shelf everyone sees in Read (open books, each with its layers: a weave of an English book into
 a language, or a "help" layer glossing a book in the language being learned), the word-frequency lists the
 Knowledge page counts with, the default packs everyone studies from (catalogue.packs, by language; Explore lists
 them too, as the library's), and each language's shared grammar (catalogue.grammar, by language). It's data in the open library's bucket plus its catalog (/library/catalogue.json), so a
-content change never needs a code change. The library shows Lexicommons as its publisher, never your account name.
+content change never needs a code change. The library shows Langy as its publisher, never your account name.
 
 Staging sends files with curl, so it needs an AI with a shell (Claude Code, Codex); reading the catalog, the
 history, unpublishing, restoring and the shelf work from any app.
@@ -200,7 +200,7 @@ export function registerAdminTools(server: McpServer, env: Env, { caller, source
       title: "Check a publish",
       annotations: { readOnlyHint: true, openWorldHint: false },
       description:
-        "Runs every check library_publish runs, on staged files, without publishing: a book (by its staged sha256, or <id>@<version> to add layers to one already in the library) with its pictures and layers ([{ layer, glossary }]), a frequency list, a pack of Lexicommons' own (pack; confirm_removed for a version that drops sentences, confirm_reverts for one that undoes accepted corrections; opt_in: true for a pack no device has until its learner adds it in Explore, false for a default, left out to keep it as the catalog has it; suggest: true for an opt-in pack Explore may suggest on its topics and shelves, such as a pack about one topic, false or left out for one it never suggests, such as strong language), a pack's recorded audio (audio: { pack: its id, manifest: the staged manifest's sha256 }, its clips staged), or a language's shared grammar at its next revision (grammar: the staged file's sha256). Returns every problem, the audit of each layer, and what would be published.",
+        "Runs every check library_publish runs, on staged files, without publishing: a book (by its staged sha256, or <id>@<version> to add layers to one already in the library) with its pictures and layers ([{ layer, glossary }]), a frequency list, a pack of Langy's own (pack; confirm_removed for a version that drops sentences, confirm_reverts for one that undoes accepted corrections; opt_in: true for a pack no device has until its learner adds it in Explore, false for a default, left out to keep it as the catalog has it; suggest: true for an opt-in pack Explore may suggest on its topics and shelves, such as a pack about one topic, false or left out for one it never suggests, such as strong language), a pack's recorded audio (audio: { pack: its id, manifest: the staged manifest's sha256 }, its clips staged), or a language's shared grammar at its next revision (grammar: the staged file's sha256). Returns every problem, the audit of each layer, and what would be published.",
       inputSchema: z.object(publishInput),
     },
     async ({ confirm_removed, confirm_reverts, opt_in, suggest, grammar_more, ...input }) => asAdmin(async (actor) => checkPublish(env, actor.userId, { ...input, ...(grammar_more ? { grammarMore: grammar_more } : {}), confirmRemoved: confirm_removed, confirmReverts: confirm_reverts, optIn: opt_in, suggest })),
@@ -212,7 +212,7 @@ export function registerAdminTools(server: McpServer, env: Env, { caller, source
       title: "Publish to the library",
       annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: false },
       description:
-        "Publishes a book (with its pictures and any layers), a frequency list, a pack of Lexicommons' own (a default, or opt_in: true for one a learner adds in Explore, with suggest: true if Explore may suggest it), a pack's recorded audio, or a language's shared grammar at its next revision from staged files, after the same checks as library_check. Files are named by their content, so nothing is overwritten; the catalog changes in one step, which library_restore can undo. expected_rev refuses the change if the catalog moved on since you read it; note says why, for the history.",
+        "Publishes a book (with its pictures and any layers), a frequency list, a pack of Langy's own (a default, or opt_in: true for one a learner adds in Explore, with suggest: true if Explore may suggest it), a pack's recorded audio, or a language's shared grammar at its next revision from staged files, after the same checks as library_check. Files are named by their content, so nothing is overwritten; the catalog changes in one step, which library_restore can undo. expected_rev refuses the change if the catalog moved on since you read it; note says why, for the history.",
       inputSchema: z.object({ ...publishInput, expected_rev: z.number().int().min(0).optional(), note: z.string().max(500).optional() }),
     },
     async ({ expected_rev, confirm_removed, confirm_reverts, opt_in, suggest, grammar_more, ...input }) => asAdmin(async (actor) => publish(env, actor, { ...input, ...(grammar_more ? { grammarMore: grammar_more } : {}), confirmRemoved: confirm_removed, confirmReverts: confirm_reverts, optIn: opt_in, suggest }, expected_rev)),

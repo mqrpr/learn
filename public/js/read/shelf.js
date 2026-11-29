@@ -492,7 +492,7 @@ export function renderShelf(container, { catalog, open, known } = {}) {
     grid.classList.add("lx-shelf-grid");
     list.replaceChildren(
       // Said as an empty state, Tinta waiting on a box: honest about what isn't here yet, promising no when.
-      ...(none ? [el("div", { class: "lx-read-none-yet" }, ui.emptyState((isOwnLanguage(learning()) ? `Books are in the languages Lexicommons lists, so none are in ${learningName()}, a language of your own. These are free to read in others.` : `No books in ${learningName()} yet. These are free to read in other languages.`), { pose: "box" }))] : []),
+      ...(none ? [el("div", { class: "lx-read-none-yet" }, ui.emptyState((isOwnLanguage(learning()) ? `Books are in the languages Langy lists, so none are in ${learningName()}, a language of your own. These are free to read in others.` : `No books in ${learningName()} yet. These are free to read in other languages.`), { pose: "box" }))] : []),
       el(
         "div",
         { class: "lx-shelf-section", "data-lead": "", "data-kind": lead.find ?? undefined },

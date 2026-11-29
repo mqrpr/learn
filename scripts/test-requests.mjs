@@ -84,8 +84,8 @@ test("finishing: done with what it did and links, couldn't with why, an answer o
 test("a text: what to add and in which language; finished with a link to the text", () => {
   eq(checkRequest({ kind: "text_new", what: "A short story about the market", language: "nl" }), { kind: "text_new", what: "A short story about the market", language: "nl" });
   refuses(() => checkRequest({ kind: "text_new", what: "x", language: "Klingon!" }), /language must be one of/);
-  // A code a language of their own could have (Klingon's): Read is in the languages Lexicommons lists, said so (12 Nov 2026).
-  refuses(() => checkRequest({ kind: "text_new", what: "x", language: "tlh" }), /Read and its texts are in the languages Lexicommons lists/);
+  // A code a language of their own could have (Klingon's): Read is in the languages Langy lists, said so (12 Nov 2026).
+  refuses(() => checkRequest({ kind: "text_new", what: "x", language: "tlh" }), /Read and its texts are in the languages Langy lists/);
   refuses(() => checkRequest({ kind: "text_new", language: "nl" }), /what is missing/);
   eq(checkFinish({ done: { said: "Added a story", links: { text: "ai-0123456789abcdef" } } }, "text_new"), { state: "done", said: "Added a story", links: { text: "ai-0123456789abcdef" } });
   refuses(() => checkFinish({ done: { said: "x", links: { text: "../etc" } } }, "text_new"), /links.text must be its id/);
@@ -102,7 +102,7 @@ test("a weave: which text of yours, its title, the language to weave in and the 
   });
   refuses(() => checkRequest({ kind: "weave", book: "../etc", title: "x", language: "nl", upload: "upl_0123456789ab" }), /book must be the id/);
   refuses(() => checkRequest({ kind: "weave", book: "paste-0123abcd", title: "x", language: "Klingon!", upload: "upl_0123456789ab" }), /language must be one of/);
-  refuses(() => checkRequest({ kind: "weave", book: "paste-0123abcd", title: "x", language: "tlh", upload: "upl_0123456789ab" }), /Weaving is into the languages Lexicommons lists/);
+  refuses(() => checkRequest({ kind: "weave", book: "paste-0123abcd", title: "x", language: "tlh", upload: "upl_0123456789ab" }), /Weaving is into the languages Langy lists/);
   // A language of the app's that weaves aren't ready for yet (weave-languages.generated.js has Dutch alone as this is written).
   const notYet = Object.keys(LANGUAGES).find((code) => !WEAVE_LANGUAGES.includes(code));
   refuses(() => checkRequest({ kind: "weave", book: "paste-0123abcd", title: "x", language: notYet, upload: "upl_0123456789ab" }), /isn't ready yet/);
@@ -166,10 +166,10 @@ test("a question carries what it's about: the sentence and your answer, a word, 
   eq(checkRequest({ kind: "ask", what: "?", about: { language: "nl", sentence: { id: "travel-check/boek-gelezen", text: "Ik heb een boek gelezen." } } }).about.sentence.id, "travel-check/boek-gelezen");
   for (const id of ["a/b/c", "/boek", "travel/", "../boek", "travel check/boek"]) refuses(() => checkRequest({ kind: "ask", what: "?", about: { language: "nl", sentence: { id, text: "x" } } }), /about.sentence.id/);
   const text = describeAsk({ what: "Why does gisteren go there?", about });
-  ok(text.startsWith("I'm learning Dutch with Lexicommons. Why does gisteren go there?"), text);
+  ok(text.startsWith("I'm learning Dutch with Langy. Why does gisteren go there?"), text);
   ok(text.includes('The sentence: "Ik heb gisteren een boek gelezen." (word for word: "I have yesterday a book read.") (in English: "I read a book yesterday.").'), text);
   ok(text.includes('I answered "Ik heb een boek gisteren gelezen.", which was wrong (arrange).') && text.includes(`The pattern: ${LANGUAGES.nl.patterns.v2.name}.`), text);
-  eq(describeAsk({ what: "Hoi?" }), "I'm learning a language with Lexicommons. Hoi?");
+  eq(describeAsk({ what: "Hoi?" }), "I'm learning a language with Langy. Hoi?");
 });
 
 test("an answer: plain text, the language's words marked [[like this]], a marker left open kept as typed", () => {

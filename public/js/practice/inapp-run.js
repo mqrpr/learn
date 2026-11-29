@@ -1,8 +1,8 @@
 // The in-app AI, running a practice in the room (room.js): this device asks for the AI's reply whenever one is due, shows its
 // lines as they come, checks it as your own AI's are checked (ai/inapp.js, protocol.js) and hands it to the practice room,
 // which checks it again, places its grades and keeps it like any reply. Who's asked is the practice's engine:
-//   - "own-key": the provider, straight from here, with a key of your own (ai/own-key.js); Lexicommons gets the reply, never the key;
-//   - "plan": Lexicommons (ai/hosted.js), which builds the request from the room and asks on its own key.
+//   - "own-key": the provider, straight from here, with a key of your own (ai/own-key.js); Langy gets the reply, never the key;
+//   - "plan": Langy (ai/hosted.js), which builds the request from the room and asks on its own key.
 // A reply is due when the practice has no reply yet, after a turn of yours, or after a reply that said it goes on
 // (expect: none). One at a time; if you said more while it was being made, the room says so (stale) and it's made again.
 
@@ -66,7 +66,7 @@ export function inappRunner(practiceId, on) {
     return result.text;
   }
 
-  /** The plan: Lexicommons builds the request from the room and streams the answer back. */
+  /** The plan: Langy builds the request from the room and streams the answer back. */
   async function askHosted(kind, body) {
     controller = new AbortController();
     const response = await hostedStream(kind, body, { signal: controller.signal });

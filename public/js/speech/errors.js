@@ -1,7 +1,7 @@
 // Every way listening can fail, as one error type with a code for the game and a sentence for people.
 
 const MESSAGES = {
-  denied: "Lexicommons isn't allowed to use the microphone. Allow it in your browser's settings for this site, then try again.",
+  denied: "Langy isn't allowed to use the microphone. Allow it in your browser's settings for this site, then try again.",
   "no-mic": "No microphone was found on this device.",
   busy: "The microphone is being used by another app. Close it and try again.",
   "no-speech": "Didn't hear anything. Try again, a little closer to the microphone.",

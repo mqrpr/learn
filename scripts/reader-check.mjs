@@ -3367,7 +3367,7 @@ await stage("a learner's own text (rights null, pictures null or none) read with
         ready: Boolean(root?.hasAttribute("data-ready")),
         words: root?.querySelectorAll('[data-part="reader-text"] .lx-w').length ?? 0,
         about: [...(root?.querySelectorAll('[data-part="reader-credits"] p') ?? [])].map((p) => p.textContent.replace(/\s+/g, " ").trim()),
-        madeUp: /made for Lexicommons(?! with)/i.test(root?.textContent ?? ""),
+        madeUp: /made for Langy(?! with)/i.test(root?.textContent ?? ""),
       };
     }, READER);
     const broke = problems.slice(before).filter((p) => /couldn't open that text|attribution|reading '/.test(p));

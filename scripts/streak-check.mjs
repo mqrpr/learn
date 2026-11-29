@@ -326,7 +326,7 @@ await stage("its share card: through the system's share sheet, or saved where th
   // much room above as below), never low under an empty half.
   const without = await page.evaluate(async () => {
     const { drawShareCard } = await import("/js/know/share-card.js");
-    const blob = await drawShareCard({ big: "7", title: "days in a row", line: "Learning Dutch on Lexicommons" });
+    const blob = await drawShareCard({ big: "7", title: "days in a row", line: "Learning Dutch on Langy" });
     const url = await new Promise((done) => Object.assign(new FileReader(), { onload: (e) => done(e.target.result) }).readAsDataURL(blob));
     return { ink: window.lxInkOf(await createImageBitmap(blob)), url };
   });

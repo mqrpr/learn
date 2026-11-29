@@ -159,7 +159,7 @@ export function speakingSettings(page, back) {
             ? "Your voice goes to the browser's maker, so it needs a connection."
             : support.browser.why || "This browser doesn't have one.";
     const whisperSub = stopped
-      ? `Whisper stopped this app on this device ${WHILE[stopped.stage] ?? "while it was running"}, probably because it ran out of memory. Lexicommons won't start it by itself again.`
+      ? `Whisper stopped this app on this device ${WHILE[stopped.stage] ?? "while it was running"}, probably because it ran out of memory. Langy won't start it by itself again.`
       : support.whisper.state === "none"
         ? support.whisper.why || "This browser can't run it."
         : [
@@ -234,7 +234,7 @@ export function speakingSettings(page, back) {
       ui.group(
         null,
         [
-          stopped ? ui.listRow({ title: "Try Whisper again", sub: "It may stop the app again. If it does, Lexicommons won't start it by itself.", onclick: () => (tryWhisperAgain(), render()) }) : null,
+          stopped ? ui.listRow({ title: "Try Whisper again", sub: "It may stop the app again. If it does, Langy won't start it by itself.", onclick: () => (tryWhisperAgain(), render()) }) : null,
           modelChoice,
           modelRow,
           wordsRow(

@@ -1,5 +1,5 @@
 // The AI section (#ai): optional, a tab only once an AI is connected, and otherwise one calm page and a row in Settings.
-// Lexicommons runs no AI of its own; yours checks in over MCP, picks up what you asked for (a practice, sentences for a pack,
+// Langy runs no AI of its own; yours checks in over MCP, picks up what you asked for (a practice, sentences for a pack,
 // a new pack, a new look, an answer) and its work lands in the app. The page: who your AI is and when it was last here; a
 // session to start (Practice's own pages, #practice/…, under this section); what you can ask for, each kind a page of its own
 // (#ai/new/<kind>) with Send to your AI pinned low; your requests, live, each with where it is (and Cancel while it waits);
@@ -38,10 +38,10 @@ const KIND_TILE = {
 // What you can ask your AI for, as rows on the AI page (Practice is the page's card; a free question isn't one: you'd type it here, go to
 // your AI's app, then come back for the answer): each kind's quiet symbol, no well, and its page.
 const ASKABLE = ["text_new", "pack_add", "pack_new", "look"];
-// What a language of your own can be asked for (12 Nov 2026): Read, and so a text, is in the languages Lexicommons lists in v1.
+// What a language of your own can be asked for (12 Nov 2026): Read, and so a text, is in the languages Langy lists in v1.
 const OWN_ASKABLE = new Set(["pack_add", "pack_new", "look"]);
 // How your AI picks a request up, and where what it makes shows: said on each kind's page, so you know where to look once it's done.
-const PICKUP = "It waits for your AI: in its own app, start a new chat, or ask it to check your Lexicommons requests. You can cancel it until then.";
+const PICKUP = "It waits for your AI: in its own app, start a new chat, or ask it to check your Langy requests. You can cancel it until then.";
 const LANDS = {
   pack_new: "It comes on your path after the unit you're in, under its own name, and Study → Study a topic has it at once.",
   pack_add: "Its new words come in that pack's lessons, on your path and in Study → Study a topic.",
@@ -269,7 +269,7 @@ function home(page) {
   body.append(
     practice,
     ui.group("Ask your AI for something", [
-      // In a language of your own: a pack (added to, or a new one) and your look; a text for Read is in a language Lexicommons lists.
+      // In a language of your own: a pack (added to, or a new one) and your look; a text for Read is in a language Langy lists.
       ...ASKABLE.filter((kind) => REQUEST_KINDS[kind] && (!isOwnLanguage(learning()) || OWN_ASKABLE.has(kind))).map((kind) => ui.listRow({ symbol: KIND_SYMBOL[kind], title: REQUEST_KINDS[kind].name, sub: KIND_TILE[kind]?.sub ?? REQUEST_KINDS[kind].about, href: `#ai/new/${kind}` })),
       // Weaving is asked from the text itself, in Read (reader.js offerWeave), and only into a language it's ready for: said here so it's found.
       ...(WEAVE_LANGUAGES.includes(learning()) ? [ui.listRow({ symbol: KIND_SYMBOL.weave, title: "Weave a text", sub: `English that turns ${learningName()} as you learn. Start in Read`, href: "#read" })] : []),
@@ -444,7 +444,7 @@ function requestPage(page, kind) {
     }
     build = () => ({ kind, pack: pack?.id, packName: pack?.name, what: what.value.trim(), due });
   } else if (kind === "pack_new" || kind === "text_new") {
-    // A pack in a language of your own too; a text only in one Lexicommons lists (Read's).
+    // A pack in a language of your own too; a text only in one Langy lists (Read's).
     const mine = kind === "pack_new" || !isOwnLanguage(learning()) ? [learning()] : [];
     const languages = ourLanguages().filter((code) => code !== "en");
     let language = mine[0] ?? languages[0];

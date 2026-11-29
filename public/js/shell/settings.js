@@ -272,7 +272,7 @@ const PROVIDER_NAMES = { google: "Google", github: "GitHub", apple: "Apple" };
 const SIGNIN_RESULTS = {
   added: [(n) => `${n} added. You can sign in with it now.`, "right"],
   already: [(n) => `That ${n} account is already one of your ways to sign in.`, "right"],
-  taken: [(n) => `That ${n} account signs in to another Lexicommons account, so it can't be added here. Remove it there first.`, "wrong"],
+  taken: [(n) => `That ${n} account signs in to another Langy account, so it can't be added here. Remove it there first.`, "wrong"],
   cancelled: [(n) => `You canceled adding ${n}.`, "wrong"],
   expired: [() => "That took too long, or was started in another tab. Try again.", "wrong"],
   provider: [(n) => `${n} didn't answer as expected. Try again.`, "wrong"],
@@ -657,7 +657,7 @@ function sectionImages(page, id) {
 }
 
 const ask = () => [
-  "Make my Lexicommons look like Delft pottery: white, cobalt blue, and a tile pattern behind everything.",
+  "Make my Langy look like Delft pottery: white, cobalt blue, and a tile pattern behind everything.",
   `Give the study cards rounder corners, and use a serif for the ${learningName()} sentence.`,
   `Make moved words stand out more on the ${learningName()}-order line, without relying on color.`,
   "Use this photo as my background and pick colors that go with it.",
@@ -693,7 +693,7 @@ function askAi(page) {
     labelled(
       "In Claude Code",
       el("div", { class: "lx-inline-form" }, el("code", { class: "lx-code" }, "/mcp__lexicommons__restyle"), copyButton(() => "/mcp__lexicommons__restyle")),
-      el("p", { part: "group-note" }, "The restyle prompt: it asks for what you want, then reads how theming works and your current look before changing it. Any app connected to Lexicommons can do the same from a plain request."),
+      el("p", { part: "group-note" }, "The restyle prompt: it asks for what you want, then reads how theming works and your current look before changing it. Any app connected to Langy can do the same from a plain request."),
     ),
     labelled("Your look on your account", state, el("p", { part: "group-note" }, "Your themes, and which one is in use, are kept with your account so your AI can see them and every device you use follows. Ask for a new look and your AI makes it a new theme, so the ones you have stay as they are. Text size, density and animations stay on each device.")),
     ui.group(null, [ui.listRow({ icon: "plug", title: "Connect your AI", sub: "Claude, Codex, or any app that speaks MCP", href: "#ai/connect" })]),
@@ -1029,7 +1029,7 @@ function storage(page) {
   const list = el("ul", { part: "list" });
   const check = async (provider) => {
     const name = "lexicommons-check.json";
-    const payload = JSON.stringify({ hello: "Lexicommons", writtenAt: new Date().toISOString() });
+    const payload = JSON.stringify({ hello: "Langy", writtenAt: new Date().toISOString() });
     await writeFile(provider, name, new Blob([payload], { type: "application/json" }), "application/json");
     const listed = (await listFiles(provider)).find((f) => f.name === name);
     if (!listed) throw new Error("the file was written but isn't in the folder");
@@ -1133,9 +1133,9 @@ function storage(page) {
         { class: "lx-stack lx-sheet-words" },
         el("h2", { class: "lx-sheet-title" }, "What's kept there"),
         kept,
-        el("p", {}, "Lexicommons only sees its own folder there, and the connection lives on this device."),
+        el("p", {}, "Langy only sees its own folder there, and the connection lives on this device."),
         el("p", {}, "Each storage you connect keeps a whole copy, and your devices sync through it: a few seconds after a change, when you come back to the app, and every 15 minutes. When two devices change the same thing, the later change wins, going by each device's clock."),
-        el("p", {}, "Anyone who can change the files Lexicommons keeps there can change what syncs to your devices, so keep that storage to yourself; clearing your study progress everywhere goes through your account, so no file can do that. A book from the shelf or Explore goes as its place in your library, and is fetched again on the device that opens it."),
+        el("p", {}, "Anyone who can change the files Langy keeps there can change what syncs to your devices, so keep that storage to yourself; clearing your study progress everywhere goes through your account, so no file can do that. A book from the shelf or Explore goes as its place in your library, and is fetched again on the device that opens it."),
       ),
     );
     sheet.lxOpen();
@@ -1385,7 +1385,7 @@ async function forgetDerived() {
 }
 
 /**
- * Everything Lexicommons keeps on this device, gone: progress, practices, packs, texts, the word bank, settings, the look, storage
+ * Everything Langy keeps on this device, gone: progress, practices, packs, texts, the word bank, settings, the look, storage
  * connections, and what was worked out from them. After an account is deleted, and when another account takes the device for its own
  * progress (shell/other-owner.js). Nothing here asks the server anything.
  */
@@ -1431,7 +1431,7 @@ function deleteAccountGroup(msg) {
       }),
       wordsRow(
         "What deleting takes",
-        "It removes your account from Lexicommons for good: your passkeys and other ways to sign in, tokens, connected apps, notes and files, and this device's progress, packs, texts, settings and storage connections.",
+        "It removes your account from Langy for good: your passkeys and other ways to sign in, tokens, connected apps, notes and files, and this device's progress, packs, texts, settings and storage connections.",
         "What your own storage keeps stays there, yours to delete. Download everything first if you want a copy.",
       ),
     ],

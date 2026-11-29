@@ -1,5 +1,5 @@
 // Translate, on this device (the Translate page builds on it, translate/page.js): what your packs and books here say,
-// searched both ways with engine.js, so it works offline; and online, what the server finds in Lexicommons' own packs,
+// searched both ways with engine.js, so it works offline; and online, what the server finds in Langy's own packs,
 // Explore's shared packs and the open library's books (/api/translate, src/translate.ts), merged in after yours. Every
 // result names its source. It finds what they say and nothing else: a language with nothing on this device can't be
 // translated offline.
@@ -33,8 +33,8 @@ const LEFT = 60_000;
 const KEPT_DB = "lexicommons-translate-index"; // worker.js keeps the last index built here
 
 const CREDIT = {
-  app: "Lexicommons",
-  default: "Lexicommons",
+  app: "Langy",
+  default: "Langy",
   follow: "Shared in Explore (CC BY-SA 4.0)",
   yours: "Your pack",
 };
@@ -50,8 +50,8 @@ const packSources = () =>
       id: pack.origin?.kind === "yours" ? `yours:${pack.id}` : `pack:${pack.id}`,
       kind: "pack",
       name: pack.name,
-      // An opt-in pack of Lexicommons' own, added in Explore, is Lexicommons', not someone's shared pack.
-      credit: pack.origin?.own ? CREDIT.default : (CREDIT[pack.origin?.kind] ?? "Lexicommons"),
+      // An opt-in pack of Langy's own, added in Explore, is Langy's, not someone's shared pack.
+      credit: pack.origin?.own ? CREDIT.default : (CREDIT[pack.origin?.kind] ?? "Langy"),
       language: pack.language,
       items: pack.items,
       words: pack.words,
@@ -434,7 +434,7 @@ let serverLanguages = null; // { at, codes }
 /**
  * The languages Translate can go to and from English (English itself isn't listed), the one you're learning first:
  * [{ code, name, offline }]. offline: this device has something for it, so it works without a connection. Online, the
- * languages only Lexicommons' or shared packs have are listed too (offline: false).
+ * languages only Langy's or shared packs have are listed too (offline: false).
  */
 export async function translateLanguages() {
   const local = new Set((await ensureIndex()).languages);
@@ -540,8 +540,8 @@ function coldAsk(body) {
  * or, when this device finds the same both ways, on the server; one word found whole both ways shows both readings).
  * Resolves to null for nothing typed, else
  * { query, from, to, online, onlineFailed?, whole, words, sentences, unknown, sources, found, tokens, alternatives, main }
- * (engine.js says what each holds); online: whether Lexicommons' and shared packs were searched too; onlineFailed: they
- * were asked, and didn't answer, so what's here is only this device's; notSearched: Lexicommons' default packs the server
+ * (engine.js says what each holds); online: whether Langy's and shared packs were searched too; onlineFailed: they
+ * were asked, and didn't answer, so what's here is only this device's; notSearched: Langy's default packs the server
  * leaves to the devices (src/translate.ts), and partial: a budget stopped it. This device's results come first.
  *
  * What it takes as its third argument: onLocal(result), this device's results as soon as they're found and before the

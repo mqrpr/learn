@@ -14,7 +14,7 @@ const UNDER_CHARACTER = 860; // the number's baseline under the character
 const INK = "#f3f1ec";
 const DIM = "#a7a39a";
 
-/** The card as a PNG Blob: { big ("30"), title ("days in a row"), line ("Learning Dutch on Lexicommons"), character }.
+/** The card as a PNG Blob: { big ("30"), title ("days in a row"), line ("Learning Dutch on Langy"), character }.
  *  character, once there is one, is a picture (an image, a canvas or a bitmap) drawn in CHARACTER_BOX. */
 export async function drawShareCard({ big, title, line, character = null }) {
   const canvas = document.createElement("canvas");

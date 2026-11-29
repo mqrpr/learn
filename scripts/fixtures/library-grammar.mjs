@@ -1,6 +1,6 @@
 // The shared grammar a device has once its library names one: each language's revision in library/catalogue-seed.json, checked and
 // installed into the registry (lang/grammar.js useGrammar), as study/grammar.js does before a device checks any pack. A test that loads
-// packs/ imports this first: Lexicommons' own packs may use a pattern from a later revision than the app's own (revision 1).
+// packs/ imports this first: Langy's own packs may use a pattern from a later revision than the app's own (revision 1).
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";

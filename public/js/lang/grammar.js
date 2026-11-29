@@ -75,7 +75,7 @@ const PATTERN_FIELDS = new Set(["name", "about", "after", "source", "retired", "
 const SOURCE_FIELDS = ["by", "drafted", "reviewed", "accepted", "at", "note"];
 
 /** Where the patterns inside the app come from, when a module doesn't say: they're revision 1 of every language. */
-export const SEED_SOURCE = Object.freeze({ by: "Lexicommons", note: "First drafted by Lexicommons, open to correction." });
+export const SEED_SOURCE = Object.freeze({ by: "Langy", note: "First drafted by Langy, open to correction." });
 
 const isObject = (value) => Boolean(value) && typeof value === "object" && !Array.isArray(value);
 const plain = (value) => (typeof value === "string" ? value : "");
@@ -92,7 +92,7 @@ function patternOf(p, source) {
 
 /**
  * Revision 1 of a language's grammar: the patterns inside the app (lang/<code>.js), each with its own source or, where
- * the module gives none, SEED_SOURCE. null for a language Lexicommons doesn't know.
+ * the module gives none, SEED_SOURCE. null for a language Langy doesn't know.
  */
 export function seedGrammar(lang) {
   if (typeof lang !== "string" || !BUNDLED.has(lang)) return null;
@@ -152,7 +152,7 @@ export function checkGrammar(value, { previous } = {}) {
   if (value.version !== GRAMMAR_VERSION) error("version", `version must be ${GRAMMAR_VERSION} (the format's version; a revision is counted in revision).`);
   for (const key of Object.keys(value)) if (!FIELDS.has(key)) warnings.push({ at: key, message: `${key.slice(0, 40)} isn't part of a grammar; it's left out.` });
   const language = plain(value.language);
-  if (!LANGUAGE_CODE.test(language) || !Object.hasOwn(LANGUAGES, language)) return error("language", `language "${language.slice(0, 20)}" isn't one Lexicommons knows.`), done(null);
+  if (!LANGUAGE_CODE.test(language) || !Object.hasOwn(LANGUAGES, language)) return error("language", `language "${language.slice(0, 20)}" isn't one Langy knows.`), done(null);
   const revision = value.revision;
   if (!Number.isInteger(revision) || revision < 1) error("revision", "revision must be a whole number, 1 or more.");
   if (!isObject(value.patterns)) return error("patterns", "patterns must be { id: { name, about, after, source } }."), done(null);
@@ -453,7 +453,7 @@ export function grammarCatalogueProblems(catalogue) {
   if (!isObject(catalogue.grammar)) return ["grammar must be an object: { <lang>: { revision, version, url, patterns } }."];
   return Object.keys(catalogue.grammar)
     .filter((lang) => !grammarRef(catalogue, lang) || !Object.hasOwn(LANGUAGES, lang))
-    .map((lang) => `grammar.${lang.slice(0, 20)} must be { revision (2 or more), version, url: ${grammarUrl("<lang>", "<version>")}, patterns } for a language Lexicommons knows.`);
+    .map((lang) => `grammar.${lang.slice(0, 20)} must be { revision (2 or more), version, url: ${grammarUrl("<lang>", "<version>")}, patterns } for a language Langy knows.`);
 }
 
 // ---------- suggestions (Explore, and your AI's suggest_pattern) ----------
@@ -570,7 +570,7 @@ export function suggestedSource({ knows, via, kind, before, at }) {
   return {
     by: `${who[0].toUpperCase()}${who.slice(1)}, in Explore`,
     ...(via === "ai" ? { drafted: "with their AI" } : {}),
-    accepted: "an admin of Lexicommons",
+    accepted: "an admin of Langy",
     at,
     ...(kind === "fix" && before?.source?.by ? { note: `A fix to what ${before.source.by} wrote.` } : {}),
   };

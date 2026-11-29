@@ -1,6 +1,6 @@
 // Your own storage keeping what's yours the same on every device (storage.js: Google Drive's hidden app-data folder,
-// Dropbox's Apps/Lexicommons, OneDrive's app folder). The connection lives on the device, and nothing passes through
-// Lexicommons' server.
+// Dropbox's Apps/Langy, OneDrive's app folder). The connection lives on the device, and nothing passes through
+// Langy's server.
 // Each kind of data registers itself (registerSync) and gives its records by key: { at, value } for what's there, or
 // { at, gone: true, about? } for a deletion, so a sync never brings it back (about: what the kind needs to order it).
 // Deletions are kept for good: they're small, and a device away for months mustn't bring back what was deleted.

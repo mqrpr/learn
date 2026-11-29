@@ -156,7 +156,7 @@ await test("the sides: English fronts change places, a deck says its language by
   same(languagesNamed("Germany trip"), [], "a word that only starts like a language's name");
 });
 
-await test("every language it can name is one Lexicommons knows", () => {
+await test("every language it can name is one Langy knows", () => {
   const unknown = DETECTABLE.filter((code) => !Object.hasOwn(LANGUAGES, code));
   same(unknown, []);
 });
@@ -441,10 +441,10 @@ await test("the report counts each game once per card that has it", async () => 
   same(itemOthers(pack.items)(pack.items[0]).means, 4);
 });
 
-// A deck in a language Lexicommons doesn't list (12 Nov 2026, packs in any language, part 4).
+// A deck in a language Langy doesn't list (12 Nov 2026, packs in any language, part 4).
 const BURMESE_DECK = { deck: "Burmese words", types: [decks.BASIC], notes: [["ရေ", "water"], ["ကော်ဖီ", "coffee"], ["မင်္ဂလာပါ", "hello"], ["ရေသောက်ချင်တယ်။", "I want to drink water."], ["ကော်ဖီသောက်ချင်တယ်။", "I want to drink coffee."], ["နေကောင်းလား။", "Are you well?"]].map((fields) => ({ fields })) };
 
-await test("a deck in a language Lexicommons doesn't list: how its cards suggest it's written, each guess its own", () => {
+await test("a deck in a language Langy doesn't list: how its cards suggest it's written, each guess its own", () => {
   same(guessDefinition(["ရေ", "မင်္ဂလာပါ", "ရေသောက်ချင်တယ်။", "ကော်ဖီသောက်ချင်တယ်။", "နေကောင်းလား။"]), { direction: "ltr", written: "unspaced", case: "any", ends: ["။"] }, "Burmese");
   same(guessDefinition(["מים", "אני שותה מים", "שלום", "בית"]), { direction: "rtl", written: "spaces", case: "any", ends: [] }, "Hebrew");
   same(guessDefinition(["ماء", "أشرب الماء", "مرحبا"]).direction, "rtl", "Arabic");
@@ -473,7 +473,7 @@ await test("a Burmese deck's pack carries its definition through the pack check,
   same(checked.errors, []);
   same(checked.pack.items.map((item) => item.text), ["ရေ", "ကော်ဖီ", "မင်္ဂလာပါ", "ရေသောက်ချင်တယ်။", "ကော်ဖီသောက်ချင်တယ်။", "နေကောင်းလား။"]);
   ok(!Object.hasOwn(LANGUAGES, "my"), "the check left Burmese in the registry");
-  // Without its definition, a code Lexicommons doesn't list is refused in words.
+  // Without its definition, a code Langy doesn't list is refused in words.
   const bare = checkPack(packOf(deck, { language: "my", from: "en", swap: false }).pack, { installed: [] });
   ok(bare.errors.length && /languageDef/.test(bare.errors[0].message), `without its definition: ${JSON.stringify(bare.errors)}`);
 });

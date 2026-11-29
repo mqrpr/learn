@@ -195,7 +195,7 @@ await stage("Google sign-up: the create step (name from Google), then the app", 
   await way("google").click();
   await page.waitForURL(`${BASE}/login/new`);
   assert((await page.locator('input[name="name"]').inputValue()) === "Ada Lovelace", "name filled in from Google");
-  assert(await page.getByText("No Lexicommons account uses this yet").isVisible(), "says nobody uses it");
+  assert(await page.getByText("No Langy account uses this yet").isVisible(), "says nobody uses it");
   await shot("04-create-step");
   await page.fill('input[name="name"]', "Ada");
   await page.getByRole("button", { name: "Create account", exact: true }).click();
@@ -372,7 +372,7 @@ await stage("a GitHub sign-up; a Google already on another account can't be adde
   await page.getByRole("button", { name: "Add Google" }).click();
   await appReady();
   await page.locator('section.lx-ways[aria-label="Ways to sign in"]').waitFor();
-  assert((await settingsMessage()).includes("signs in to another Lexicommons account"), `message: ${await settingsMessage()}`);
+  assert((await settingsMessage()).includes("signs in to another Langy account"), `message: ${await settingsMessage()}`);
   assert((await me()).signins.length === 1, "not added");
   await shot("10-taken");
   const refused = await context.request.delete(`${BASE}/api/auth/ways/github/${bobId}`, { data: {} });

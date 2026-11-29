@@ -22,7 +22,7 @@ export function keepKind(device, { fresh = true, kept = KEPT_WITH_ACCOUNT } = {}
 /** Each one's words: { text, copy? (an address to copy), how? (a link to the steps) }. */
 export function keepWords(kind, { address = "lexicommons.com" } = {}) {
   if (kind === "in-app") return { text: `You're in another app's browser. What you do here stays inside that app: to keep your progress, open ${address} in Safari or your phone's own browser and start there.`, copy: address };
-  if (kind === "ios-browser") return { text: "Add Lexicommons to your Home Screen before you go on: tap Share, then Add to Home Screen, and start there. The Home Screen app keeps its own progress, so a lesson done here stays in this browser.", how: "#settings/install?from=today" };
+  if (kind === "ios-browser") return { text: "Add Langy to your Home Screen before you go on: tap Share, then Add to Home Screen, and start there. The Home Screen app keeps its own progress, so a lesson done here stays in this browser.", how: "#settings/install?from=today" };
   if (kind === "ios-app") return { text: "Did a lesson in Safari? It's still there, in Safari. This app keeps its own progress, so it starts fresh here." };
   return null;
 }

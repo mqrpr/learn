@@ -62,7 +62,7 @@ export class Banned extends LibraryError {}
 /** A day's allowance used up (429 in the app). */
 export class OverLimit extends LibraryError {}
 
-export const DEFAULT_POLICY = `How to work the Lexicommons report queue (the moderator's rules; an admin changes them with moderation_policy).
+export const DEFAULT_POLICY = `How to work the Langy report queue (the moderator's rules; an admin changes them with moderation_policy).
 
 You moderate what people share in Explore: packs of sentences for learning a language. Reports bring things to you;
 nothing is checked before it's shared. Work the queue oldest and worst first (mod_queue), one case at a time
@@ -94,7 +94,7 @@ nothing is checked before it's shared. Work the queue oldest and worst first (mo
   words: judge what the layers say as you'd judge a pack's sentences (mod_get { book } shows each sentence with them).
   Whether a book from an unknown source may go into Explore at all is an admin's (decide_shared_book), never yours.
 - When you're unsure, escalate rather than guess.
-Reports on Lexicommons' own packs go straight to an admin, not to you. Never ban anyone yourself: bans are an admin's.
+Reports on Langy's own packs go straight to an admin, not to you. Never ban anyone yourself: bans are an admin's.
 Never touch the library (library_*).`;
 
 /** A text field from a request, or undefined (a number or an object isn't text). */
@@ -321,7 +321,7 @@ export async function report(env: Env, reporterId: string, itemId: string, input
   }
   if (!results[0]!.meta.changes) throw guard.refusal();
   const hidden = Boolean(results[1]!.meta.changes);
-  return { reported: true, id, hidden, note: hidden ? "It's hidden now while it's looked at." : curated ? "Thanks: it's one of Lexicommons' own packs, so it's with an admin." : "Thanks: it's in the queue." };
+  return { reported: true, id, hidden, note: hidden ? "It's hidden now while it's looked at." : curated ? "Thanks: it's one of Langy's own packs, so it's with an admin." : "Thanks: it's in the queue." };
 }
 
 /** The reasons a correction or a request can be reported for: all but copyright (neither holds work of its own). */

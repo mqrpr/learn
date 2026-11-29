@@ -215,7 +215,7 @@ await stage("the home: the search, the lessons as the main card with Start or Co
 
 await stage("a topic's page starts the way Home does: what's about it alone, its first pack's card led by its first sentence with the one solid Add; its second its own card after it, its Add the quiet one; how much of each you know; learners' packs as rows; a whole card opens its pack", async () => {
   assert(topic, "no topic in Dutch has a pack about it alone");
-  // What the server lists for the topic: never a general pack (Lexicommons' own on many topics), and the count is what's listed.
+  // What the server lists for the topic: never a general pack (Langy's own on many topics), and the count is what's listed.
   assert(listed.every((item) => !item.curated || item.topics.length === 1), `a general pack on the topic: ${JSON.stringify(listed.filter((i) => i.curated && i.topics.length > 1).map((i) => i.id))}`);
   same(listed.length, topic.packs, "the topic's count, of what's listed on it");
   const own = listed.filter((item) => item.curated);

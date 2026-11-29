@@ -15,7 +15,7 @@ const PREFIX = "/api/packs/audio/";
 const TYPE = { mp3: "audio/mpeg", m4a: "audio/mp4" };
 /** The most a recording of yours can be (as the server takes them). */
 export const CLIP_BYTES = 2 * 1024 * 1024;
-const KEPT_AT = "X-Lexicommons-Kept-At";
+const KEPT_AT = "X-Langy-Kept-At";
 /** A clip kept this recently is never pruned: a change taking it may not have kept its recordings yet. */
 const GRACE = 3_600_000;
 /** The address a clip of yours is kept (and played) under. */

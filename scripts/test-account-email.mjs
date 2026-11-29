@@ -142,7 +142,7 @@ await test("five codes an hour for an account, the sixth refused, also when aske
 await test("an address on another account is refused once its code comes back (only the mailbox's owner learns it); replacing one tells the old", async () => {
   await add("u_ana", "ana@example.com");
   const theirs = await mail.startConfirm(env, "u_bo", "ana@example.com");
-  await refuses(() => mail.finishConfirm(env, "u_bo", theirs.id, codeIn(theirs.mail)), /on another Lexicommons account/, 409);
+  await refuses(() => mail.finishConfirm(env, "u_bo", theirs.id, codeIn(theirs.mail)), /on another Langy account/, 409);
   assert.equal(await mail.accountEmail(env, "u_bo"), null);
   const replaced = await add("u_ana", "ana.new@example.com");
   assert.equal(replaced.notice.to, "ana@example.com");
@@ -177,7 +177,7 @@ await test("getting back in: the right code opens the account once; the address 
   const opened = await mail.finishRecovery(env, asked.id, code);
   assert.equal(opened.userId, "u_bo");
   assert.equal(opened.notice.to, "bo@example.com");
-  assert.match(opened.notice.subject, /got back into Lexicommons/);
+  assert.match(opened.notice.subject, /got back into Langy/);
   await refuses(() => mail.finishRecovery(env, asked.id, code), /can't be used any more|isn't right/);
   const again = await mail.startRecovery(env, "bo@example.com");
   await mail.removeEmail(env, "u_bo");
@@ -232,7 +232,7 @@ await test("no email carries a link, and each says what the address is for: rece
   assert.ok(started.mail && !/receipt/i.test(started.mail.text), started.mail?.text);
   await mail.send(env, { to: "ana@example.com", ...mail.MAIL.confirm("123456", false) });
   const out = sent.at(-1);
-  assert.deepEqual(out.from, { email: "account@lexicommons.com", name: "Lexicommons" });
+  assert.deepEqual(out.from, { email: "account@lexicommons.com", name: "Langy" });
   assert.ok(out.html.includes("123456") && !/<script|href/i.test(out.html));
   // Text that looks like markup goes in as text.
   await mail.send(env, { to: "ana@example.com", subject: "x", text: "<b>hi</b> & <script>" });

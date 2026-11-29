@@ -43,7 +43,7 @@ const NOTES = {
   version: 1,
   pack: "path-xx",
   language: "nl",
-  source: { by: "Lexicommons", drafted: "gpt-6.1-sol", reviewed: "2 rounds", at: "2026-11-05" },
+  source: { by: "Langy", drafted: "gpt-6.1-sol", reviewed: "2 rounds", at: "2026-11-05" },
   items: {
     s1: { text: "Morgen ga ik.", words: [{ role: "time word" }, { role: "main verb", form: "form of gaan used with ik", why: "With Morgen first, ga comes next.", concept: "v2", differs: "English keeps I first" }, { role: "who does it", concept: "v2" }] },
     s2: { text: "Ik drink koffie.", words: [{ role: "who does it" }, { role: "main verb", concept: "present" }, { role: "what's being drunk" }] },
@@ -186,7 +186,7 @@ await test("the device: taken and kept, not fetched again; a changed file refuse
   eq(await notesOfItem({ id: "x", text: "x" }), null, "no pack");
 });
 
-const FORMS = { format: "lexicommons-forms", version: 1, language: "nl", source: { by: "Lexicommons", drafted: "gpt-6.1-sol" }, forms: { huis: { huizen: "plural of huis" }, gaan: { ga: "gaan with ik; with jij or je after the verb; also a command", gaat: "gaan with -t" } } };
+const FORMS = { format: "lexicommons-forms", version: 1, language: "nl", source: { by: "Langy", drafted: "gpt-6.1-sol" }, forms: { huis: { huizen: "plural of huis" }, gaan: { ga: "gaan with ik; with jij or je after the verb; also a command", gaat: "gaan with -t" } } };
 
 await test("a language's forms: every refusal; the same bytes for the same input; a line by the word as it's written, with its punctuation and capital off", () => {
   const { forms, errors } = checkForms(FORMS);

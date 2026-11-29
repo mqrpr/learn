@@ -285,7 +285,7 @@ await stage("the pack to add next's cover is drawn, not a held place: for the le
   // Another new learner: Explore opened, then another tab (Explore kept, off the page), lesson 1 done there, then Explore again with no reload.
   // The kept home is drawn again with its pick while it's off the page; its cover's drawing loads then, and must still be in it when the page
   // comes back (11 Nov 2026: ui.arrive leaves a place off the page alone, and the cover stayed a blank held place until a reload).
-  // Its home as the live one is: the pack to add next is the server's featured pack, one of Lexicommons' own, and stands on no shelf before
+  // Its home as the live one is: the pack to add next is the server's featured pack, one of Langy's own, and stands on no shelf before
   // lesson 1, so its cover's drawing is first asked for when the home is drawn again. (This check's own pick heads a curated shelf, shown
   // before lesson 1, and its drawing was in memory by then: the stage passed on the fault.)
   const kept = account("Explore Kept Tab");
@@ -1050,7 +1050,7 @@ await stage("a library pack's recordings: its page says recorded, and credits ea
   const installed = BUILT_IN.filter((b) => b.language === NL.language).map((b) => ({ ...b, builtIn: true }));
   const pack = format.checkPack({ ...NL, id: "library-recorded", name: "A recorded library pack" }, { installed }).pack;
   const version = await format.packVersion(pack);
-  const manifest = { format: "lexicommons-audio", version: 2, pack: pack.id, language: pack.language, voices: { emma: { name: "Emma", locale: "nl-NL", license: "CC BY 4.0", credit: "Emma, a synthetic voice made with ElevenLabs for Lexicommons", items: {}, words: {} } } };
+  const manifest = { format: "lexicommons-audio", version: 2, pack: pack.id, language: pack.language, voices: { emma: { name: "Emma", locale: "nl-NL", license: "CC BY 4.0", credit: "Emma, a synthetic voice made with ElevenLabs for Langy", items: {}, words: {} } } };
   const audio = audioFormat.audioUrl(pack.id, version, await audioFormat.audioVersion(manifest));
   const put = (key, text) => r2.put("lexicommons-library", key, text, "application/json");
   await put(format.packKey(pack.id, version), format.packText(pack));
@@ -1064,9 +1064,9 @@ await stage("a library pack's recordings: its page says recorded, and credits ea
   await page.goto(`${BASE}/app/#explore/item/library-recorded`);
   await page.locator('[data-part="group-note"]', { hasText: /^Recordings:/ }).waitFor();
   const text = await page.locator('[data-part="page"]').innerText();
-  assert(text.includes("Recordings: Emma, a synthetic voice made with ElevenLabs for Lexicommons (CC BY 4.0).") && /recorded/.test(text), "recorded, and the voice credited");
+  assert(text.includes("Recordings: Emma, a synthetic voice made with ElevenLabs for Langy (CC BY 4.0).") && /recorded/.test(text), "recorded, and the voice credited");
   await page.screenshot({ path: join(OUT, "12-recorded-library-pack.png"), fullPage: true });
-  // Lexicommons' own pack is studied as published: a follow asking for community corrections is kept as published,
+  // Langy's own pack is studied as published: a follow asking for community corrections is kept as published,
   // and its More has no switch.
   eq((await http(learner, "POST", "/api/community/items/library-recorded/follow", { corrections: "community" })).body.corrections, "published", "a library pack's follow: as published");
   await page.reload();

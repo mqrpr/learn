@@ -1,4 +1,4 @@
-// Lexicommons motion. Every animation is decoration on a UI that is already in its final state, so motion never
+// Langy motion. Every animation is decoration on a UI that is already in its final state, so motion never
 // blocks anyone. The rules, which every helper here enforces on its own:
 //
 // 1. State and layout change first, instantly. Nothing waits for an animation: no awaiting one before the next step,

@@ -35,7 +35,7 @@ const ok = (cond, what) => {
 };
 const eq = (a, b, what = "") => ok(JSON.stringify(a) === JSON.stringify(b), `${what ? `${what}: ` : ""}${JSON.stringify(a)} ≠ ${JSON.stringify(b)}`);
 
-// Two of Lexicommons' packs: a band this device has from before, and one it never had. Both checked as the library keeps them.
+// Two of Langy's packs: a band this device has from before, and one it never had. Both checked as the library keeps them.
 const builtIn = BUILT_IN.map((pack) => ({ ...pack, builtIn: true }));
 const raw = JSON.parse(readFileSync(join(HERE, "fixtures/packs/check-nl.json"), "utf8"));
 const band = checkPack(raw, { installed: builtIn }).pack;
@@ -81,7 +81,7 @@ await test("the catalog makes the band opt-in: this device keeps it, its sentenc
   eq(kindOf(other.id), undefined, "the pack it never had isn't brought");
 });
 
-await test("once the account's follows list it: a followed pack of Lexicommons' own, nothing lost, nothing followed again", async () => {
+await test("once the account's follows list it: a followed pack of Langy's own, nothing lost, nothing followed again", async () => {
   const entry = catalogue.packs.nl.find((one) => one.id === band.id);
   follows = [{ id: band.id, version: entry.version, url: entry.url, corrections: "published" }];
   await packs.syncLibraryPacks();

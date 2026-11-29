@@ -4,9 +4,9 @@
 //                 change's place in the relay, account: the account whose relay it came through, study/pack-inbox.js)
 //   public packs  { id: "library:<pack id>", pack, source: { kind, id, version, language, corrections? }, fixes?, addedAt,
 //                 changedAt }: a copy of a pack in the open library (/library/packs/<id>/<version>/pack.json), kept so
-//                 studying works offline. kind: default (Lexicommons' own, listed in the catalog for the language you're
+//                 studying works offline. kind: default (Langy's own, listed in the catalog for the language you're
 //                 learning, everyone has them) or follow (one you follow: from the follows source the community section
-//                 registers, setFollowsSource; own: true when it's one of Lexicommons' opt-in packs, added in Explore). corrections: "community" when you follow it with community corrections;
+//                 registers, setFollowsSource; own: true when it's one of Langy's opt-in packs, added in Explore). corrections: "community" when you follow it with community corrections;
 //                 then fixes ({ version, fixes }) are its open fixes from Explore, kept beside the copy as published, and
 //                 studying sees the copy with the most-liked fix per piece in it (study/pack-corrections.js). audio:
 //                 { url, manifest }, its recordings when its catalog entry (or follow) names them (pack-audio.js: checked
@@ -87,8 +87,8 @@ let lastSync = 0;
 let lastRecordings = 0;
 let watching = false;
 let followsSource = null; // () => Promise<[{ id, version }]>: the packs you follow (the community section's)
-let followAdder = null; // (id) => Promise: follows one of Lexicommons' packs for this account, as Explore's Add does
-const optInSeen = new Set(); // Lexicommons' opt-in packs the catalog listed, this visit (sync)
+let followAdder = null; // (id) => Promise: follows one of Langy's packs for this account, as Explore's Add does
+const optInSeen = new Set(); // Langy's opt-in packs the catalog listed, this visit (sync)
 let lastLoad = null; // { checked, trusted, hashedAway, hashedHere, at }: what the last loadPacks did with the public packs
 let signedIn = null; // the account signed in (pack-inbox.js): a pack of yours made here is that account's
 let downloads = null; // { language, done, total }: public packs a sync is fetching that this device hasn't got yet
@@ -374,7 +374,7 @@ export async function packsBatch(fn) {
 
 const refuse = (id, errors) => {
   refused = [...refused.filter((entry) => entry.id !== id), { id, errors }];
-  console.warn(`Lexicommons: the pack "${id}" didn't pass the check, so it isn't used:`, errors);
+  console.warn(`Langy: the pack "${id}" didn't pass the check, so it isn't used:`, errors);
 };
 
 // A followed pack with community corrections, as studying sees it: worked out when its fixes arrive (sync) and at load,
@@ -388,14 +388,14 @@ function viewOf(record) {
     views.delete(record.id);
     return;
   }
-  // Checked against Lexicommons' own packs, as sharing is (never allPacks(), which reads these views). The fixes came
+  // Checked against Langy's own packs, as sharing is (never allPacks(), which reads these views). The fixes came
   // from the server: if working them in fails, the copy as published is used, and loading goes on.
   try {
     const { pack, applied } = communityOverlay(record.pack, record.fixes.fixes, { installed: defaultPacks().filter((p) => p.id !== record.pack.id) });
     views.set(record.id, { pack, applied });
   } catch (error) {
     views.delete(record.id);
-    console.warn(`Lexicommons: the community corrections for "${record.id}" couldn't be worked in, so the pack as published is used:`, error);
+    console.warn(`Langy: the community corrections for "${record.id}" couldn't be worked in, so the pack as published is used:`, error);
   }
 }
 
@@ -465,7 +465,7 @@ const lessonRefsOf = (refs, language) => {
   const defaults = refs.filter((ref) => !ref.optIn);
   return refs.some((ref) => "lessons" in ref) ? defaults.filter((ref) => ref.lessons > 0) : defaults.filter((ref) => ref.id === `path-${language}`);
 };
-// Whether a pack of Lexicommons' own with lessons in that language is on this device.
+// Whether a pack of Langy's own with lessons in that language is on this device.
 const lessonsHere = (language) => library.some((record) => record.source.kind === "default" && record.source.language === language && record.pack?.lessons?.length);
 /** How long a start waits for a language's lessons before it gives them up for now (lessonsComing): what's here is studied meanwhile. */
 export const LESSONS_WAIT = 15_000;
@@ -575,7 +575,7 @@ function orderLibrary() {
   library = [...inCatalogOrder(library.filter(isDefault), (r) => r.source.id, (r) => r.source.language), ...library.filter((record) => !isDefault(record))];
 }
 
-/** Lexicommons' own packs (the ones everyone has): the starter from the library once it's here, else the app's copy. */
+/** Langy's own packs (the ones everyone has): the starter from the library once it's here, else the app's copy. */
 function defaultPacks() {
   const fromLibrary = library.filter((record) => record.source.kind === "default").map(asPack);
   return inCatalogOrder([...bundled.map((pack) => fromLibrary.find((p) => p.id === pack.id) ?? pack), ...fromLibrary.filter((p) => !bundled.some((b) => b.id === p.id))]);
@@ -676,7 +676,7 @@ async function readAndCheck() {
   const failed = [];
   const fail = (record, errors) => {
     failed.push({ id: record.id, errors });
-    console.warn(`Lexicommons: the pack "${record.id}" on this device didn't pass the check, so it isn't used:`, errors);
+    console.warn(`Langy: the pack "${record.id}" on this device didn't pass the check, so it isn't used:`, errors);
   };
   // Public packs first (the defaults before what you follow), then yours, each checked against what came before it.
   const publicRecords = stored.filter((r) => r.id.startsWith(LIBRARY)).sort((a, b) => Number(b.source?.kind === "default") - Number(a.source?.kind === "default"));
@@ -776,7 +776,7 @@ export async function pruneRecordings({ now = Date.now() } = {}) {
 }
 
 /**
- * What content.js draws on: Lexicommons' own packs, then the public packs you follow, then yours (oldest first). One of yours that came
+ * What content.js draws on: Langy's own packs, then the public packs you follow, then yours (oldest first). One of yours that came
  * through the relay (your AI made it or changed it: its record's through, which never goes back) says so, relayed: study/path.js puts a pack
  * your AI made for its words next on your path.
  */
@@ -827,7 +827,7 @@ export const packProblems = () => refused.map((entry) => ({ ...entry }));
 
 /**
  * Adds a pack, or replaces yours with the same id, after checking it against everything else on the device. Returns
- * { ok: true, pack, warnings } or { ok: false, errors, warnings }; the id of a public pack (one of Lexicommons' own, or
+ * { ok: true, pack, warnings } or { ok: false, errors, warnings }; the id of a public pack (one of Langy's own, or
  * one you follow) is refused. change, through and account: the change from your AI it comes from, and whose (pack-inbox.js;
  * an undo gives the change before the one it undoes); left out, they stay as they were (a new pack is the signed-in
  * account's). applied: the change from your AI this save is (an undo's own id); without one, it's an edit made here.
@@ -1061,7 +1061,7 @@ export async function clearPacks() {
 /**
  * Makes sure this device has a public pack at the version a ref names: fetched, checked, its content hashed against
  * its version, and kept. Returns the problems ([] when it's here). A copy that's already at that version only takes
- * the new kind (a pack you follow that became one of Lexicommons' own).
+ * the new kind (a pack you follow that became one of Langy's own).
  */
 async function ensure(ref, kind) {
   const key = LIBRARY + ref.id;
@@ -1211,7 +1211,7 @@ function watchForSync() {
 
 let recordingsLook = null;
 /**
- * The recordings of Lexicommons' own packs here, as the catalog has them now, for the versions this device holds: one
+ * The recordings of Langy's own packs here, as the catalog has them now, for the versions this device holds: one
  * read of the catalog, nothing else fetched unless a pack's recordings changed (syncAudio). A new version of a pack
  * waits for the next sync. Resolves to the problems.
  */
@@ -1246,14 +1246,14 @@ export function setFollowsSource(fn) {
   followsSource = fn;
 }
 
-/** Sets how a sync follows one of Lexicommons' packs for the account (a default the catalog made opt-in: syncNow). */
+/** Sets how a sync follows one of Langy's packs for the account (a default the catalog made opt-in: syncNow). */
 export function setFollowAdder(fn) {
   followAdder = fn;
 }
 
 let syncedFor = null; // the language the last sync started on
 /**
- * Brings this device's public packs in line with the library: Lexicommons' own for the language you're learning
+ * Brings this device's public packs in line with the library: Langy's own for the language you're learning
  * (the catalog's packs.<language>) and the ones you follow (setFollowsSource; while that can't be read, they stay as
  * they are). New versions are fetched and checked; a copy that's no longer listed is removed (your evidence
  * from it stays). Offline, nothing changes. Resolves to { ok, defaults, follows, problems }.
@@ -1292,7 +1292,7 @@ async function syncNow() {
     sayLessons(language, false);
     return { ok: false, defaults: null, follows: null, problems: [] };
   }
-  // Lexicommons' own packs: the defaults every device has, and the opt-in ones a device has only once you add them.
+  // Langy's own packs: the defaults every device has, and the opt-in ones a device has only once you add them.
   const own = packRefs(catalogue, language);
   const defaults = own.filter((ref) => !ref.optIn);
   const optIn = new Set(own.filter((ref) => ref.optIn).map((ref) => ref.id));
@@ -1470,7 +1470,7 @@ export async function followPack(ref) {
   if (!isPackRef(ref)) return { ok: false, errors: [{ at: "ref", message: "A pack to follow is { id, version, url }, its url where that version lives." }] };
   if (allPacks().some((pack) => pack.id === ref.id && pack.origin?.kind === "yours")) return { ok: false, errors: [{ at: "id", message: `A pack of yours already has the id "${ref.id}".` }] };
   const kind = library.some((r) => r.id === LIBRARY + ref.id && r.source.kind === "default") ? "default" : "follow";
-  // One of Lexicommons' opt-in packs (the catalog's, as last read), added in Explore: kept as Lexicommons' own.
+  // One of Langy's opt-in packs (the catalog's, as last read), added in Explore: kept as Langy's own.
   const errors = await ensure(kind === "follow" && optInSeen.has(ref.id) ? { ...ref, own: true } : ref, kind);
   if (!errors.length && ref.corrections === "community") await refreshFixes(ref.id);
   if (!errors.length) changedEverywhere();
@@ -1677,7 +1677,7 @@ async function applySynced(newer) {
     if (value && !publicId) keepOwnLanguage(value.pack);
     const { pack, errors } = value && !publicId ? checkPack(value.pack, { installed: allPacks().filter((p) => p.id !== id) }) : { pack: null, errors: [] };
     if (!pack) {
-      if (errors.length) console.warn(`Lexicommons: the pack "${id}" from your storage didn't pass the check, so it isn't used:`, errors);
+      if (errors.length) console.warn(`Langy: the pack "${id}" from your storage didn't pass the check, so it isn't used:`, errors);
       turnedDown.push(id);
       continue;
     }

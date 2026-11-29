@@ -1,7 +1,7 @@
 // Dutch (lang/index.js has what each field means).
 
 // Who drafted and reviewed the series' patterns below (lang/grammar.js: every pattern says where it's from).
-const SERIES = { by: "Lexicommons' Dutch word series", drafted: "gpt-6.1-sol", reviewed: "3 rounds by gpt-6-astra, as a native-speaker teacher", at: "2026-11-02" };
+const SERIES = { by: "Langy's Dutch word series", drafted: "gpt-6.1-sol", reviewed: "3 rounds by gpt-6-astra, as a native-speaker teacher", at: "2026-11-02" };
 
 export default {
   name: "Dutch",

@@ -91,7 +91,7 @@ for (const scheme of ["light", "dark"]) {
     await page.locator('a[data-t="site.start"]').first().tap();
     await page.waitForURL(/\/login\?new=1/, { timeout: 15_000 });
     await page.waitForSelector("#register");
-    // Its heading is the page's own (the public page has just said what Lexicommons is): no headline again over it.
+    // Its heading is the page's own (the public page has just said what Langy is): no headline again over it.
     const heads = await page.locator("h1").allInnerTexts();
     assert(heads.length === 1 && heads[0] === "Create your account" && (await page.locator('.lx-signin-ways > h1[data-part="page-title"]').count()) === 1, `the page's headings: ${JSON.stringify(heads)}`);
     assert(!(await page.locator(".lx-signin-lead").count()), "the public page's headline again over the form");

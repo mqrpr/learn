@@ -432,7 +432,7 @@ await stage("a default pack (the built-in starter): published, its file its vers
   const text = await (await fetch(`${BASE}${ref.url}`)).text();
   eq(sha256(text).slice(0, 12), ref.version, "the file served hashes to its version (the device refuses one that doesn't)");
   const listed = (await app(admin, "GET", `/api/community/items?lang=${starter.language}`)).body.items.find((i) => i.id === starter.id);
-  assert(listed && listed.by === "Lexicommons" && listed.curated && listed.version === ref.version, `Explore lists it as the library's: ${JSON.stringify(listed)}`);
+  assert(listed && listed.by === "Langy" && listed.curated && listed.version === ref.version, `Explore lists it as the library's: ${JSON.stringify(listed)}`);
   await stageAll(admin.tokens.admin, [file]);
   const again = await must(admin.tokens.admin, "library_check", { pack: file.sha256 });
   assert(!again.ok && /already the default/.test(again.problems[0].message), `the same version again: ${JSON.stringify(again.problems)}`);
@@ -464,7 +464,7 @@ await stage("a default pack's new version that drops a sentence needs confirm_re
 
 // The starter's recordings as the library takes them (scripts/packs/audio-v2.mjs), with their license and credit, and
 // once without (refused). The catalog's starter is the full one again first: its audio reads every sentence.
-const AUDIO_TERMS = ["--license", "CC BY 4.0", "--credit", "{name}, a synthetic voice made with ElevenLabs for Lexicommons"];
+const AUDIO_TERMS = ["--license", "CC BY 4.0", "--credit", "{name}, a synthetic voice made with ElevenLabs for Langy"];
 // Each set under its own folder name, as library_upload's script sends them from one folder.
 function audioFiles(name, terms) {
   const dir = join(OUT, name);
@@ -508,7 +508,7 @@ await stage("a default pack's recordings: refused without each voice's license a
   assert(ok.ok, `with its clips: ${JSON.stringify(ok.problems).slice(0, 400)}`);
   const published = await must(admin.tokens.admin, "library_publish", { audio: { pack: starter.id, manifest: licensed.manifest.sha256 }, note: "admin-check: the starter's recordings" });
   assert(published.published && published.what.clips === 82 && published.files.written === 83, `published: ${JSON.stringify(published).slice(0, 400)}`);
-  eq(Object.values(published.what.voices).map((v) => [v.name, v.license, v.credit]), [["Emma", "CC BY 4.0", "Emma, a synthetic voice made with ElevenLabs for Lexicommons"], ["Ido", "CC BY 4.0", "Ido, a synthetic voice made with ElevenLabs for Lexicommons"]], "each voice with its terms");
+  eq(Object.values(published.what.voices).map((v) => [v.name, v.license, v.credit]), [["Emma", "CC BY 4.0", "Emma, a synthetic voice made with ElevenLabs for Langy"], ["Ido", "CC BY 4.0", "Ido, a synthetic voice made with ElevenLabs for Langy"]], "each voice with its terms");
   audioRef = (await catalogue()).packs[starter.language].find((p) => p.id === starter.id);
   assert(/^\/library\/packs\/[a-z0-9-]+\/[0-9a-f]{12}\/audio\.[0-9a-f]{12}\.json$/.test(audioRef.audio ?? ""), `the entry names it: ${JSON.stringify(audioRef)}`);
   return { audio: audioRef.audio, clips: 82 };
@@ -525,8 +525,8 @@ await stage("the recordings published: served (a clip in byte ranges), Explore s
   const page = (await app(admin, "GET", `/api/community/items/${starter.id}`)).body;
   assert(page.item.badges.audio === true, `Explore's badge: ${JSON.stringify(page.item.badges)}`);
   eq(page.item.recordings, [
-    { name: "Emma", credit: "Emma, a synthetic voice made with ElevenLabs for Lexicommons", license: "CC BY 4.0" },
-    { name: "Ido", credit: "Ido, a synthetic voice made with ElevenLabs for Lexicommons", license: "CC BY 4.0" },
+    { name: "Emma", credit: "Emma, a synthetic voice made with ElevenLabs for Langy", license: "CC BY 4.0" },
+    { name: "Ido", credit: "Ido, a synthetic voice made with ElevenLabs for Langy", license: "CC BY 4.0" },
   ], "each voice credited on the pack's page");
   const ref = (await app(learner, "POST", `/api/community/items/${starter.id}/follow`)).body;
   eq(ref.audio, audioRef.audio, "a follow's ref carries the recordings");
@@ -599,7 +599,7 @@ await stage("an opt-in pack (opt_in): listed with optIn, a new version keeps it,
   const second = await entry();
   assert(second.optIn === true && second.version !== first.version, `still opt-in at its new version: ${JSON.stringify(second)}`);
   const listed = (await app(admin, "GET", `/api/community/items?lang=nl`)).body.items.find((i) => i.id === pack.id);
-  assert(listed && listed.by === "Lexicommons" && listed.curated, `Explore lists it as the library's: ${JSON.stringify(listed)}`);
+  assert(listed && listed.by === "Langy" && listed.curated, `Explore lists it as the library's: ${JSON.stringify(listed)}`);
   const ref = (await app(learner, "POST", `/api/community/items/${pack.id}/follow`)).body;
   eq([ref.id, ref.version], [pack.id, second.version], "a learner adds it (a follow, at the catalog's version)");
   await app(learner, "DELETE", `/api/community/items/${pack.id}/follow`);

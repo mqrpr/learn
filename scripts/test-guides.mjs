@@ -158,7 +158,7 @@ await test("get_pack_guide with a language: that language's pattern ids at its e
   assert.deepEqual([...new Set(shared)].filter((id) => !listed.includes(id)), [], "a pattern an example uses isn't listed");
   // A language of their own has no shared grammar: the guide with no pattern ids; a code that's no language's refused in words.
   const own = passes(await packs("get_pack_guide", { language: "und-x-sindarin" }), "get_pack_guide (und-x-sindarin)");
-  ok(!own.guide.includes("## Pattern ids") && own.guide.includes("## A language Lexicommons doesn't list"), "an own language's guide");
+  ok(!own.guide.includes("## Pattern ids") && own.guide.includes("## A language Langy doesn't list"), "an own language's guide");
   const refused = await packs("get_pack_guide", { language: "x-sindarin" });
   ok(!refused.ok && refused.text.includes("write it und-x-sindarin"), refused.text.slice(0, 200));
   return `${listed.length} Dutch pattern ids`;
@@ -177,8 +177,8 @@ await test("the pack guide's examples through the real tools: the whole new pack
   assert.ok(Object.keys(got.patterns ?? {}).some((id) => id === `${FULL.pack_id}.graag`), JSON.stringify(Object.keys(got.patterns ?? {})));
   passes(await packs("check_items", OTHER_GENDER), "check_items (the other gender)");
   passes(await packs("check_items", READINGS), "check_items (readings)");
-  passes(await packs("check_items", OWN_LANGUAGE), "check_items (a language Lexicommons doesn't list)");
-  const own = passes(await packs("create_pack", OWN_LANGUAGE), "create_pack (a language Lexicommons doesn't list)");
+  passes(await packs("check_items", OWN_LANGUAGE), "check_items (a language Langy doesn't list)");
+  const own = passes(await packs("create_pack", OWN_LANGUAGE), "create_pack (a language Langy doesn't list)");
   assert.equal(own.sentences, OWN_LANGUAGE.items.length);
   return `${FULL.items.length} + ${OWN_LANGUAGE.items.length} + 1 kept, 3 checked`;
 });
@@ -403,12 +403,12 @@ await test("their one message: add_text with the example's text, get_text's to_w
   return `text ${added.text_id}, ${got.to_weave.length} sentences to weave, woven as ${made.change_id}, no request`;
 });
 
-await test("every language a text can be woven into: its guide, saying whether Lexicommons' rules are tuned for it or the AI follows the general rules, its worked example, the mix check's footing", async () => {
+await test("every language a text can be woven into: its guide, saying whether Langy's rules are tuned for it or the AI follows the general rules, its worked example, the mix check's footing", async () => {
   const said = [];
   for (const code of WEAVE_LANGUAGES) {
     const { guide } = passes(await texts("get_weave_guide", { language: code }), `get_weave_guide ${code}`);
     const name = (await import(join(APP, "public/js/lang/index.js"))).LANGUAGES[code].name;
-    ok(guide.startsWith(`# Weaving a text into ${name}`) && guide.includes(`"Weave this into ${name} for me in Lexicommons"`), `${code}'s guide isn't ${name}'s`);
+    ok(guide.startsWith(`# Weaving a text into ${name}`) && guide.includes(`"Weave this into ${name} for me in Langy"`), `${code}'s guide isn't ${name}'s`);
     const footing = WEAVE_TUNED.includes(code) ? `For ${name}, that means the rules at the end carry` : `${name} is one of those: the rules at the end`;
     ok(guide.includes(footing), `${code}'s guide doesn't say its footing: ${footing}`);
     // What the mix check does for it, by its pronoun list: an empty one (its pronouns free words) says the pronoun check doesn't apply; none

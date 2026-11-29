@@ -135,7 +135,7 @@ const replyTurn = (seq, extra = {}) => ({
 });
 await test("the guide and the practice first, cacheable; the learner summary fitted; then the turns in runs", () => {
   const turns = [
-    { seq: 1, who: "app", type: "joined", client: "Lexicommons" },
+    { seq: 1, who: "app", type: "joined", client: "Langy" },
     replyTurn(2),
     { ...said(3, "Het was goed"), key: "k-secret-1", account: "u_123" },
     { seq: 4, who: "you", type: "hint", key: "k2" },
@@ -156,7 +156,7 @@ await test("the guide and the practice first, cacheable; the learner summary fit
   assert.deepEqual(JSON.parse(messages[6].content).card, { game: "choose", nl: "Ik ben moe.", en: "I'm tired." });
   assert.deepEqual(JSON.parse(messages[7].content), { continue: true });
   const all = JSON.stringify(messages);
-  for (const never of ["k-secret-1", "u_123", "joined", "Lexicommons\"", '"at":']) assert.ok(!all.includes(never), `a request carries ${never}`);
+  for (const never of ["k-secret-1", "u_123", "joined", "Langy\"", '"at":']) assert.ok(!all.includes(never), `a request carries ${never}`);
   // Control: the same check finds a value that is there.
   assert.ok(all.includes("Het was goed"));
 });

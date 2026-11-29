@@ -132,7 +132,7 @@ await test("a grammar that isn't one is refused in words, every problem at once"
     [{ ...base, format: "lexicommons-pack" }, `format must be "${GRAMMAR_FORMAT}"`],
     [{ ...base, version: 2 }, "version must be 1"],
     [{ ...base, language: "xx" }, 'language "xx" isn\'t one'],
-    [{ ...base, language: "__proto__" }, "isn't one Lexicommons knows"],
+    [{ ...base, language: "__proto__" }, "isn't one Langy knows"],
     [{ ...base, revision: 0 }, "revision must be a whole number"],
     [{ ...base, revision: 2.5 }, "revision must be a whole number"],
     [{ ...base, patterns: [] }, "patterns must be"],
@@ -337,7 +337,7 @@ await test("a grammar file that doesn't pass, or isn't what the catalog says, is
 });
 
 const moreOf = (grammar, concepts) => ({ format: "lexicommons-grammar-more", version: 1, language: grammar.language, concepts });
-const MORE = { explain: "The verb comes second.", examples: [{ text: "Morgen werk ik thuis.", means: "Tomorrow I'm working at home.", literal: "Tomorrow work I at-home.", marks: [0, 1] }], contrasts: [{ with: "English", says: "English keeps I before the verb." }, { with: "question", says: "A question starts with the verb." }], mistakes: [{ wrong: "Morgen ik werk thuis.", right: "Morgen werk ik thuis.", why: "the verb comes second" }], source: { by: "Lexicommons", note: "Open to correction." } };
+const MORE = { explain: "The verb comes second.", examples: [{ text: "Morgen werk ik thuis.", means: "Tomorrow I'm working at home.", literal: "Tomorrow work I at-home.", marks: [0, 1] }], contrasts: [{ with: "English", says: "English keeps I before the verb." }, { with: "question", says: "A question starts with the verb." }], mistakes: [{ wrong: "Morgen ik werk thuis.", right: "Morgen werk ik thuis.", why: "the verb comes second" }], source: { by: "Langy", note: "Open to correction." } };
 
 await test("a pattern may carry a short name and the rule in a sentence, kept through a check, and a change to either counts as a change", async () => {
   const { checkGrammar, grammarChanges, grammarVersion, seedGrammar, GRAMMAR_LIMITS } = grammarJs;

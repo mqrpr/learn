@@ -498,7 +498,7 @@ if (STATE === "public") {
   });
 
   await stage(PLAN ? "the pricing page: /pricing is it, its other spellings lead there or nowhere, and it never names the company" : "no pricing page: no spelling of it answers with the page", async () => {
-    const isPage = (r) => r.status === 200 && r.text.includes("<title>Pricing · Lexicommons</title>");
+    const isPage = (r) => r.status === 200 && r.text.includes("<title>Pricing · Langy</title>");
     const seen = {};
     for (const path of PRICING_SPELLINGS) {
       const r = await raw("GET", path);
@@ -552,7 +552,7 @@ if (STATE === "public") {
       const r = await raw("GET", "/", { headers: { "User-Agent": agent } });
       assert(r.status === 200, `${agent}: ${r.status}`);
       const meta = (key) => new RegExp(`<meta (?:property|name)="${key}" content="([^"]*)"`).exec(r.text)?.[1];
-      assert(meta("og:title") === "Lexicommons: learn a language for free", `og:title: ${meta("og:title")}`);
+      assert(meta("og:title") === "Langy: learn a language for free", `og:title: ${meta("og:title")}`);
       assert(meta("og:description")?.length > 40, "og:description");
       assert(meta("og:url") === "https://lexicommons.com/", `og:url: ${meta("og:url")}`);
       assert(meta("twitter:card") === "summary_large_image", "twitter:card");

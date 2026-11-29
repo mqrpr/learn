@@ -188,7 +188,7 @@ await test("a clean weave: relayed as a change of kind weave (its title, languag
   assert.deepEqual(inbox.map((c) => [c.kind, c.textId]), [["weave", BOOK.id]], JSON.stringify(inbox.map((c) => [c.kind, c.textId, c.id])));
   const file = await T.serveTextFile(env, USER, relayed.change_id, "weave");
   assert.equal(file.status, 200);
-  assert.equal(file.headers.get("X-Lexicommons-Type"), "application/json");
+  assert.equal(file.headers.get("X-Langy-Type"), "application/json");
   assert.deepEqual(JSON.parse(await file.text()), WEAVE);
   assert.equal((await T.serveTextFile(env, OTHER, relayed.change_id, "weave")).status, 404, "another account got the file");
 });

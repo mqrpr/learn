@@ -61,13 +61,13 @@ export const TEXT_REFUSALS: { id: string; says: string; fix: string }[] = [
 export function textGuide(): string {
   return `# Adding a text to their reading library
 
-Lexicommons' Read tab is where they read texts in the language they're learning, with help on each word they don't
+Langy's Read tab is where they read texts in the language they're learning, with help on each word they don't
 know yet. You can add a text there: a book from their computer, a page from the web, or a text you write for them.
 It goes to every device of theirs and stays there: it's theirs alone, never shared.
 
 ## The steps
 1. get_learner: their language and level, and the words they know (for a text you write). It's empty until their app has opened
-   Practice with you: then list_packs says which language they're learning (the language of Lexicommons' own packs on their devices),
+   Practice with you: then list_packs says which language they're learning (the language of Langy's own packs on their devices),
    study_summary what they've studied once their app has opened with you connected, and if both are empty, ask them, and write as for a
    beginner.
 2. Write the text, or get the file they want (below: what makes a good one).
@@ -150,7 +150,7 @@ ${TEXT_REFUSALS.map(({ says, fix }) => `- ${says}: ${fix}`).join("\n")}
 ## After adding
 
 It shows in Read among their texts, on every device of theirs. add_text says which devices it's on its way to; a device
-that's closed takes it the next time Lexicommons opens (it waits 7 days). get_text with its text_id says where it
+that's closed takes it the next time Langy opens (it waits 7 days). get_text with its text_id says where it
 arrived, or why a device couldn't read it. list_texts shows everything in their library. remove_text takes one away
 (each device keeps it 7 days), and undo_text_change undoes a text's latest change, here or with Undo in their app.
 

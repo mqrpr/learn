@@ -82,7 +82,7 @@ export async function readBugReport(request: Request): Promise<BugInput> {
   return { text: field("text"), context, screenshot };
 }
 
-/** What's kept of what came along: lx/bug-rules.js cleanContext, its languages ones Lexicommons knows, and the browser from the request. */
+/** What's kept of what came along: lx/bug-rules.js cleanContext, its languages ones Langy knows, and the browser from the request. */
 export function contextOf(input: unknown, userAgent: string) {
   const context = cleanContext(input);
   return {

@@ -30,7 +30,7 @@ export const PLAN = {
   // A trial can still be set on a subscription by hand in Stripe, and is handled as one (once per account and per card).
   /** The in-app AI's monthly allowance, in millionths of a dollar of the provider's reported cost: the plan's, and a trial's in all. */
   allowance: { plan: 2_000_000, trial: 500_000 },
-  /** After the plan ends, Lexicommons Cloud stays readable this long, then goes. */
+  /** After the plan ends, Langy Cloud stays readable this long, then goes. */
   readOnlyDays: 30,
   signatureTolerance: 300, // seconds
 };

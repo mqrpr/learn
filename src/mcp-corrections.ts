@@ -81,7 +81,7 @@ export function registerCorrectionTools(server: McpServer, env: Env, roles: Set<
       title: "Answer corrections on a pack",
       annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: false },
       description:
-        "Accepts or declines corrections on one of the person's own packs (an admin: on any pack, and only an admin on Lexicommons' own). accept: correction ids (fixes): they go into one new version together, checked as any version is, its note naming who suggested them; its followers get it, and so does the author's own pack on their devices (through the relay, with Undo there; ownerCopy says whether it did, and why not). decline: [{ id, why }] (a flag too). note: added to the version's note. Read them first with list_corrections.",
+        "Accepts or declines corrections on one of the person's own packs (an admin: on any pack, and only an admin on Langy's own). accept: correction ids (fixes): they go into one new version together, checked as any version is, its note naming who suggested them; its followers get it, and so does the author's own pack on their devices (through the relay, with Undo there; ownerCopy says whether it did, and why not). decline: [{ id, why }] (a flag too). note: added to the version's note. Read them first with list_corrections.",
       inputSchema: z.object({
         id: itemId,
         accept: z.array(correctionId).max(50).optional(),

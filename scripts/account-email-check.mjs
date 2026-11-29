@@ -239,7 +239,7 @@ if (OFF) {
     await page.click('#recover-email button[type="submit"]');
     await page.locator("#recover-code").waitFor({ state: "visible", timeout: 5000 });
     const { code, subject } = await codeFor(address, since);
-    assert(/get back into Lexicommons/.test(subject), subject);
+    assert(/get back into Langy/.test(subject), subject);
     const box = page.locator('#recover-code input[name="code"]');
     assert((await fontPx(box)) >= 16, "the code field is under 16px");
     await box.fill(code);
@@ -249,7 +249,7 @@ if (OFF) {
     assert((await userIdOf(page)) === anaId, "signed in, but not as the account with that address");
     let told = null;
     for (let i = 0; i < 40 && !told; i++) {
-      told = mailSince(since).find((m) => m.to === address && /got back into Lexicommons/.test(m.subject));
+      told = mailSince(since).find((m) => m.to === address && /got back into Langy/.test(m.subject));
       if (!told) await page.waitForTimeout(200);
     }
     assert(told, "the address wasn't told it was used");

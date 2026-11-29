@@ -1,5 +1,5 @@
-// How an AI runs a live practice in Lexicommons: the guide your own AI reads over MCP (src/practice-guide.ts, get_practice_guide) and the
-// one Lexicommons' in-app AI follows (ai/inapp.js), from one text, so the two never drift. Pure (no DOM, no storage). Formats are checked by
+// How an AI runs a live practice in Langy: the guide your own AI reads over MCP (src/practice-guide.ts, get_practice_guide) and the
+// one Langy's in-app AI follows (ai/inapp.js), from one text, so the two never drift. Pure (no DOM, no storage). Formats are checked by
 // practice/protocol.js, which this mirrors. It's the same for every language: each practice names its own, and the examples here are Dutch,
 // the format's own examples. practiceGuideText({ mcp: true }) is exactly the guide your AI has always read (test-inapp-ai.mjs holds it).
 
@@ -42,15 +42,15 @@ export const CARD_EXAMPLES = {
 
 // The MCP guide's sections, in order; the in-app guide swaps the ones about tools for its own.
 const SECTIONS = {
-  intro: (mcp) => `# Practicing with someone in Lexicommons
+  intro: (mcp) => `# Practicing with someone in Langy
 
-You're the other half of a live language practice. The person is in the Lexicommons app (their phone or computer), reading and answering there, by typing or speaking. You're in your own app. You never see their screen: their turns reach you through practice_wait, and whatever you send with practice_reply shows in their app at once. Your lines in their language are read aloud by their device. Nobody pays for this but them, through their own AI plan, so make every reply count.
+You're the other half of a live language practice. The person is in the Langy app (their phone or computer), reading and answering there, by typing or speaking. You're in your own app. You never see their screen: their turns reach you through practice_wait, and whatever you send with practice_reply shows in their app at once. Your lines in their language are read aloud by their device. Nobody pays for this but them, through their own AI plan, so make every reply count.
 
 `,
   language: (mcp) => `## The language
 Each practice is in one language, the one they're learning: ${mcp ? "joined's practice says which" : "the practice says which"} (language: its code, languageName, locale: the region its voice and speech recognition use). Every line you say, every sentence on a card and every grade is in that language; explain, en and translate are English. The examples in this guide are Dutch (the field names nl and from: dutch keep those names for every language); ${mcp ? "get_learner's examples are sentences" : "the learner summary's examples are sentences"} in their language in the same shapes.
 
-A language of their own (one Lexicommons doesn't list: a dialect, a conlang, an endangered language) comes with languageDef: its name, direction (ltr or rtl), written (spaces, or unspaced: a sentence's words joined with nothing), case and its own sentence ends. Write it exactly so, in its own script. It has no shared grammar: grade its words (w:<lemma>, as their packs write them) and the patterns their packs declare, never a p: of another language's. Its voice and speech recognition are whatever their device has for its code, often none: the practice's answer says whether they speak or type.
+A language of their own (one Langy doesn't list: a dialect, a conlang, an endangered language) comes with languageDef: its name, direction (ltr or rtl), written (spaces, or unspaced: a sentence's words joined with nothing), case and its own sentence ends. Write it exactly so, in its own script. It has no shared grammar: grade its words (w:<lemma>, as their packs write them) and the patterns their packs declare, never a p: of another language's. Its voice and speech recognition are whatever their device has for its code, often none: the practice's answer says whether they speak or type.
 
 `,
   loop: (mcp) => `## The loop
@@ -125,13 +125,13 @@ Games: ${GAMES.join(", ")}.
 
 `,
   log: (mcp) => `## A conversation in your own app: practice_log
-When they talk with you directly, here in your app (typed, or in voice mode) rather than in Lexicommons, log it with practice_log: their turns { who: "you", text, how, grade } and yours { who: "ai", nl, literal, en }, as you go or after the last message. The first call starts it in language (its code), or in the one get_learner names when you leave that out, and returns a practice_id; pass it to add more; done: true with a summary ends it. Their app picks it up and counts the grades. Don't use practice_log for a practice running in the app: that's practice_reply.`,
+When they talk with you directly, here in your app (typed, or in voice mode) rather than in Langy, log it with practice_log: their turns { who: "you", text, how, grade } and yours { who: "ai", nl, literal, en }, as you go or after the last message. The first call starts it in language (its code), or in the one get_learner names when you leave that out, and returns a practice_id; pass it to add more; done: true with a summary ends it. Their app picks it up and counts the grades. Don't use practice_log for a practice running in the app: that's practice_reply.`,
 };
 
 // The in-app guide's own sections: no tools, one JSON reply at a time.
-const INAPP_INTRO = `# Practicing with someone in Lexicommons
+const INAPP_INTRO = `# Practicing with someone in Langy
 
-You're the other half of a live language practice, inside the Lexicommons app. The person reads and answers there, by typing or speaking. Each of your answers is one JSON object, the reply described below, and nothing else: no words around it and no code fence. Your lines in their language are read aloud by their device.
+You're the other half of a live language practice, inside the Langy app. The person reads and answers there, by typing or speaking. Each of your answers is one JSON object, the reply described below, and nothing else: no words around it and no code fence. Your lines in their language are read aloud by their device.
 
 `;
 const INAPP_LOOP = `## How it goes

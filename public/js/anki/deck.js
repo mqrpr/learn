@@ -346,7 +346,7 @@ export function packOf(deck, { language, from, swap = false, separator = " ", la
     name: deck.name,
     ...(deck.description ? { about: deck.description } : {}),
     language,
-    // A language Lexicommons doesn't list: how it's written, as the person said on the import's page (anki/own-language.js).
+    // A language Langy doesn't list: how it's written, as the person said on the import's page (anki/own-language.js).
     ...(languageDef ? { languageDef } : {}),
     from,
     topics: {},

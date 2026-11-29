@@ -1,6 +1,6 @@
 // The in-app AI: a live practice (every kind in practice/protocol.js) and Translate with AI, run on an OpenAI-compatible
 // chat API. Pure (no DOM, no storage, no network of its own): the device, with a key of your own, and the Worker, with
-// Lexicommons' key (the plan), build the same requests from here, read the same streams and check the same replies, so a
+// Langy's key (the plan), build the same requests from here, read the same streams and check the same replies, so a
 // key of your own gets exactly what the plan gets. What a model writes is untrusted: a reply is shown or counted only
 // after protocol.js's checks, the same ones your own AI's replies pass over MCP.
 
@@ -186,7 +186,7 @@ export const TRANSLATION_SCHEMA = {
 /**
  * A chat request's body. provider: one of PROVIDERS' ids; on OpenRouter it routes only to providers that keep nothing
  * (zero data retention, no collection) and that can follow the schema. user: an opaque id for the provider's abuse
- * tools (Lexicommons' key only; never an account id or a name).
+ * tools (Langy's key only; never an account id or a name).
  */
 export function chatBody({ provider = "openrouter", model, messages, schema, name, maxTokens, user, effort, stream = true }) {
   if (!PROVIDERS[provider]) throw new PracticeError(`Unknown provider: ${provider}.`);
@@ -347,7 +347,7 @@ export function modelJson(raw) {
   if (!body.startsWith("{")) {
     const start = body.indexOf("{");
     const end = body.lastIndexOf("}");
-    if (start < 0 || end <= start) throw new PracticeError("The AI's answer wasn't a reply Lexicommons can show.");
+    if (start < 0 || end <= start) throw new PracticeError("The AI's answer wasn't a reply Langy can show.");
     body = body.slice(start, end + 1);
   }
   try {
@@ -355,7 +355,7 @@ export function modelJson(raw) {
     if (!isObject(value)) throw new Error();
     return value;
   } catch {
-    throw new PracticeError("The AI's answer wasn't a reply Lexicommons can show.");
+    throw new PracticeError("The AI's answer wasn't a reply Langy can show.");
   }
 }
 
@@ -417,7 +417,7 @@ export function translateMessages({ from, to, text: typed, learning }) {
   if (!LANGUAGES[from] || !LANGUAGES[to] || from === to) throw new PracticeError("Translate needs two different languages.");
   const target = languageName(learning);
   const system = [
-    `You translate for someone learning ${target} in Lexicommons. Answer with one JSON object and nothing else: { translation, literal, note, alternatives }.`,
+    `You translate for someone learning ${target} in Langy. Answer with one JSON object and nothing else: { translation, literal, note, alternatives }.`,
     `- translation: what they typed, in ${languageName(to)}, the way people say it${LANGUAGES[to]?.locale ? ` (${LANGUAGES[to].locale})` : ""}: natural everyday speech.`,
     `- literal: the ${target} side in English words, in ${target}'s order, as chunks; the words that move (where English wouldn't put them) between asterisks. "Ik heb gisteren een boek gelezen." → ["I have", "*yesterday*", "a book", "*read*"].`,
     "- note: one short line of English on what a learner should notice (word order, a separable verb, a false friend), or leave it out.",

@@ -1,6 +1,6 @@
 // The rules of the app's own language (Settings → Language; shell/interface-language.js keeps the settings on the device and applies
 // them). Pure, no DOM, so Node's tests hold them (scripts/test-interface-language.mjs):
-// - which of the device's languages Lexicommons knows, the first run's first offers;
+// - which of the device's languages Langy knows, the first run's first offers;
 // - the settings as kept, and what they decide: the locale the app's words are shown in, and whether Grow is on;
 // - Grow: with the app's words in the language you speak, each message turns into the language you're learning once you know every word
 //   of it, counted and formatted in that language.
@@ -8,11 +8,11 @@ import { tokenize } from "../read/book-format.js";
 import { LANGUAGES } from "../lang/index.js";
 import { parseMessage } from "../lx/i18n.js";
 
-// A device's language tag as Lexicommons' code, where the two differ: older codes (Hebrew's iw), Filipino as Tagalog, Norwegian's
+// A device's language tag as Langy's code, where the two differ: older codes (Hebrew's iw), Filipino as Tagalog, Norwegian's
 // written standards as Bokmål.
 const ALIASES = { fil: "tl", iw: "he", in: "id", ji: "yi", no: "nb", nn: "nb" };
 
-/** A device's language tag ("en-GB", "pt-BR", "zh-TW") as the language Lexicommons knows it by, or null. */
+/** A device's language tag ("en-GB", "pt-BR", "zh-TW") as the language Langy knows it by, or null. */
 export function languageOfTag(tag) {
   let parsed;
   try {
@@ -26,7 +26,7 @@ export function languageOfTag(tag) {
   return Object.hasOwn(LANGUAGES, base) ? base : null;
 }
 
-/** The device's languages (navigator.languages) Lexicommons knows, each once, in the device's order. */
+/** The device's languages (navigator.languages) Langy knows, each once, in the device's order. */
 export function deviceLanguagesOf(tags) {
   const out = [];
   for (const tag of tags ?? []) {
@@ -46,7 +46,7 @@ export function settingOf(value) {
   };
 }
 
-/** The language you speak: as set, else the device's first one Lexicommons knows, else null (never assumed). */
+/** The language you speak: as set, else the device's first one Langy knows, else null (never assumed). */
 export const speakerOf = (setting, device) => setting.speak ?? device[0] ?? null;
 
 /** What App language can be set to: a shipped locale other than the language you speak, else null ("Same as I speak"). */

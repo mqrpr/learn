@@ -1,4 +1,4 @@
-// The AI apps that connect to Lexicommons, and their own marks (the AI page's Works with, the connection page's steps).
+// The AI apps that connect to Langy, and their own marks (the AI page's Works with, the connection page's steps).
 
 // The AI apps' own marks (Simple Icons 13.21.0, CC0 data; the marks are their makers'): Claude's in its color, OpenAI's (Codex) in the
 // page's ink, as OpenAI's brand page asks.

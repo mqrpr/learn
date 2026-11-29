@@ -20,9 +20,9 @@ const SENTENCE = {
   lang: "nl",
 };
 const PACKS = [
-  { title: "Dutch on the move", about: "Trains, trams and bikes: getting around", meta: "Dutch · A2 · 40 sentences · by Lexicommons", language: "nl" },
+  { title: "Dutch on the move", about: "Trains, trams and bikes: getting around", meta: "Dutch · A2 · 40 sentences · by Langy", language: "nl" },
   { title: "At the bakery", about: "Ordering, paying and small talk at the counter", meta: "Dutch · A1 · 24 sentences · by mila", language: "nl" },
-  { title: "Erste Schritte", about: "Hello, please, thank you, and the verb in second place", meta: "German · A1 · 40 sentences · by Lexicommons", language: "de" },
+  { title: "Erste Schritte", about: "Hello, please, thank you, and the verb in second place", meta: "German · A1 · 40 sentences · by Langy", language: "de" },
 ];
 const TOPICS = [
   ["Everyday life", "sun"],
@@ -42,7 +42,7 @@ export function exploreSection({ section, demo, states }) {
       ["German", el("span", {}, ui.languageFlag("de"), "German")],
       ["Spanish", el("span", {}, ui.languageFlag("es"), "Spanish")],
       ["French, larger (size lg)", el("span", {}, ui.languageFlag("fr", { size: "lg" }), "French")],
-      // A learner's own language (a pack of theirs in a language Lexicommons doesn't list) has no flag: its mark stands where one would.
+      // A learner's own language (a pack of theirs in a language Langy doesn't list) has no flag: its mark stands where one would.
       ["A language of your own (its mark)", el("span", {}, ui.languageMark("Sindarin"), "Sindarin")],
       ["A language of your own, larger", el("span", {}, ui.languageMark("Gronings", { size: "lg" }), "Gronings")],
     ]),
@@ -63,7 +63,7 @@ export function exploreSection({ section, demo, states }) {
     })(),
     demo(
       "One pack to start with, with a sentence from it",
-      ui.featuredPack({ kicker: "Start here", title: "Dutch word order", about: "Real, everyday sentences where Dutch puts the verb somewhere new.", meta: "Dutch · A1 · 13 sentences · by Lexicommons", language: "nl", href: "#design-explore", sample: ui.sentenceRow(SENTENCE), character: ui.character({ state: "present", size: 64, hidden: true }) }),
+      ui.featuredPack({ kicker: "Start here", title: "Dutch word order", about: "Real, everyday sentences where Dutch puts the verb somewhere new.", meta: "Dutch · A1 · 13 sentences · by Langy", language: "nl", href: "#design-explore", sample: ui.sentenceRow(SENTENCE), character: ui.character({ state: "present", size: 64, hidden: true }) }),
     ),
     states("A sentence from a pack", [
       ["on its own", ui.sentenceRow(SENTENCE)],

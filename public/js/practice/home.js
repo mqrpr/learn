@@ -130,7 +130,7 @@ function setup(page, kindId, nav) {
   const engine = { choice: "app", key: null, keyHere: Boolean(kept?.features?.ownKey) && ownKeyPresent(), plan: hostedReady(kept) };
   engine.choice = engine.keyHere ? "here" : engine.plan ? "plan" : "app";
   const who = el("div");
-  const tellYourAi = el("p", { class: "lx-small lx-muted" }, `Then tell your AI to practice ${learningName()} with you in Lexicommons. It joins as soon as you start, whichever of you is first.`);
+  const tellYourAi = el("p", { class: "lx-small lx-muted" }, `Then tell your AI to practice ${learningName()} with you in Langy. It joins as soon as you start, whichever of you is first.`);
   const drawWho = () => {
     tellYourAi.hidden = engine.choice !== "app";
     const options = [];

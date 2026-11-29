@@ -443,14 +443,14 @@ export function checkSummary(value, { language = "nl" } = {}) {
 }
 
 /**
- * The language a practice or a request is in: one Lexicommons lists, or a learner's own (a language it doesn't list, 12 Nov 2026) with its
+ * The language a practice or a request is in: one Langy lists, or a learner's own (a language it doesn't list, 12 Nov 2026) with its
  * definition, checked by a pack's rules (lang/index.js ownLanguageProblem) and kept with it, since the server knows such a language only
  * through it. → { language, languageDef? }, or a PracticeError saying what to send.
  */
 export function practiceLanguage(code, def) {
   const language = asText(code ?? "");
   if (isOurLanguage(language)) {
-    if (def !== undefined && def !== null) throw new PracticeError(`${LANGUAGES[language].name} is one Lexicommons knows: leave languageDef out.`);
+    if (def !== undefined && def !== null) throw new PracticeError(`${LANGUAGES[language].name} is one Langy knows: leave languageDef out.`);
     return { language };
   }
   if (def === undefined || def === null)
@@ -475,7 +475,7 @@ export function checkSettings(value) {
   // comes with its definition, and the practice keeps it.
   const { language, languageDef } = practiceLanguage(value.language ?? "nl", value.languageDef);
   // Their own language, the one they learn from: what the AI explains in and writes the summary in (English for one from before). One
-  // Lexicommons lists: the app's words are in it.
+  // Langy lists: the app's words are in it.
   const from = asText(value.from ?? "en");
   if (!isOurLanguage(from)) throw new PracticeError(`from must be one of ${ourLanguages().join(", ")}.`);
   return { kind, answer, minutes, topic: text(value.topic, LIMITS.topic, "topic"), language, ...(languageDef ? { languageDef } : {}), from };

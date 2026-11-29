@@ -1,4 +1,4 @@
-// Translate: what Lexicommons already knows of a language, searched both ways, every result with its source. No model
+// Translate: what Langy already knows of a language, searched both ways, every result with its source. No model
 // and no outside service: it finds what packs and books say, and says plainly when they don't. Pure, so the device
 // (translate.js, over what it has) and the server (src/translate.ts, over the library and Explore's shared packs) build
 // and search an index with the same code.
@@ -248,7 +248,7 @@ export function* buildIndexSteps(sources) {
   // a language has one: a lesson pack's order is about teaching and changes whenever lessons are rebuilt, and a shared pack could put
   // anything first. A language with no series goes by its other packs, lessons left out.
   const ranking = [...sources].filter((s) => s?.id && s.language && Object.hasOwn(LANGUAGES, s.language) && s.items).sort((a, b) => String(a.id).localeCompare(String(b.id)));
-  const isSeries = (s) => /^pack:words-/.test(s.id) && s.credit === "Lexicommons";
+  const isSeries = (s) => /^pack:words-/.test(s.id) && s.credit === "Langy";
   const withSeries = new Set(ranking.filter(isSeries).map((s) => s.language));
   for (const source of ranking) {
     if (withSeries.has(source.language) ? !isSeries(source) : /^pack:path-/.test(source.id)) continue;

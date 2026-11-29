@@ -1,7 +1,7 @@
-// Bring your own storage: Google Drive (the hidden app-data folder), Dropbox (Apps/Lexicommons) and OneDrive (its app
+// Bring your own storage: Google Drive (the hidden app-data folder), Dropbox (Apps/Langy) and OneDrive (its app
 // folder), called directly from the device. A site offers only what /api/me's stores lists: a copy on someone's own computer
 // has none (docs/self-host.md). Sign-in uses PKCE; the tokens stay in this browser. Google's code exchange and refresh go
-// through Lexicommons, because Google requires the client secret for web clients. OneDrive's do too once the site has its
+// through Langy, because Google requires the client secret for web clients. OneDrive's do too once the site has its
 // secret (/api/storage/config's onedrive.via "server"): Microsoft ends a single-page app's sign-in 24 hours after it's made,
 // and keeps a web app's 90 days from each use. Without it (via "browser") the device trades with Microsoft itself, as it
 // always did; a sign-in remembers which way it was made (via), and is renewed that way.
@@ -37,10 +37,10 @@ let configPromise = null;
 function config() {
   configPromise ??= fetch("/api/storage/config", { credentials: "same-origin" })
     .catch(() => {
-      throw new TypeError(navigator.onLine === false ? "You're offline. Try again once you're back." : "Lexicommons couldn't be reached. Try again in a moment.");
+      throw new TypeError(navigator.onLine === false ? "You're offline. Try again once you're back." : "Langy couldn't be reached. Try again in a moment.");
     })
     .then((r) => {
-      if (!r.ok) throw new Error("Lexicommons had a problem on its side. Try again in a moment.");
+      if (!r.ok) throw new Error("Langy had a problem on its side. Try again in a moment.");
       return r.json();
     })
     .catch((error) => {
@@ -176,7 +176,7 @@ export async function finishConnect(search) {
       throw new Error(
         response.status === 400
           ? `Microsoft refused the sign-in (${data.detail || data.error}).`
-          : "Lexicommons couldn't finish connecting OneDrive just now. Try connecting again in a while.",
+          : "Langy couldn't finish connecting OneDrive just now. Try connecting again in a while.",
       );
     }
     saveTokens("onedrive", { accessToken: data.accessToken, refreshToken: data.refreshToken, expiresAt: now + data.expiresIn * 1000, via: "server" });
@@ -245,7 +245,7 @@ async function accessToken(provider) {
       // Ended: Microsoft won't renew it (90 days unused, or taken back), or the site no longer has its secret, the only way to renew it.
       if (data.error === "invalid_grant" || data.error === "not_offered") throw ended("onedrive", tokens.refreshToken);
       throw new Error(
-        response.status === 401 ? "sign in to Lexicommons again to keep it syncing." : "Lexicommons couldn't reach it just now; it tries again in a while.",
+        response.status === 401 ? "sign in to Langy again to keep it syncing." : "Langy couldn't reach it just now; it tries again in a while.",
       );
     }
     fresh = { accessToken: data.accessToken, expiresIn: data.expiresIn, refreshToken: data.refreshToken };
@@ -524,7 +524,7 @@ const IMPL = { google, dropbox, onedrive };
 
 /** Writes a file: { version } (options.version: write only while it's at that version, null: only while there's none). */
 export const writeFile = (provider, name, blob, contentType = "application/octet-stream", options = {}) => IMPL[provider].write(name, blob, contentType, options);
-/** The files in Lexicommons' folder: [{ name, size, modified, version }]. */
+/** The files in Langy's folder: [{ name, size, modified, version }]. */
 export const listFiles = (provider) => IMPL[provider].list();
 export const readFile = (provider, name) => IMPL[provider].read(name);
 

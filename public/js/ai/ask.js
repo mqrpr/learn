@@ -84,7 +84,7 @@ function carried(about) {
 }
 
 // Why it couldn't go, in words: a fetch that never reached the server says only "Failed to fetch".
-const why = (error) => (error instanceof TypeError ? "Couldn't reach Lexicommons, so it wasn't sent. Try again when you're online." : error.message);
+const why = (error) => (error instanceof TypeError ? "Couldn't reach Langy, so it wasn't sent. Try again when you're online." : error.message);
 
 /**
  * The "…" and its menu for one thing on screen, and the line that says what happened. about: what it's about
@@ -110,7 +110,7 @@ export function askMenu({ about, thing, explain, subject, card, label = "Ask abo
       }),
     );
   };
-  // Undo, and again with Retry while it can't reach Lexicommons.
+  // Undo, and again with Retry while it can't reach Langy.
   const undo = async (request) => {
     try {
       await cancelRequest(request.id);

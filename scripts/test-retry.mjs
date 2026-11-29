@@ -36,7 +36,7 @@ Object.defineProperty(globalThis, "navigator", { value: { get onLine() { return 
 const { fetchRetrying, onReconnect, jittered, RETRIES, WINDOWS, MAX_RETRY_AFTER, RECONNECT_SPREAD, POLL_SPREAD } = await import(join(ROOT, "public/js/lx/retry.js"));
 
 const overloaded = (extra = {}, headers = { "Retry-After": "1" }) =>
-  new Response(JSON.stringify({ error: "Lexicommons is very busy for a moment. Try again in a few seconds.", code: "overloaded", ...extra }), {
+  new Response(JSON.stringify({ error: "Langy is very busy for a moment. Try again in a few seconds.", code: "overloaded", ...extra }), {
     status: 503,
     headers: { "Content-Type": "application/json", "Cache-Control": "no-store", ...headers },
   });

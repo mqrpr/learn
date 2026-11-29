@@ -1,7 +1,7 @@
 // The in-app AI on the plan (src/ai-hosted.ts, ai/hosted.js, practice/inapp-run.js), end to end on a LOCAL server, on a phone screen in
 // Chrome for Testing: an account without the plan gets none of it (Practice not offered, the server refusing); put on the plan (a
 // subscription row written into the local D1), the AI page's Practice row, the choice drawn in place (no layout shift), a practice
-// run on Lexicommons' key (the server's request to OpenRouter with ZDR, no data collection, the model at low effort and an opaque tag;
+// run on Langy's key (the server's request to OpenRouter with ZDR, no data collection, the model at low effort and an opaque tag;
 // the device sending only which practice; nothing from the page to any provider), a turn graded into evidence, the month's meter
 // moving by what OpenRouter said each call cost and the ledger holding no words, the month's included AI used up (said in words with no
 // Try again, nothing called) and back, the summary, Translate with AI's call, used up with a key of yours on the device (Carry on with
@@ -245,16 +245,16 @@ const layoutShifts = ({ buffered = false, push = false } = {}) =>
     { buffered, push },
   );
 
-await stage("the choice: Lexicommons AI, drawn with the page (no layout shift)", async () => {
+await stage("the choice: Langy AI, drawn with the page (no layout shift)", async () => {
   // Loaded fresh on this page, so the shifts counted are its own.
   await page.goto(`${BASE}/app/#practice/new/conversation`);
   await page.reload();
   await page.getByText("Who you'll practice with").waitFor();
   await page.waitForTimeout(1200); // the reads behind it come back
   const total = await layoutShifts({ buffered: true });
-  const selected = await page.locator('[aria-pressed="true"]', { hasText: "Lexicommons AI" }).count();
+  const selected = await page.locator('[aria-pressed="true"]', { hasText: "Langy AI" }).count();
   await shot("02-choice");
-  assert(selected === 1, `Lexicommons AI chosen (${selected})`);
+  assert(selected === 1, `Langy AI chosen (${selected})`);
   assert(await page.getByText("Then tell your AI").isHidden(), "no word of telling an AI app");
   // Control: something pushing the page down is seen.
   const control = await layoutShifts({ push: true });
@@ -263,10 +263,10 @@ await stage("the choice: Lexicommons AI, drawn with the page (no layout shift)",
   return `chosen; layout shift ${total} (the control's push: ${control.toFixed(3)})`;
 });
 
-await stage("a practice on Lexicommons' key: the opening streams in; the server's request is ZDR, no data collection, low effort, an opaque tag", async () => {
+await stage("a practice on Langy's key: the opening streams in; the server's request is ZDR, no data collection, low effort, an opaque tag", async () => {
   await page.getByRole("button", { name: "Start" }).click();
   await room().waitFor();
-  await page.locator('[data-part="chat-event"]', { hasText: "Lexicommons AI joined" }).waitFor();
+  await page.locator('[data-part="chat-event"]', { hasText: "Langy AI joined" }).waitFor();
   await page.locator('[data-part="chat-line"][data-variant="ai"]').first().waitFor({ timeout: 30_000 });
   if (!REAL) await page.locator('[data-part="chat-line"][data-variant="ai"]', { hasText: "Wat heb je gisteren gedaan?" }).first().waitFor();
   practiceId = await page.evaluate(async () => (await (await fetch("/api/practice")).json()).find((p) => p.state !== "ended")?.id);
@@ -281,7 +281,7 @@ await stage("a practice on Lexicommons' key: the opening streams in; the server'
     assert(b.provider?.zdr === true && b.provider?.data_collection === "deny" && b.provider?.require_parameters === true, `routing ${JSON.stringify(b.provider)}`);
     assert(b.model === "openai/gpt-6-luna" && b.reasoning?.effort === "low" && b.stream === true, "model, effort, stream");
     assert(/^[0-9a-f]{32}$/.test(b.user ?? "") && !JSON.stringify(b).includes(userId) && !JSON.stringify(b).includes(NAME), "an opaque tag, nothing of the account");
-    assert(/Practicing with someone in Lexicommons/.test(JSON.stringify(b.messages)), "the in-app guide, built on the server");
+    assert(/Practicing with someone in Langy/.test(JSON.stringify(b.messages)), "the in-app guide, built on the server");
   }
   assert(outside.length === 0, `the page reached outside: ${outside.slice(0, 3)}`);
   await shot("03-opened");
@@ -380,7 +380,7 @@ await stage("used up with a key of yours here: Carry on with your own key switch
   await page.goto(`${BASE}/app/#practice/new/conversation`);
   await page.reload();
   await page.getByText("Who you'll practice with").waitFor();
-  await page.getByRole("button", { name: "Lexicommons AI", exact: true }).click();
+  await page.getByRole("button", { name: "Langy AI", exact: true }).click();
   await page.getByRole("button", { name: "Start" }).click();
   await room().waitFor();
   await page.locator('[data-part="chat-line"][data-variant="ai"]').first().waitFor({ timeout: 30_000 });

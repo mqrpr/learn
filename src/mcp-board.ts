@@ -109,7 +109,7 @@ export function registerBoardTools(server: McpServer, env: Env, roles: Set<Role>
             content: {
               type: "text" as const,
               text:
-                `Find an open pack request in Lexicommons' Explore that you can do well${lang ? ` (in ${lang})` : ""}, and answer it.\n\n` +
+                `Find an open pack request in Langy's Explore that you can do well${lang ? ` (in ${lang})` : ""}, and answer it.\n\n` +
                 "Look at explore_requests (open, the most \"me too\" first), and pick one whose language you know well; explore_request shows what " +
                 "answers it already. Tell me which one you picked and why before you make anything. Then make the pack it asks for, at its level " +
                 "and on its topic (read get_pack_guide first; it goes to my packs, where I can look at it), share it in Explore with share_pack " +

@@ -45,7 +45,7 @@ export interface Pack {
   name: string;
   about?: string;
   language: string;
-  /** A language Lexicommons doesn't list: its definition (lang/index.js ownLanguageDef). */
+  /** A language Langy doesn't list: its definition (lang/index.js ownLanguageDef). */
   languageDef?: { name: string; direction: string; written: string; case: string; ends: string[] };
   from: string;
   topics: Record<string, string>;
@@ -131,11 +131,11 @@ async function catalogueNow(env: Env): Promise<{ packs?: Record<string, { id: st
 
 /** A language's default packs (the library's, and the app's built-in ones not among them): what everyone has. */
 /**
- * A pack's language: one of Lexicommons' own (no definition), or a language of the pack's own with its definition (lang/index.js
+ * A pack's language: one of Langy's own (no definition), or a language of the pack's own with its definition (lang/index.js
  * ownLanguageProblem, 12 Nov 2026). What's wrong in words, at the field your AI sent (language, language_def), or null.
  */
 function languageProblem(language: string, def: unknown): Problem | null {
-  if (isOurLanguage(language)) return def === undefined ? null : { at: "language_def", message: `${LANGUAGES[language as keyof typeof LANGUAGES].name} is one Lexicommons knows: leave language_def out.` };
+  if (isOurLanguage(language)) return def === undefined ? null : { at: "language_def", message: `${LANGUAGES[language as keyof typeof LANGUAGES].name} is one Langy knows: leave language_def out.` };
   const problem = ownLanguageProblem(language, def) as { at: string; message: string } | null;
   // Said as your AI's tools name it (language_def), not as the pack keeps it (languageDef).
   return problem ? { at: problem.at.replace(/^languageDef/, "language_def"), message: problem.message.replaceAll("languageDef", "language_def") } : null;
@@ -546,8 +546,8 @@ async function queue(
   if ((waiting?.n ?? 0) >= PACK_RELAY.waiting) {
     throw new LibraryError(
       source.startsWith("device:")
-        ? `${PACK_RELAY.waiting} changes are still on their way to your other devices. Open Lexicommons on them, then try again.`
-        : `${PACK_RELAY.waiting} changes are still on their way to their devices. Ask them to open Lexicommons on each device, then go on.`,
+        ? `${PACK_RELAY.waiting} changes are still on their way to your other devices. Open Langy on them, then try again.`
+        : `${PACK_RELAY.waiting} changes are still on their way to their devices. Ask them to open Langy on each device, then go on.`,
     );
   }
   const id = `chg_${randomId(12)}`;
@@ -845,7 +845,7 @@ export interface CreateInput {
   name: string;
   about?: string;
   language: string;
-  /** A language Lexicommons doesn't list: its definition (lang/index.js ownLanguageProblem). */
+  /** A language Langy doesn't list: its definition (lang/index.js ownLanguageProblem). */
   language_def?: unknown;
   pack_id?: string;
   items?: unknown[];
@@ -1024,7 +1024,7 @@ export async function queueOwnerChange(env: Env, ownerId: string, input: { packI
   }
   if (!next) return { ok: false, reason: "nothing", errors: [], warnings: [] };
   if (!isObject(next) || !Array.isArray(next.items)) return refused("revise must give back the pack.");
-  if (languageProblem(current.language, current.languageDef)) return refused("The pack's language isn't one Lexicommons knows, and it carries no definition of its own.");
+  if (languageProblem(current.language, current.languageDef)) return refused("The pack's language isn't one Langy knows, and it carries no definition of its own.");
   // Only items' pieces and the dictionaries may change: the rest of the pack stays the author's.
   for (const key of Object.keys({ ...current, ...next }) as (keyof Pack)[]) {
     if (key === "items" || (DICTIONARY_KEYS as readonly string[]).includes(key)) continue;
@@ -1072,7 +1072,7 @@ export async function queueOwnerChange(env: Env, ownerId: string, input: { packI
 
 const isoOf = (ms: number | null | undefined) => (ms ? new Date(ms).toISOString() : null);
 
-/** list_packs: every pack on each device of yours (yours, Lexicommons' own and the ones you follow), and the copies kept here. */
+/** list_packs: every pack on each device of yours (yours, Langy's own and the ones you follow), and the copies kept here. */
 export async function listPacks(env: Env, userId: string) {
   const now = Date.now();
   await tidy(env, userId, now);
@@ -1099,7 +1099,7 @@ export async function listPacks(env: Env, userId: string) {
     };
   });
   const theirs = new Map<string, { id: string; name: string; language: string; kind: string; items: number }>();
-  for (const d of deviceList) for (const p of d.packs) if (p.kind !== "yours") theirs.set(p.id, { id: p.id, name: p.name, language: p.language, kind: p.kind === "default" ? "Lexicommons'" : "followed", items: p.items });
+  for (const d of deviceList) for (const p of d.packs) if (p.kind !== "yours") theirs.set(p.id, { id: p.id, name: p.name, language: p.language, kind: p.kind === "default" ? "Langy's" : "followed", items: p.items });
   return {
     yours,
     public: [...theirs.values()],
@@ -1152,7 +1152,7 @@ const HOUR = 3_600_000;
 const PACK_AUDIO_PURPOSES = Object.keys(PACK_AUDIO_UPLOADS).map((format) => `pack-audio:${format}`);
 const claimedAt = (purpose: string) => Number(purpose.split(":")[1]);
 const inTransitMessage = () =>
-  `That's more recordings on their way to their devices at once than an account keeps (${Math.round(PACK_RELAY.audioInTransit / 1048576)} MB): ask them to open Lexicommons on each device, then go on.`;
+  `That's more recordings on their way to their devices at once than an account keeps (${Math.round(PACK_RELAY.audioInTransit / 1048576)} MB): ask them to open Langy on each device, then go on.`;
 
 /** A pack's recordings as they will be: the latest copy's, with the changes on their way after it (null for none). */
 async function audioNow(env: Env, userId: string, now: PackNow): Promise<Manifest | null> {

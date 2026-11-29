@@ -43,7 +43,7 @@ const copy = (value) => structuredClone(value);
 const ats = (value, options) => checkAudio(value, STARTER, options).errors.map((e) => e.at);
 const licensed = (audio) => {
   const out = copy(audio);
-  for (const voice of Object.values(out.voices)) Object.assign(voice, { license: "Licensed for Lexicommons", credit: `${voice.name}, a synthetic voice (ElevenLabs)` });
+  for (const voice of Object.values(out.voices)) Object.assign(voice, { license: "Licensed for Langy", credit: `${voice.name}, a synthetic voice (ElevenLabs)` });
   return out;
 };
 

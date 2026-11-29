@@ -67,7 +67,7 @@ export const FLAGS: readonly FlagSpec[] = [
   {
     name: "PLAN_ENABLED",
     title: "The paid plan",
-    about: "Lexicommons Cloud and the included AI, the pricing page, and what the privacy policy and terms say about them.",
+    about: "Langy Cloud and the included AI, the pricing page, and what the privacy policy and terms say about them.",
     kind: "switch",
     defaultOf: (env) => isTrue(env.PLAN_ENABLED),
     missing: (env) => {

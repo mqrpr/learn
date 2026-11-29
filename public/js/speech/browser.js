@@ -224,7 +224,7 @@ export function browserListen({ lang = "nl-NL", onState, onHeard, signal, local 
   rec.onerror = (event) => {
     const code = ERRORS[event.error] ?? "failed";
     if (code === "unsupported" && event.error === "service-not-allowed" && isApple() && standalone()) {
-      return fail(new SpeechError("unsupported", "The browser's recognizer wouldn't start in the app added to the home screen. Try Lexicommons in Safari, or see Settings, Study, Speaking."));
+      return fail(new SpeechError("unsupported", "The browser's recognizer wouldn't start in the app added to the home screen. Try Langy in Safari, or see Settings, Study, Speaking."));
     }
     fail(new SpeechError(code));
   };

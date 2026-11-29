@@ -724,7 +724,7 @@ await test("a cover: a book without pages may carry one picture as its cover; it
 
 const DEFS = () => ({
   format: "lexicommons-definitions", v: 1, book: BOOK.id, bookVersion: BOOK.version, of: "0123456789ab", lang: "nl", in: "en",
-  licence: "CC-BY-SA-4.0", credit: "Definitions written for Lexicommons", made: { pipeline: "test" },
+  licence: "CC-BY-SA-4.0", credit: "Definitions written for Langy", made: { pipeline: "test" },
   entries: {
     moe: { senses: [{ pos: "adjective", def: "tired; having little energy left", example: ["Na de wandeling was ik moe.", "After the walk I was tired."] }] },
     gaan: { senses: [{ pos: "verb", def: "to go; with zitten, liggen or staan: to begin to sit, lie or stand" }, { pos: "verb", def: "to be about to (do something)" }] },
@@ -1291,10 +1291,10 @@ await test("joins: weaveAt shows a weave in its own language", async () => {
 
 await test("a layer's credit as the app shows it: the books pipeline's say they were made with an AI model; anyone else's keeps its own", () => {
   const made = { pipeline: "lexicommons-books 1", model: "gpt-6.1-sol", run: "help-en-1" };
-  // The pipeline's layers, whatever their own credit field says (the files from before 7 Nov 2026 say "Translated for Lexicommons").
-  assert.equal(layerCredit({ kind: "help", credit: "Translated for Lexicommons", made }), MADE_WITH_AI);
-  assert.equal(layerCredit({ kind: "weave", credit: "Translated for Lexicommons", made }), MADE_WITH_AI);
-  assert.equal(MADE_WITH_AI, "Made for Lexicommons with an AI model and checked sentence by sentence");
+  // The pipeline's layers, whatever their own credit field says (the files from before 7 Nov 2026 say "Translated for Langy").
+  assert.equal(layerCredit({ kind: "help", credit: "Translated for Langy", made }), MADE_WITH_AI);
+  assert.equal(layerCredit({ kind: "weave", credit: "Translated for Langy", made }), MADE_WITH_AI);
+  assert.equal(MADE_WITH_AI, "Made for Langy with an AI model and checked sentence by sentence");
   // Anyone else's: no record of being made, another maker, or no model named keeps the layer's own words.
   assert.equal(layerCredit({ kind: "help", credit: "Translated by Ada" }), "Translated by Ada");
   assert.equal(layerCredit({ kind: "weave", credit: "Woven by someone's own AI", made: { pipeline: "your-ai", model: "x" } }), "Woven by someone's own AI");

@@ -1,4 +1,4 @@
-/* Lexicommons design system: components.
+/* Langy design system: components.
  *
  * Every component is selected by its data-part name and varied by data-state / data-meaning / data-variant. Those
  * names are the theming surface: they're documented, versioned, and kept stable, so a user's custom CSS keeps
@@ -201,7 +201,7 @@
       border-right: 1px solid var(--hair);
     }
     [data-part="app"] > [data-part="tab-bar"] [data-part="tab"] { flex-direction: row; justify-content: flex-start; gap: var(--space-3); min-height: 44px; padding: 0 var(--space-3); font-size: var(--size-16); }
-    /* The sidebar's head (frame.md §2, 11 Nov 2026): Lexicommons' drop and name, as the sign-in pages lead with them, over the tabs. */
+    /* The sidebar's head (frame.md §2, 11 Nov 2026): Langy's drop and name, as the sign-in pages lead with them, over the tabs. */
     .lx-sidebar-brand { display: flex; align-items: center; gap: var(--space-2); min-height: 44px; margin-bottom: var(--space-4); padding: 0 var(--space-3); color: var(--ink-1); font: 700 var(--size-20) / 1 var(--type-head); letter-spacing: var(--track-head); }
     .lx-sidebar-mark { width: 32px; height: 32px; }
     /* The page's title is its heading on a computer (frame.md §3): 28 px bold, more room over it; a page's own (ui.pageTitle) bold too, not

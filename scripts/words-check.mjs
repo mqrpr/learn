@@ -6,9 +6,9 @@
 // way back; a word from each pack given, its own sentence first; me, him, her, us and them each finding their Dutch
 // word; several words, up to 4 main words with 2 sentences each; offline, the device's
 // copy of the packs alone. With --opt-in (the strong
-// language pack, an opt-in pack of Lexicommons' own): no device has it until its learner adds it, Translate online
+// language pack, an opt-in pack of Langy's own): no device has it until its learner adds it, Translate online
 // finds its words all the same, and once it's added in Explore it's on the device, offline too, credited to
-// Lexicommons. What it expects is read from the pack files themselves. LOCAL only: it signs up a test account (deleted
+// Langy. What it expects is read from the pack files themselves. LOCAL only: it signs up a test account (deleted
 // at the end), writes an admin into the local D1 (to bring Explore's index of the library up to date; deleted at the
 // end), and the local library must have the packs (scripts/packs/seed-local.mjs <pack.json> --persist-to <dir>, the
 // opt-in one with --opt-in).
@@ -107,7 +107,7 @@ async function stage(name, fn) {
   }
 }
 
-// The first open, as a phone sees it on a slow connection after a band is published: Lexicommons' packs held back
+// The first open, as a phone sees it on a slow connection after a band is published: Langy's packs held back
 // (until the first stage lets them go; context.route, so the service worker's fetches are held too), and the server's
 // Translate slow, as a cold one is while it builds its index from the library (3 s). `online` is how it answers:
 // "slow", "now" or "down" (refused, as when the server can't be reached).
@@ -201,13 +201,13 @@ const LATER = (() => {
   }
   return null;
 })();
-await stage("a first open while Lexicommons' packs download (held) and the server's Translate is slow (3 s): within 1 s of typing hi, Translate is looking; it says the packs are downloading; it finds hi online meanwhile; once they're here, it searches again, on this device's copy", async () => {
+await stage("a first open while Langy's packs download (held) and the server's Translate is slow (3 s): within 1 s of typing hi, Translate is looking; it says the packs are downloading; it finds hi online meanwhile; once they're here, it searches again, on this device's copy", async () => {
   await backToToday();
   // The hold holds: the packs were asked for, and none is on the device.
   const ids = PACKS.map((p) => p.id);
   const here = () => page.evaluate(async (ids) => (await import("/js/study/packs.js")).libraryPacks().filter((p) => ids.includes(p.id)).map((p) => p.id), ids);
   for (let waited = 0; !packsAsked && waited < 15_000; waited += 100) await page.waitForTimeout(100);
-  assert(packsAsked > 0, "the app never asked for Lexicommons' packs: nothing to hold");
+  assert(packsAsked > 0, "the app never asked for Langy's packs: nothing to hold");
   assert(!(await here()).length, `packs on the device while they're held: ${await here()}`);
   await page.locator('[data-part="translate-field"] textarea').fill("hi");
   // Within 1 s of typing: what it found, or that it's looking (ui.loadingState), never nothing.
@@ -228,7 +228,7 @@ await stage("a first open while Lexicommons' packs download (held) and the serve
   await line.waitFor({ timeout: 2000 }).catch(() => {});
   const said = (await line.count()) ? await line.textContent() : null;
   assert(said && new RegExp(`Getting the word packs \\(0 of ${PACKS.length}\\)`).test(said), `no line saying the packs are downloading: ${said ?? "none"}`);
-  // Online meanwhile: hi's Dutch words from Lexicommons' packs on the server, with the packs still held.
+  // Online meanwhile: hi's Dutch words from Langy's packs on the server, with the packs still held.
   const expected = glossesWith("hi").slice(0, 3);
   const meanwhile = await typed("hi");
   const words = (meanwhile?.words ?? []).map((w) => w.lemma);
@@ -236,19 +236,19 @@ await stage("a first open while Lexicommons' packs download (held) and the serve
   assert(!(await here()).length, "the packs arrived while held");
   await page.screenshot({ path: `${OUT}/00-first-open-online.png`, fullPage: true });
   // A word only a later band has: the server leaves those packs to the device, and the device hasn't got them yet, so it never
-  // says the word isn't in Lexicommons.
+  // says the word isn't in Langy.
   if (LATER) {
     await page.locator('[data-part="translate-field"] textarea').fill(LATER.word);
     const box = page.locator(".lx-today-translate");
     const shown = await page.evaluate(async () => {
       for (let waited = 0; waited < 12_000; waited += 100) {
         const text = document.querySelector(".lx-today-translate")?.innerText ?? "";
-        if (/Not found yet|Not in Lexicommons yet/.test(text)) return text;
+        if (/Not found yet|Not in Langy yet/.test(text)) return text;
         await new Promise((r) => setTimeout(r, 100));
       }
       return document.querySelector(".lx-today-translate")?.innerText ?? "";
     });
-    assert(/Not found yet/.test(shown) && !/Not in Lexicommons yet/.test(shown), `"${LATER.word}", in ${LATER.pack}, typed before it's here: ${shown.slice(0, 300)}`);
+    assert(/Not found yet/.test(shown) && !/Not in Langy yet/.test(shown), `"${LATER.word}", in ${LATER.pack}, typed before it's here: ${shown.slice(0, 300)}`);
     await page.screenshot({ path: `${OUT}/00-first-open-later-band.png`, fullPage: true });
     assert(await box.count(), "the page went");
     await typed("hi");
@@ -405,14 +405,14 @@ if (OPT_IN) {
     await page.screenshot({ path: `${OUT}/05-optin-online.png`, fullPage: true });
     assert(online.words.some((w) => w.said === strongWord && w.meaning === OPT_IN.words[strongWord]), `${strongWord} online: ${JSON.stringify(online.words)}`);
     assert(online.button === "Find a pack", `a pack this device hasn't got: ${online.button}`);
-    assert(online.note.includes(`${OPT_IN.name} (Lexicommons)`), `credited to Lexicommons: ${online.note}`);
+    assert(online.note.includes(`${OPT_IN.name} (Langy)`), `credited to Langy: ${online.note}`);
     await context.setOffline(true);
     const offline = await typed(strongWord);
     await context.setOffline(false);
     assert(!offline.words.some((w) => w.said === strongWord), `found offline without the pack: ${JSON.stringify(offline.words)}`);
     return `${strongWord} = ${online.words[0]?.meaning} online, nothing offline`;
   });
-  await stage(`added in Explore (Add pack): on the device, offline too, credited to Lexicommons; taken out again`, async () => {
+  await stage(`added in Explore (Add pack): on the device, offline too, credited to Langy; taken out again`, async () => {
     await page.evaluate((id) => (location.hash = `#explore/item/${id}`), OPT_IN.id);
     const add = page.getByRole("button", { name: "Add pack" });
     await add.waitFor({ timeout: 15_000 });
@@ -420,14 +420,14 @@ if (OPT_IN) {
     await add.click();
     await page.getByRole("button", { name: "Added" }).waitFor({ timeout: 15_000 });
     const record = await page.evaluate(async (id) => (await import("/js/study/packs.js")).allPacks().find((p) => p.id === id)?.origin ?? null, OPT_IN.id);
-    assert(record?.kind === "follow" && record.own === true, `on the device as Lexicommons' own: ${JSON.stringify(record)}`);
+    assert(record?.kind === "follow" && record.own === true, `on the device as Langy's own: ${JSON.stringify(record)}`);
     await backToToday();
     await context.setOffline(true);
     const offline = await typed(strongWord);
     await page.screenshot({ path: `${OUT}/07-optin-offline.png`, fullPage: true });
     await context.setOffline(false);
     assert(offline.words.some((w) => w.said === strongWord), `offline once added: ${JSON.stringify(offline.words)}`);
-    assert(offline.note.includes(`${OPT_IN.name} (Lexicommons)`) && !/Shared in Explore/.test(offline.note), `credited to Lexicommons offline: ${offline.note}`);
+    assert(offline.note.includes(`${OPT_IN.name} (Langy)`) && !/Shared in Explore/.test(offline.note), `credited to Langy offline: ${offline.note}`);
     await page.evaluate((id) => (location.hash = `#explore/item/${id}`), OPT_IN.id);
     await page.getByRole("button", { name: "Added" }).click();
     await page.getByRole("button", { name: "Add pack" }).waitFor({ timeout: 15_000 });

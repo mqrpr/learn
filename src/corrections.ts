@@ -334,7 +334,7 @@ export async function reviewCorrections(env: Env, actor: { userId: string; via: 
   if (!item) throw new LibraryError(`There's no pack "${itemId}".`);
   // An admin's power, only over a connection that reaches it (a personal token made with admin access, or sign-in).
   const admin = actor.adminAccess && (await rolesOf(env, actor.userId)).has("admin");
-  if (item.curated ? !admin : item.owner_id !== actor.userId && !admin) throw new LibraryError(item.curated ? "Corrections to Lexicommons' own packs are an admin's to answer." : "Only the pack's author (or an admin) answers its corrections.");
+  if (item.curated ? !admin : item.owner_id !== actor.userId && !admin) throw new LibraryError(item.curated ? "Corrections to Langy's own packs are an admin's to answer." : "Only the pack's author (or an admin) answers its corrections.");
   const accept = Array.isArray(input.accept) ? input.accept.filter((v): v is string => typeof v === "string") : [];
   const decline = Array.isArray(input.decline) ? input.decline.filter((d): d is { id: string; why: string } => Boolean(d) && typeof d.id === "string" && typeof d.why === "string") : [];
   if (!accept.length && !decline.length) throw new LibraryError("Say what to accept (accept: [ids]) or decline (decline: [{ id, why }]).");

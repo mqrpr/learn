@@ -158,8 +158,8 @@ await stage("sharing needs the terms, accepted in the app; then an admin shares 
   eq([terms.body.accepted, terms.body.licence], [false, "CC BY-SA 4.0"], "the terms, unaccepted");
   eq((await app(admin, "POST", "/api/community/terms", { version: 99 })).status, 400, "an old version of the terms");
   eq((await app(admin, "POST", "/api/community/terms", { version: terms.body.version })).body.accepted, true, "accepted");
-  // Its cover: one of the drawings its topics offer (pack-format.js coverChoices), never any picture, never one of Lexicommons' own packs'.
-  for (const [cover, topics, why] of [["pizza", ["food"], "the topic's own picture"], ["egg", ["food"], "a pack of Lexicommons' own's"], ["milk", [], "with no topic"], ["../x", ["food"], "not a drawing"]]) {
+  // Its cover: one of the drawings its topics offer (pack-format.js coverChoices), never any picture, never one of Langy's own packs'.
+  for (const [cover, topics, why] of [["pizza", ["food"], "the topic's own picture"], ["egg", ["food"], "a pack of Langy's own's"], ["milk", [], "with no topic"], ["../x", ["food"], "not a drawing"]]) {
     const refused = await app(admin, "POST", "/api/community/share", { pack: NL, level: "A1", topics, cover });
     assert(refused.status === 422 && refused.body.errors?.some((e) => e.at === "cover"), `a cover ${why} (${cover}) refused: ${refused.status} ${JSON.stringify(refused.body).slice(0, 200)}`);
   }

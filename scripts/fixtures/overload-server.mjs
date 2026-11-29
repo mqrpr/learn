@@ -65,7 +65,7 @@ export function startOverloadServer({ port, upstream, log = null, host = "127.0.
     const entry = { at, method: req.method, path: url.pathname, query: [...url.searchParams.keys()].join(","), rule: rule.mode, call: req.headers["x-check-call"] ?? null };
     if (refuse(req.method, url.pathname)) {
       req.resume();
-      const body = { error: "Lexicommons is very busy for a moment. Try again in a few seconds.", code: "overloaded" };
+      const body = { error: "Langy is very busy for a moment. Try again in a few seconds.", code: "overloaded" };
       if (rule.applied || !WRITES.has(req.method)) body.applied = false;
       res.writeHead(503, { "Content-Type": "application/json", "Retry-After": rule.retryAfter, "Cache-Control": "no-store" });
       res.end(JSON.stringify(body));

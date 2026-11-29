@@ -1,4 +1,4 @@
-// Lexicommons theme engine. A person's appearance is a built-in theme, plus token overrides, custom CSS and images
+// Langy theme engine. A person's appearance is a built-in theme, plus token overrides, custom CSS and images
 // (together, their "look"), plus their own layout presets. A look that changes anything is a theme of their own, kept
 // with a name in their library of themes, so switching to a built-in theme or another of theirs never loses one: every
 // change to the look in use is written to its theme, and changing a built-in theme starts a new theme of theirs (the
@@ -1038,11 +1038,11 @@ export async function readThemeFile(file) {
   try {
     data = JSON.parse(await file.text());
   } catch {
-    throw new ThemeError("This isn't a Lexicommons theme file (it isn't JSON)");
+    throw new ThemeError("This isn't a Langy theme file (it isn't JSON)");
   }
-  if (data?.format !== THEME_FILE_FORMAT) throw new ThemeError("This isn't a Lexicommons theme file");
+  if (data?.format !== THEME_FILE_FORMAT) throw new ThemeError("This isn't a Langy theme file");
   if (typeof data.version !== "number" || data.version > THEME_FILE_VERSION) {
-    throw new ThemeError("This theme was made by a newer version of Lexicommons");
+    throw new ThemeError("This theme was made by a newer version of Langy");
   }
   const notes = [];
   if (Number(data.surface) > THEMING_SURFACE_VERSION) {
@@ -1153,7 +1153,7 @@ const store = (() => {
           if (settled) return;
           settled = true;
           opening = null;
-          reject(new ThemeError("Another Lexicommons tab is using an older version: reload it"));
+          reject(new ThemeError("Another Langy tab is using an older version: reload it"));
         }, 2000);
     }));
   const run = async (name, mode, action) => {

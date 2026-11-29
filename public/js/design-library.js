@@ -31,7 +31,7 @@ export function librarySection({ section, demo, states }) {
       sheet.lxBody.append(
         el("h2", { class: "lx-sheet-title" }, "Add a book or text"),
         el("ul", { part: "list" }, ui.listRow({ icon: "pencil", title: "Paste a text", sub: "A story, an article, anything you'd like to read", href: "#design-library" })),
-        ui.askAi({ title: "Ask your AI to add it", sub: "Paste this to it, then say what:", prompts: ["Use the Lexicommons tools to add a text to my reading library. What I'd like: "] }),
+        ui.askAi({ title: "Ask your AI to add it", sub: "Paste this to it, then say what:", prompts: ["Use the Langy tools to add a text to my reading library. What I'd like: "] }),
       );
       return sheet;
     })(),
@@ -80,7 +80,7 @@ export function librarySection({ section, demo, states }) {
       ui.askAi({
         title: "Ask your AI to make one",
         sub: "Paste one of these to it, or send a request from the AI tab:",
-        prompts: ["Use the Lexicommons tools to make me a new pack. It's for: ", "Use the Lexicommons tools to add sentences to one of my packs: "],
+        prompts: ["Use the Langy tools to make me a new pack. It's for: ", "Use the Langy tools to add sentences to one of my packs: "],
         note: "In Claude Code, the make_pack and add_to_pack prompts do the same.",
       }),
     ),

@@ -1,4 +1,4 @@
-// Tinta, Lexicommons' character (an ink drop), drawn live: the part `character`, built by ui.character(). The art is
+// Tinta, Langy's character (an ink drop), drawn live: the part `character`, built by ui.character(). The art is
 // the character's rig (public/js/character/rig/, exported from it); this file only runs it on the page.
 //
 // - Decoration: it takes no presses (pointer-events: none), and nothing ever waits for it. Where it stands on a tab it can be

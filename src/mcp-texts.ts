@@ -90,7 +90,7 @@ export function registerTextTools(server: McpServer, env: Env, { caller, sourceL
           next: `${
             added.devices.length
               ? `It's on its way to ${added.devices.join(", ")}. get_text with text_id ${added.text_id} in a few seconds says where it arrived (or why it couldn't be read).`
-              : "No device of theirs has opened Lexicommons yet: it goes to the first one that does (within 7 days), so don't add it again. Ask them to open the app."
+              : "No device of theirs has opened Langy yet: it goes to the first one that does (within 7 days), so don't add it again. Ask them to open the app."
           } To weave it: get_text with this text_id hands you its sentences (to_weave), then add_weave with text_id and language (get_weave_guide).`,
         });
       }),
@@ -246,7 +246,7 @@ export function registerTextTools(server: McpServer, env: Env, { caller, sourceL
   server.registerPrompt(
     "add_text",
     {
-      title: "Add a text to my Lexicommons reading library",
+      title: "Add a text to my Langy reading library",
       description: "Your AI adds a text to read: a book from your computer, something from the web, or one it writes for you.",
       argsSchema: z.object({ request: z.string().min(1).max(2000) }),
     },
@@ -257,7 +257,7 @@ export function registerTextTools(server: McpServer, env: Env, { caller, sourceL
           content: {
             type: "text" as const,
             text:
-              `Add a text to my Lexicommons reading library: ${request}\n\n` +
+              `Add a text to my Langy reading library: ${request}\n\n` +
               "Read get_text_guide first, and get_learner for my level. Upload the text with request_text_upload (and run its curl " +
               "command), draw a cover if it fits, then add_text. A few seconds later, check with get_text that it arrived on my " +
               "devices, and tell me what you added.",

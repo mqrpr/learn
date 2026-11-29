@@ -10,7 +10,7 @@ const seedPath=`${R}/library/catalogue-seed.json`; const seed=JSON.parse(readFil
 seed.notes ??= {};
 for (const [id, items] of Object.entries(by)){
   const pack=JSON.parse(readFileSync(`${R}/packs/${id}.json`));
-  const notes={format:"lexicommons-notes",version:1,pack:id,language:"zh",source:{by:"Lexicommons",drafted:"claude-sonnet-5-5 (first pass, not yet reviewed)",at:"2026-11-28"},items};
+  const notes={format:"lexicommons-notes",version:1,pack:id,language:"zh",source:{by:"Langy",drafted:"claude-sonnet-5-5 (first pass, not yet reviewed)",at:"2026-11-28"},items};
   const r=pn.checkNotes(notes,pack);
   if(r.errors.length){console.log(id,"ERR",r.errors.slice(0,5));continue}
   const version=await pn.notesVersion(r.notes);

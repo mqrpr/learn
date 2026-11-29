@@ -1,4 +1,4 @@
-// Lexicommons icons: 24px drawings, stroke-only, round caps, in NeedWright's icon style. Each meaning has one icon,
+// Langy icons: 24px drawings, stroke-only, round caps, in NeedWright's icon style. Each meaning has one icon,
 // so meaning never travels by color alone.
 
 const PATHS = {

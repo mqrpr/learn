@@ -1,4 +1,4 @@
-// A learner's own languages on a phone (12 Nov 2026: packs in a language Lexicommons doesn't list), end to end on a local server: their AI makes
+// A learner's own languages on a phone (12 Nov 2026: packs in a language Langy doesn't list), end to end on a local server: their AI makes
 // two packs over MCP, one in a made-up language with spaces (Testish) and one written right to left without them (Rtlish); the device keeps
 // both languages (registered and stored), and the learning list shows each by its name with its mark, never its code. Learning Testish: Home's
 // first lesson is its pack's, the header's chip its mark alone, no book card, a lesson played to its summary, Knowledge with its words. What's
@@ -167,7 +167,7 @@ const tool = async (name, args) => {
 };
 const ROOM = ".lx-practice-room:not([data-ghost])";
 try {
-  await stage("their AI makes four packs in languages Lexicommons doesn't list, over MCP: Testish (spaces), Rtlish (right to left, unspaced), Burmese (Myanmar script, unspaced) and Toki Pona, the last two as an AI that has read only the guide sends them first (its definition's case left to its default), refused saying what to change, then made", async () => {
+  await stage("their AI makes four packs in languages Langy doesn't list, over MCP: Testish (spaces), Rtlish (right to left, unspaced), Burmese (Myanmar script, unspaced) and Toki Pona, the last two as an AI that has read only the guide sends them first (its definition's case left to its default), refused saying what to change, then made", async () => {
     await page.goto(`${BASE}/login?new=1`);
     await page.fill('input[name="name"]', "Own languages");
     await page.click('#register button[type="submit"]');

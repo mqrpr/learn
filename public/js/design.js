@@ -495,14 +495,14 @@ function retryDemo() {
   const send = async () => {
     tries++;
     await new Promise((r) => setTimeout(r, 300));
-    if (tries % 2) return line.fail("Couldn't reach Lexicommons, so it wasn't sent. Try again when you're online.", send);
+    if (tries % 2) return line.fail("Couldn't reach Langy, so it wasn't sent. Try again when you're online.", send);
     line.say("right", "Sent to your AI. The answer comes back on the AI tab.");
   };
   return demo(
     "Something that didn't go (ui.retryLine, askStatus().fail): the app's words, Retry (never disabled; it does the same again), and Tinta beside them: it slumps into a puddle, peeks at Retry, and pulls itself back up. Press Send: it fails the first time",
     el("div", { class: "lx-stack ds-retry" }, el("div", { class: "lx-row" }, ui.button("Send", { onclick: send })), line),
     el("p", { class: "lx-small lx-muted" }, "As it stands, Tinta still:"),
-    el("p", { part: "ask-status", "data-meaning": "wrong" }, ui.retryLine("Lexicommons couldn't be reached. Try again in a moment.", () => {}, { still: true })),
+    el("p", { part: "ask-status", "data-meaning": "wrong" }, ui.retryLine("Langy couldn't be reached. Try again in a moment.", () => {}, { still: true })),
   );
 }
 
@@ -568,7 +568,7 @@ function characterSection() {
   return section(
     "character",
     "Tinta",
-    "Lexicommons' character: an ink drop that's always liquid, drawn live from its rig (public/js/character/). It's decoration: it takes no presses, nothing waits for it, and a press finishes whatever it's doing. With animations off it holds a still for each state.",
+    "Langy's character: an ink drop that's always liquid, drawn live from its rig (public/js/character/). It's decoration: it takes no presses, nothing waits for it, and a press finishes whatever it's doing. With animations off it holds a still for each state.",
     states(
       "Its held states, each looping: idle, loading, and the ones drafted on the rig for their places (lex-retention's: Home's calm days, a paused reminder, the empty states)",
       // Peek sits behind a card's top edge (the rig clips it there): shown on a quick session's card, as Study has it.
@@ -808,7 +808,7 @@ function settingsSection() {
       ui.choiceRow({ title: "When the meaning shows", options: [["slide", "Slides into Dutch order"], ["dutch", "In Dutch order"], ["english", "In English order"]], value: "slide" }),
     ], "A note under a group says what its settings do."),
     ui.group("Packs", [
-      ui.switchLinkRow({ icon: "cards", title: "Starter: Dutch word order", sub: "13 sentences · Lexicommons", href: "#settings-demo", checked: true }),
+      ui.switchLinkRow({ icon: "cards", title: "Starter: Dutch word order", sub: "13 sentences · Langy", href: "#settings-demo", checked: true }),
       ui.switchLinkRow({ icon: "cards", title: "A trip to Amsterdam", sub: "40 sentences · made by your AI", href: "#settings-demo", checked: false }),
     ], "A row that opens its own page, with a switch beside it: the text opens, the switch turns it on or off."),
     ui.group(null, [
@@ -1231,7 +1231,7 @@ function tokensSection() {
     ),
   );
   const typeRows = [
-    ["Heading", "--size-28", "--type-head", "Lexicommons"],
+    ["Heading", "--size-28", "--type-head", "Langy"],
     ["Title", "--size-20", "--type-head", "Study"],
     ["Body", "--size-16", "--type-ui", "12 concepts to review"],
     ["Small", "--size-14", "--type-ui", "Your AI made 20 new sentences"],

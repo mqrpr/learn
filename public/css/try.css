@@ -1,4 +1,4 @@
-/* Trying Lexicommons with no account (/try/, try/main.js): a quiet band over the first run's chooser, then the session screen, then the end card. */
+/* Trying Langy with no account (/try/, try/main.js): a quiet band over the first run's chooser, then the session screen, then the end card. */
 .lx-try { min-height: 100dvh; display: flex; flex-direction: column; background: var(--canvas); color: var(--ink-1); }
 .lx-try-band {
   position: sticky; top: 0; z-index: 5; display: flex; align-items: center; justify-content: space-between; gap: var(--space-3);

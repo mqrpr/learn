@@ -65,7 +65,7 @@ const FILES = {
     { fields: ["de boom", "the tree", "", "", ""] },
     { fields: ["de vis", "the fish", "", "", ""] },
   ] })),
-  // A deck in a language Lexicommons doesn't list (12 Nov 2026): Burmese, written without spaces, ။ its full stop.
+  // A deck in a language Langy doesn't list (12 Nov 2026): Burmese, written without spaces, ။ its full stop.
   burmese: file("burmese.apkg", decks.oldApkg(SQL, { deck: "Burmese words", types: [decks.BASIC], notes: [["ရေ", "water"], ["ကော်ဖီ", "coffee"], ["မင်္ဂလာပါ", "hello"], ["ရေသောက်ချင်တယ်။", "I want to drink water."], ["ကော်ဖီသောက်ချင်တယ်။", "I want to drink coffee."], ["နေကောင်းလား။", "Are you well?"]].map((fields) => ({ fields })) })),
   unsure: file("mystery.apkg", decks.oldApkg(SQL, { deck: "My words", types: [decks.BASIC], notes: [{ fields: ["kaj", "and"] }, { fields: ["hundo", "dog"] }] })),
   flipped: file("flipped.apkg", decks.oldApkg(SQL, { deck: "Swedish the other way", types: [{ ...decks.BASIC, fields: ["English", "Swedish"], templates: [{ q: "{{English}}", a: "{{Swedish}}" }] }], notes: [{ fields: ["the house", "huset"] }, { fields: ["the dog", "hunden"] }, { fields: ["the cat", "katten"] }] })),
@@ -584,7 +584,7 @@ await stage("a zstd frame asking for 2 GB is refused before anything's set aside
 await stage("a broken database", () => refusedInWords(FILES.broken, /damaged|not one/, "the database"));
 await stage("a database whose notes are a view that never ends", () => refusedInWords(FILES.view, /doesn't look like an Anki file/, "the view"));
 await stage("a file that isn't a deck at all", () => refusedInWords(FILES.notZip, /doesn't look like an Anki file/, "the picture"));
-await stage("a deck too huge to go through is refused in words", () => refusedInWords(FILES.huge, /more than Lexicommons can go through/, "the huge deck"));
+await stage("a deck too huge to go through is refused in words", () => refusedInWords(FILES.huge, /more than Langy can go through/, "the huge deck"));
 
 await stage("a big deck: real progress, its first 5,000 kept and said plainly, the page answering on a slowed phone", async () => {
   const cdp = await me.context.newCDPSession(page);
@@ -919,7 +919,7 @@ await stage("Safari's engine reads each generation in the parser's worker (an iP
   }
 });
 
-await stage("a deck in a language Lexicommons doesn't list: It teaches → Another language… names it, its code made from the name or typed (my), how it's written guessed from its cards (no spaces, no small and capital letters, ။ ending a sentence); added, the language is yours for good, and a session plays its cards", async () => {
+await stage("a deck in a language Langy doesn't list: It teaches → Another language… names it, its code made from the name or typed (my), how it's written guessed from its cards (no spaces, no small and capital letters, ။ ending a sentence); added, the language is yours for good, and a session plays its cards", async () => {
   await importAndReport(FILES.burmese);
   assert(/We couldn't tell/.test(await words()), "it didn't ask which language");
   await page.getByText("It teaches").click();

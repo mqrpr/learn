@@ -1,22 +1,22 @@
 // Service worker: keeps the app shell available offline. Pages that change who you are or what you can reach
 // (sign-in, consent, the gate, every API, MCP, uploads) always go to the network and are never cached.
 
-const VERSION = "shell-765";
+const VERSION = "shell-766";
 // The whole app shell, so it works offline straight after install. Bump VERSION (and the ?v= in app/index.html)
 // whenever these change.
 const SHELL = [
   "/app/",
-  "/js/lx/theme-boot.js?v=762",
-  "/css/lx/tokens.css?v=762",
+  "/js/lx/theme-boot.js?v=763",
+  "/css/lx/tokens.css?v=763",
   "/css/lx/art.css",
-  "/css/lx/base.css?v=762",
-  "/css/lx/components.css?v=762",
-  "/css/lx/presets.css?v=762",
-  "/css/lx/appearance.css?v=762",
-  "/css/shell.css?v=762",
-  "/css/lx/settings-wide.css?v=762",
-  "/css/splash.css?v=762",
-  "/js/shell/main.js?v=762",
+  "/css/lx/base.css?v=763",
+  "/css/lx/components.css?v=763",
+  "/css/lx/presets.css?v=763",
+  "/css/lx/appearance.css?v=763",
+  "/css/shell.css?v=763",
+  "/css/lx/settings-wide.css?v=763",
+  "/css/splash.css?v=763",
+  "/js/shell/main.js?v=763",
   "/js/shell/api.js",
   "/js/shell/route.js",
   "/js/lx/i18n.js",
@@ -535,15 +535,15 @@ const SHELL = [
   "/js/practice/store.js",
   "/js/practice/learner.js",
   "/js/practice/ui.js",
-  "/css/lx/practice.css?v=762",
-  "/css/lx/reader.css?v=762",
-  "/css/lx/know.css?v=762",
-  "/css/lx/translate.css?v=762",
-  "/css/lx/explore.css?v=762",
-  "/css/lx/read.css?v=762",
-  "/css/lx/redesign.css?v=762",
-  "/css/lx/study-screens.css?v=762",
-  "/css/lx/path-page.css?v=762",
+  "/css/lx/practice.css?v=763",
+  "/css/lx/reader.css?v=763",
+  "/css/lx/know.css?v=763",
+  "/css/lx/translate.css?v=763",
+  "/css/lx/explore.css?v=763",
+  "/css/lx/read.css?v=763",
+  "/css/lx/redesign.css?v=763",
+  "/css/lx/study-screens.css?v=763",
+  "/css/lx/path-page.css?v=763",
   "/js/read/store.js",
   "/js/read/highlights.js",
   "/js/read/search.js",
@@ -804,7 +804,7 @@ self.addEventListener("push", (event) => {
   try {
     n = event.data?.json()?.notification ?? {};
   } catch {}
-  const title = typeof n.title === "string" && n.title ? n.title.slice(0, 80) : "Lexicommons";
+  const title = typeof n.title === "string" && n.title ? n.title.slice(0, 80) : "Langy";
   const body = typeof n.body === "string" ? n.body.slice(0, 200) : "";
   event.waitUntil(
     self.registration

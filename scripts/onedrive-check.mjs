@@ -143,7 +143,7 @@ const graph = async (route) => {
   const url = new URL(request.url());
   const path = decodeURIComponent(url.pathname.replace("/v1.0/me/drive/special/approot", ""));
   const item = (name) => ({ name, size: files.get(name).bytes.length, lastModifiedDateTime: files.get(name).modified, eTag: files.get(name).eTag, file: {} });
-  if (path === "" && request.method() === "GET") return json(200, { id: "approot", name: "Lexicommons", folder: {} });
+  if (path === "" && request.method() === "GET") return json(200, { id: "approot", name: "Langy", folder: {} });
   if (path === "/children") return json(200, { value: [...files.keys()].map(item) });
   const named = path.match(/^:\/(.+):\/content$/);
   if (named && request.method() === "PUT") {
@@ -432,7 +432,7 @@ if (MODE === "server") {
     await expireAccess();
     const words = await check();
     ms.secretGood = true;
-    assert(words === "OneDrive: Lexicommons couldn't reach it just now; it tries again in a while.", words);
+    assert(words === "OneDrive: Langy couldn't reach it just now; it tries again in a while.", words);
     const now = await rowNow();
     assert(now.buttons.join() === "Check,Disconnect", JSON.stringify(now));
     assert((await stored()).refreshToken, "the tokens went");

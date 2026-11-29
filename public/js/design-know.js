@@ -145,7 +145,7 @@ export function knowledgeSection({ section, demo, states }) {
       ["something on its way", translateStatus({ words: "Full translator coming: 14 of 37 MB", share: 14 / 37 })],
     ]),
     states("A pack that has it, to add", [
-      ["one sentence", translatePack({ name: "Strong language", by: "Lexicommons · 1 sentence with this", add: ui.button("Add", { pressed: "false" }), line: ["Noem niemand een ", el("mark", {}, "imbeciel"), "."], means: "Don't call anyone an imbecile.", lang: "nl" })],
+      ["one sentence", translatePack({ name: "Strong language", by: "Langy · 1 sentence with this", add: ui.button("Add", { pressed: "false" }), line: ["Noem niemand een ", el("mark", {}, "imbeciel"), "."], means: "Don't call anyone an imbecile.", lang: "nl" })],
     ]),
     states("Choosing a language", [
       ["its wheel", (() => {

@@ -1,5 +1,5 @@
 // Packs: study material as data. A pack is one language's sentences, with everything the games need to play them, and
-// the words, phrases and patterns they teach. Lexicommons' own packs (the starter first) are public packs in the open
+// the words, phrases and patterns they teach. Langy's own packs (the starter first) are public packs in the open
 // library, with the starter also inside the app for a first start offline (public/js/packs/); your AI makes others.
 // Pure (no DOM, no storage), so the app and the Worker check a pack with the same code (scripts/test-packs.mjs), as
 // look-rules.js does for looks. A pack is only ever data: nothing in one runs, and the app shows all of it as text.
@@ -68,7 +68,7 @@
 //
 // The open library holds public packs at packs/<id>/<version>/pack.json: the checked pack's JSON, its version the
 // first 12 hex of that JSON's sha256, so a version is its content and is never overwritten. The catalog lists
-// Lexicommons' own packs under packs.<language> (catalogueEntry): the default packs, which every device of the language
+// Langy's own packs under packs.<language> (catalogueEntry): the default packs, which every device of the language
 // has, and opt-in ones (optIn: true, Dutch's strong language), which a device has only once its learner adds it in
 // Explore (a follow) though Translate online searches them all. A pack you follow comes by the same path. A version's
 // recorded audio (study/pack-audio.js) is beside it, packs/<id>/<version>/audio.<h>.json, named by its own content, and
@@ -198,7 +198,7 @@ export const shownItem = (item, lang) =>
 /** A sentence as two sentences are compared: lower case, with its spacing and accents as written. */
 export const sameText = (a, b) => cleanText(a).toLowerCase() === cleanText(b).toLowerCase();
 
-/** What joins a language's words: a space, or nothing (Japanese, Chinese). A language Lexicommons doesn't know: a space. */
+/** What joins a language's words: a space, or nothing (Japanese, Chinese). A language Langy doesn't know: a space. */
 export const separatorOf = (language) => (typeof language === "string" && Object.hasOwn(LANGUAGES, language) ? LANGUAGES[language].separator : " ");
 
 /**
@@ -229,7 +229,7 @@ export function checkRulesOf(language) {
 // Rules 15 only add a pack's teaches, which a pack checked before can't have (the field was dropped), so a proof under 14 still holds.
 // Rules 14 only let a Russian word carry its stress mark as a reading, which a Russian pack checked before can't have (a reading was refused),
 // and change no other language's, so a proof under 13 still holds (a Russian pack's proof names Russian's rules, which changed: it's checked again).
-// Rules 16 only add a pack's languageDef (a language Lexicommons doesn't list), which a pack checked before can't have (the field was dropped,
+// Rules 16 only add a pack's languageDef (a language Langy doesn't list), which a pack checked before can't have (the field was dropped,
 // and its language was refused), so a proof under 15 still holds.
 const proofStillGood = (checks, pack) => checks === PACK_CHECKS || checks === 15 || checks === 14 || checks === 13 || checks === 12 || checks === 11 || checks === 10 || checks === 9 || checks === 8 || checks === 7 || ((checks === 5 || checks === 6) && pack?.lessons === undefined) || ((checks === 3 || checks === 4) && pack?.cards === undefined && pack?.lessons === undefined);
 
@@ -661,7 +661,7 @@ function whole(steps) {
 }
 
 /**
- * A pack in a language Lexicommons doesn't list carries that language's rules (languageDef). Checked whole, the language is in the registry
+ * A pack in a language Langy doesn't list carries that language's rules (languageDef). Checked whole, the language is in the registry
  * for that check alone (lang/index.js withOwnLanguage), so a server, which serves every account, never keeps one; a device adds a learner's
  * own languages for good (useLanguage) before it checks their packs a piece at a time.
  */
@@ -707,11 +707,11 @@ export function* checkPackSteps(given, { installed: others_ = [] } = {}) {
   // definition the device holds for it (a device keeps one: its other packs in the language were made with it).
   let languageDef;
   if (isOurLanguage(language)) {
-    if (value.languageDef !== undefined) r.error("languageDef", `${LANGUAGES[language].name} is one Lexicommons knows: its pack takes no languageDef.`);
+    if (value.languageDef !== undefined) r.error("languageDef", `${LANGUAGES[language].name} is one Langy knows: its pack takes no languageDef.`);
   } else {
     const problem = ownLanguageProblem(language, value.languageDef);
     if (problem) {
-      r.error(problem.at, problem.at === "language" ? `${problem.message} (Lexicommons' own: ${ourLanguages().join(", ")}.)` : problem.message);
+      r.error(problem.at, problem.at === "language" ? `${problem.message} (Langy's own: ${ourLanguages().join(", ")}.)` : problem.message);
       return done(null);
     }
     if (!sameOwnLanguage(language, value.languageDef)) {
@@ -722,7 +722,7 @@ export function* checkPackSteps(given, { installed: others_ = [] } = {}) {
     }
     languageDef = ownLanguageDef(value.languageDef);
   }
-  if (!isOurLanguage(from)) r.error("from", `from "${from.slice(0, 20)}" isn't a language Lexicommons knows (${ourLanguages().join(", ")}).`);
+  if (!isOurLanguage(from)) r.error("from", `from "${from.slice(0, 20)}" isn't a language Langy knows (${ourLanguages().join(", ")}).`);
   else if (from === language) r.error("from", "from must be a different language from language.");
   let copiedFrom;
   if (value.copiedFrom !== undefined) {
@@ -1033,7 +1033,7 @@ export const packKey = (id, version) => `packs/${id}/${version}/pack.json`;
 export const packUrl = (id, version) => `/library/${packKey(id, version)}`;
 
 /**
- * One of Lexicommons' own packs as the catalog lists it: { id, version, url, name, about?, sentences, lessons?, audio?, optIn?, suggest? }.
+ * One of Langy's own packs as the catalog lists it: { id, version, url, name, about?, sentences, lessons?, audio?, optIn?, suggest? }.
  * lessons: how many lessons it carries, when it has a path (a device fetches that pack first, and holds a newcomer's first lesson until it's
  * here: packs.js lessonsComing). audio: the url of that version's recorded audio (pack-audio.js audioUrl), when it has some; optIn: true for a pack no
  * device has until its learner adds it (otherwise it's a default pack); suggest: true for an opt-in pack Explore may put in
@@ -1069,7 +1069,7 @@ export const isPackRef = (ref) =>
   Boolean(ref) && PACK_ID.test(plain(ref.id)) && VERSION_HEX.test(plain(ref.version)) && ref.url === packUrl(ref.id, ref.version) && (ref.audio === undefined || isAudioUrl(ref.audio, ref.id, ref.version));
 
 /**
- * Lexicommons' own packs a catalog lists for a language, as refs { id, version, url, lessons?, audio?, optIn?, suggest? }: the default
+ * Langy's own packs a catalog lists for a language, as refs { id, version, url, lessons?, audio?, optIn?, suggest? }: the default
  * packs and the opt-in ones (optIn: true; a device's defaults leave those out; suggest: true for one Explore may suggest); lessons: how
  * many lessons it carries, as the catalog says (0 on an entry that says none: one written before it said is left without it); anything
  * malformed is left out.
@@ -1111,7 +1111,7 @@ export function compareVersions(previous, next) {
 /** Each topic's picture in Explore (its tile, and the head of its page): one of our word drawings, the same in every language. */
 export const TOPIC_ART = { everyday: "coffee", travel: "airplane", food: "pizza", family: "party", home: "house", shopping: "bag", work: "office", school: "school", health: "bed", time: "watch", numbers: "five", weather: "day", feelings: "heart", culture: "music", grammar: "pack-grammar" };
 /**
- * A topic's packs of Lexicommons' own (<language>-<topic>-1 and -2, "Food and drink" and "More food and drink"): two more of our
+ * A topic's packs of Langy's own (<language>-<topic>-1 and -2, "Food and drink" and "More food and drink"): two more of our
  * drawings, never the topic's own, so a topic's page and a shelf never show the same picture twice (scripts/test-art.mjs holds it).
  */
 export const TOPIC_PACK_ART = {

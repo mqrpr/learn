@@ -33,8 +33,8 @@ const SHOWN_SENTENCES = 200;
 const toPacks = { href: "#study/packs", label: "Your packs" };
 
 // Where a pack is from, in a few words.
-const FROM = { app: "Lexicommons", default: "Lexicommons", follow: "Following", yours: "Yours" };
-const fromOf = (pack) => FROM[pack.origin?.kind] ?? "Lexicommons";
+const FROM = { app: "Langy", default: "Langy", follow: "Following", yours: "Yours" };
+const fromOf = (pack) => FROM[pack.origin?.kind] ?? "Langy";
 const sentencesText = (n) => `${n.toLocaleString("en")} ${n === 1 ? "sentence" : "sentences"}`;
 const sizeText = (pack) => [pack.items ? sentencesText(pack.items) : null, pack.cards ? `${pack.cards.toLocaleString()} ${pack.cards === 1 ? "card" : "cards"}` : null].filter(Boolean).join(" · ") || sentencesText(0);
 const day = (ms) => new Date(ms).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" });
@@ -216,11 +216,11 @@ export function packsSettings(page, back) {
     show(
       page,
       ui.pageTitle("Your packs"),
-      // Each pack: its name to its page, its switch turning it on or off here. Lexicommons' own first, then the rest (yours, and what
+      // Each pack: its name to its page, its switch turning it on or off here. Langy's own first, then the rest (yours, and what
       // you added from Explore), by space.
       ...(PACKS.length
         ? [true, false].map((own) => {
-            const these = PACKS.filter((pack) => (fromOf(pack) === "Lexicommons") === own);
+            const these = PACKS.filter((pack) => (fromOf(pack) === "Langy") === own);
             return these.length
               ? ui.group(
                   null,
@@ -257,7 +257,7 @@ export function packsSettings(page, back) {
         ? ui.namedGroup(
             "On your other device",
             missing.map((pack) => ui.listRow({ title: pack.name, sub: "Your AI changed this pack, but it isn't on this device" })),
-            "Packs from your AI are on your other device: your AI made them before this device first opened Lexicommons. What it changes from now on comes to both.",
+            "Packs from your AI are on your other device: your AI made them before this device first opened Langy. What it changes from now on comes to both.",
           )
         : null,
       deleted.length
@@ -305,8 +305,8 @@ function aboutRows({ pack, kind, record, copy }) {
   if (pack.about && firstSentence(pack.about) !== pack.about.trim()) rows.push(el("li", { class: "lx-row-item lx-pack-about" }, el("p", {}, pack.about)));
   if (kind === "yours") rows.push((record?.by === "An Anki deck" ? staticRow("From", record.by) : staticRow("Made by", record?.by && record.by !== "you" ? record.by : "You")), staticRow("Changed", day(record?.changedAt ?? Date.now())));
   else if (kind === "follow") rows.push(staticRow("From", "The community, followed"), staticRow("Version", copy?.version ?? ""));
-  else if (kind === "default") rows.push(staticRow("From", "Lexicommons"), staticRow("Version", `${copy?.version ?? ""} · updates by itself`));
-  else rows.push(staticRow("From", "Lexicommons"), staticRow("Version", "The copy inside the app, until the library's arrives"));
+  else if (kind === "default") rows.push(staticRow("From", "Langy"), staticRow("Version", `${copy?.version ?? ""} · updates by itself`));
+  else rows.push(staticRow("From", "Langy"), staticRow("Version", "The copy inside the app, until the library's arrives"));
   rows.push(staticRow("Language", fromLine(pack.language, pack.from)), ...(sentencesOf(pack).length || !plainItems(pack).length ? [staticRow("Sentences", String(sentencesOf(pack).length))] : []), ...(plainItems(pack).length ? [staticRow("Cards", plainItems(pack).length.toLocaleString())] : []));
   const topics = [...new Set(sentencesOf(pack).map((item) => item.topic).filter(Boolean))].map((id) => pack.topics?.[id] ?? TOPICS[id] ?? id);
   if (topics.length) rows.push(staticRow("Topics", topics.join(", ")));
@@ -513,7 +513,7 @@ export function packSettings(page, id, back = toPacks) {
               confirm: "Press again to delete it",
               action: async () => {
                 const { everywhere } = await deletePackEverywhere(id);
-                if (!everywhere) lookToast("wrong", "Deleted here. Lexicommons couldn't be reached, so your other devices keep it.");
+                if (!everywhere) lookToast("wrong", "Deleted here. Langy couldn't be reached, so your other devices keep it.");
                 location.hash = "#study/packs";
               },
             }),

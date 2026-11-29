@@ -48,7 +48,7 @@ export async function termsFirst(within, { from } = {}) {
         finish(true);
       } catch (error) {
         agreeing = false;
-        status.replaceChildren(error instanceof TypeError ? "Lexicommons couldn't be reached. Try again in a moment." : error.message);
+        status.replaceChildren(error instanceof TypeError ? "Langy couldn't be reached. Try again in a moment." : error.message);
       }
     });
     const notNow = ui.button("Not now", { block: true });

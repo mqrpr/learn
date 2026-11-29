@@ -106,7 +106,7 @@ await test("the next revision from accepted suggestions: each applied, one per p
   const { grammar, problems } = withSuggestions(nl, accepted, { at: "2026-11-02" });
   ok(grammar, JSON.stringify(problems));
   eq(grammar.revision, 2);
-  eq(grammar.patterns.zelf.source, { by: "A native speaker, in Explore", drafted: "with their AI", accepted: "an admin of Lexicommons", at: "2026-11-02" });
+  eq(grammar.patterns.zelf.source, { by: "A native speaker, in Explore", drafted: "with their AI", accepted: "an admin of Langy", at: "2026-11-02" });
   eq(grammar.patterns.want.source.by, "A fluent speaker, in Explore");
   ok(grammar.patterns.want.source.note.includes(nl.patterns.want.source.by), JSON.stringify(grammar.patterns.want.source));
   eq(grammar.patterns.want.name, nl.patterns.want.name);

@@ -38,7 +38,7 @@ export { PracticeError };
 
 /**
  * A practice the in-app AI runs, from the app: { engine, name } (the model it's on, for the transcript), or none. engine:
- * "own-key", a key of your own on the device that started it (ai/own-key.js); "plan", Lexicommons' own key on the plan
+ * "own-key", a key of your own on the device that started it (ai/own-key.js); "plan", Langy's own key on the plan
  * (src/ai-hosted.ts). Which one the app offers is app.ts's to decide.
  */
 export type InappEngine = "own-key" | "plan";
@@ -47,7 +47,7 @@ function checkInapp(value: unknown): { engine: InappEngine; name: string } | nul
   const v = value as { engine?: unknown; name?: unknown };
   if (typeof value !== "object" || Array.isArray(value) || (v.engine !== "own-key" && v.engine !== "plan")) throw new PracticeError("inapp must be { engine: \"own-key\" or \"plan\", name }.");
   const name = typeof v.name === "string" ? v.name.replace(/[\u0000-\u001f\u007f]/g, "").replace(/\s+/g, " ").trim().slice(0, 40) : "";
-  return { engine: v.engine, name: name || (v.engine === "plan" ? "Lexicommons AI" : "Your key") };
+  return { engine: v.engine, name: name || (v.engine === "plan" ? "Langy AI" : "Your key") };
 }
 /** The seat an in-app practice holds says which engine runs it (no AI over MCP ever takes one). */
 const INAPP_SEAT: Record<InappEngine, string> = { "own-key": "inapp", plan: "inapp:plan" };
