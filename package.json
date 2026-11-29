@@ -11,7 +11,9 @@
     "typecheck": "tsc --noEmit",
     "deploy": "npm run typecheck && wrangler deploy",
     "db:migrate": "wrangler d1 migrations apply lexicommons --remote",
-    "db:migrate:local": "wrangler d1 migrations apply lexicommons --local"
+    "db:migrate:local": "wrangler d1 migrations apply lexicommons --local",
+    "deploy:langy": "npm run typecheck && wrangler deploy -c wrangler.langy.jsonc",
+    "db:migrate:langy": "wrangler d1 migrations apply lexicommons --remote -c wrangler.langy.jsonc"
   },
   "dependencies": {
     "@cloudflare/workers-oauth-provider": "^1.2.4",

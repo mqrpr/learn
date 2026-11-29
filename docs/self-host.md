@@ -73,3 +73,15 @@ Never run `npm run deploy` or `wrangler deploy` as they stand: `wrangler.jsonc` 
 - `scripts/local.mjs` does all of the above. `node scripts/test-local-copy.mjs` holds its rules, and `node scripts/local-copy-check.mjs http://localhost:<port> <outDir>` walks a running copy in Chrome as a new learner.
 - The browser checks need Chrome for Testing as well as Playwright, which `npm ci` installs with no browser: `node scripts/install-check-chrome.mjs`. Both currently assume an Apple Silicon Mac.
 - `library/` is what a new copy's library starts from, beside `packs/` (see `library/README.md`).
+
+## Langy on langy.lol
+
+`wrangler.langy.jsonc` is langy.lol's config (Workers Free, passkeys only; no storage sync, Google/GitHub sign-in or account email). Pass `-c wrangler.langy.jsonc` to every remote wrangler command.
+
+```sh
+npx wrangler login
+npm run db:migrate:langy                 # new migrations
+node scripts/local.mjs --langy seed      # the library from this repo into langy.lol's R2 and D1
+npm run deploy:langy
+node scripts/local.mjs --langy admin     # make an account admin (after signing up)
+```

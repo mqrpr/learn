@@ -28,7 +28,9 @@ process.on("warning", (warning) => {
 const APP = join(dirname(fileURLToPath(import.meta.url)), "..");
 const HOME = join(APP, ".state-local");
 const STATE = join(HOME, "state");
-const RECORD = join(HOME, "copy.json");
+// --langy: the same seeding and admin against langy.lol's remote storage (wrangler.langy.jsonc), with its own record.
+const LANGY = process.argv.includes("--langy");
+const RECORD = join(HOME, LANGY ? "langy.json" : "copy.json");
 const WRANGLER = join(APP, "node_modules", ".bin", "wrangler");
 const DB = "lexicommons";
 const LIBRARY = "lexicommons-library";
@@ -69,7 +71,7 @@ function wrangler(args, { allowFail = false } = {}) {
   return { ok: done.status === 0, text, stdout: done.stdout ?? "" };
 }
 /** Stored data, on this computer only. */
-const local = (args, options) => wrangler([...args, "--local", "--persist-to", STATE], options);
+const local = (args, options) => wrangler([...args, ...(LANGY ? ["--remote", "-c", "wrangler.langy.jsonc"] : ["--local", "--persist-to", STATE])], options);
 const jsonOf = (text) => JSON.parse(text.slice(text.search(/[[{]/)));
 const read = (sql) => jsonOf(local(["d1", "execute", DB, "--json", "--command", sql]).stdout)[0]?.results ?? [];
 
@@ -282,6 +284,7 @@ try {
   if (!command) await run();
   else if (command === "stop") stopServer();
   else if (command === "admin") admin();
+  else if (command === "seed" && LANGY) await seedLibrary(load());
   else if (command === "speech") speech();
   else if (command === "remove") await remove();
   else say("Usage: npm run local [-- --detach | --port <n> | stop | admin [--user <id>] | speech | remove [--yes]]\ndocs/self-host.md is the guide.");
