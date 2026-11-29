@@ -8,6 +8,7 @@
 import { contentLanguage, WORDS } from "./content.js";
 import { glossOfForm, isHeavy, isNotFirst, lemmasOf, oneEnglishEach, pairsWithItself, sentencesWith, shortMeaning, targetOf, thingEnglish } from "./new-words.js";
 import { taughtForm } from "./path.js";
+import { writable } from "./write-rules.js";
 import { wordForWord } from "./reword.js";
 import { ideaLine, ideaName, partsBrought } from "./idea-parts.js";
 import { englishOrderTexts } from "../lx/literal-case.js";
@@ -175,6 +176,15 @@ export function speakWordStep(entry, kind) {
 export function typeWordStep(entry) {
   if (!entry.text) return null;
   return { kind: "type-word", unit: entry.thing.unit, target: entry.thing.lemma ?? null, phrase: entry.thing.phrase ?? null, means: entry.means, ...pictureOf(entry), text: entry.text, ...(entry.thing.article ? { article: entry.thing.article } : {}), skill: "say" };
+}
+
+/**
+ * Write the character: the English and the reading, and you draw the word's characters, each stroke checked as it's drawn. Only a word the stroke
+ * data covers (write-rules.js writable); null for any other, and for every other language. Producing a word from its meaning, as typing it is.
+ */
+export function writeWordStep(entry) {
+  if (!entry.text || !writable(entry.text, contentLanguage())) return null;
+  return { kind: "write-word", unit: entry.thing.unit, target: entry.thing.lemma ?? null, phrase: entry.thing.phrase ?? null, means: entry.means, ...pictureOf(entry), text: entry.text, skill: "say" };
 }
 
 // A word's English for the stray tiles: only the English of its shown meaning (shownThing has taken out its notes and kept its first sense),
@@ -530,6 +540,14 @@ export function lessonSteps(lesson, lessons, ctx, { allowed = null, count = less
     if (thing.formOnly || questions() >= count + 2 || uses.get(thing.unit) >= 3) continue;
     const step = wordStep(entry(thing), pool);
     if (step && can("word")) push(step);
+  }
+  // Chinese: the lesson's new words, the first two, written out by hand at the end of its words (Write the character; none for another language
+  // or a word the strokes don't cover).
+  if (can("write-word")) {
+    for (const thing of todo.filter((one) => !one.formOnly).slice(0, 2)) {
+      const step = writeWordStep(entry(thing));
+      if (step) push(step);
+    }
   }
   // A lesson that brings the last words of an idea's later part (je for belonging, deze and die for this and that) shows that part, after its
   // first question on a sentence that has the idea and one of those words: the idea's card, saying every part you know from now on.

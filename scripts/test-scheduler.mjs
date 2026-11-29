@@ -377,13 +377,14 @@ await test("plan: nothing studied yet: new words, each met on a card and then as
   ok(game.steps.every((s) => s.kind === "card" || s.kind === "meaning"), `whole sentences on unknown words: ${kinds(game)}`);
 });
 
-await test("every game says how it's answered (Study's Tapping, Typing and Speaking): typing Type it and its three twins, speaking Say it, Repeat after and their two word twins, Study cards tapping", () => {
-  eq(GAME_MODES.map((m) => m.id), ["tap", "type", "speak"], "the modes, in Study's order");
+await test("every game says how it's answered (Study's Tapping, Typing, Speaking and Writing): typing Type it and its three twins, speaking Say it, Repeat after and their two word twins, Study cards tapping", () => {
+  eq(GAME_MODES.map((m) => m.id), ["tap", "type", "speak", "write"], "the modes, in Study's order");
   const ids = new Set(GAME_MODES.map((m) => m.id));
   for (const [kind, game] of Object.entries(GAMES)) ok(ids.has(game.mode), `${kind}: mode ${game.mode}`);
   const by = (mode) => Object.keys(GAMES).filter((kind) => modeOf(kind) === mode).sort();
   eq(by("type"), ["hear-gap", "type", "type-gap", "type-word"], "typing");
   eq(by("speak"), ["repeat", "repeat-word", "say", "say-word"], "speaking");
+  eq(by("write"), ["write-word"], "writing");
   eq(by("tap"), ["arrange", "choose", "fill", "listen", "match", "meaning", "place", "see", "translate", "word"], "tapping");
   eq(modeOf("card"), "tap", "Study cards");
   eq(modeOf("nothing"), null, "not a game");

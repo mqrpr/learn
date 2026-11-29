@@ -14,7 +14,31 @@
 // touch), speaking ("dont-know": I don't know, as nobody speaks; "cant-speak": Can't speak now, which swaps the step for one that
 // needs no microphone, then that one is answered), next (false: answer and leave the result up, no Continue).
 
+import { readFileSync } from "node:fs";
 import { fillChoice } from "./step-text.mjs";
+
+// Write the character: each stroke of the word drawn along its median (public/hanzi/strokes), by real pointer input, HanziWriter's own mapping
+// of a character's points (1024 units, drawn 124 below the baseline, 12 px of padding) onto a board of the width it has.
+const STROKES = new URL("../../public/hanzi/strokes/", import.meta.url);
+async function drawWord(ctx) {
+  for (const char of [...ctx.step.text]) {
+    const board = ctx.page.locator('[data-part="session"]:not([data-ghost]) .lx-write-board svg').first();
+    await board.waitFor({ timeout: 8000 });
+    await ctx.page.waitForTimeout(900); // a character after the first comes in after a beat
+    const box = await board.boundingBox();
+    const scale = (box.width - 24) / 1024;
+    const at = ([x, y]) => [box.x + 12 + x * scale, box.y + box.height - (12 + 124 * scale) - y * scale];
+    for (const median of JSON.parse(readFileSync(new URL(`${char}.json`, STROKES), "utf8")).medians) {
+      const [first, ...rest] = median.map(at);
+      await ctx.page.mouse.move(...first);
+      await ctx.page.mouse.down();
+      for (const point of rest) await ctx.page.mouse.move(...point, { steps: 4 });
+      await ctx.page.mouse.up();
+      await ctx.page.waitForTimeout(150);
+    }
+  }
+  await ctx.session.locator('[data-part="answer-bar"] [data-variant="white"]').first().waitFor({ timeout: 8000 });
+}
 
 export const SESSION = '[data-part="session"]:not([data-ghost])';
 const esc = (text) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -236,6 +260,12 @@ export const HANDLERS = {
   repeat: speaking,
   "say-word": speaking,
   "repeat-word": speaking,
+  // Write the character: the word drawn stroke by stroke, or given up when the answer should be wrong.
+  async "write-word"(ctx) {
+    if (ctx.wrong) return dontKnow(ctx);
+    await drawWord(ctx);
+    return {};
+  },
   // A deck's card (an imported deck): its own games (study/deck-steps.js). A card plays as Study cards do; the others are given up.
   async deck(ctx) {
     if (ctx.step.game === "card") return HANDLERS.card(ctx);

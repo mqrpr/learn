@@ -7,6 +7,7 @@
 
 import * as ui from "../lx/ui.js";
 import { el } from "../lx/ui.js";
+import { gameHere } from "./plan.js";
 import { WAYS, getStudySettings, setStudySetting } from "./settings.js";
 import { QUICK_GAMES, askSpeaking, blockedBy, byMode } from "./game-modes.js";
 import { symbol } from "../lx/symbols.js";
@@ -28,7 +29,7 @@ export function gamesSheet({ current = null, onClose = null } = {}) {
   const layer = ui.sheetLayer({ label: "Choose the games", onClose: () => onClose?.() });
   // In Study's order (each a small copy of its button there), Study cards after the games.
   const rank = (way) => (way === "cards" ? QUICK_GAMES.length : QUICK_GAMES.includes(way) ? QUICK_GAMES.indexOf(way) : QUICK_GAMES.length + 1);
-  const ways = Object.entries(WAYS).sort(([a], [b]) => rank(a) - rank(b));
+  const ways = Object.entries(WAYS).filter(([way]) => gameHere(way)).sort(([a], [b]) => rank(a) - rank(b));
   const order = [...ways.filter(([way]) => way === current), ...ways.filter(([way]) => way !== current)];
   const labels = new Map(order);
   const tiles = new Map();

@@ -482,6 +482,8 @@ export const TESTS = {
   // The speaking twins: a word said from its English (saying it), a word heard and said back (how you sound, as Repeat after).
   "say-word": { test: "recall", skill: "say" },
   "repeat-word": { test: "recall", skill: "sound" },
+  // A word drawn from its English, each stroke checked (Chinese): saying it in writing, as typing is.
+  "write-word": { test: "recall", skill: "say" },
   "listen-meaning": { test: "pick", skill: "hear" },
   // A script's letter (a pack that teaches one: kana), shown and how it's said typed: reading it.
   "type-sound": { test: "recall", skill: "read" },

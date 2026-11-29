@@ -84,6 +84,9 @@ const PROMPTS = {
     return `Type it in ${learningName()}`;
   },
   typeHeard: "Type what you hear",
+  get writeWord() {
+    return `Write the ${learningName()} word`;
+  },
   get typeWord() {
     return `Type the ${learningName()} word`;
   },
@@ -1616,6 +1619,41 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     setBar(null, checkNow, el("div", { class: "lx-answer-actions" }, idontknow(step)));
   }
 
+  // Write the character: the English and the word's reading, and you draw its characters, each stroke checked as it's drawn (study/write.js,
+  // HanziWriter, loaded now). Done with about one wrong stroke a character or fewer is right; more is a miss, but the word is still written out.
+  function writeWordStep(step) {
+    const chars = [...step.text].length;
+    const status = el("p", { class: "lx-muted lx-write-status", "aria-live": "polite" });
+    const host = el("div", { class: "lx-write-host" });
+    const reading = readingOfForm(step.text);
+    const game = el("div", { class: "lx-stack lx-write lx-game" }, reading ? el("p", { class: "lx-write-reading", lang: "zh" }, reading) : null, host, status);
+    show(stepTag(step), prompt(PROMPTS.writeWord, step.means), el("div", { class: "lx-stack lx-reach" }, game));
+    const here = current;
+    import("./write.js")
+      .then(({ library, writeWord }) =>
+        library().then((HanziWriter) => {
+          if (current !== here) return;
+          const size = Math.min(280, Math.max(200, window.innerHeight - 420));
+          const written = writeWord(HanziWriter, host, step.text, {
+            size,
+            onChar: (at, total) => (status.textContent = total > 1 ? t("study.write.charOf", { n: at + 1, total }) : ""),
+            onMistake: () => {},
+            onDone: ({ mistakes }) => {
+              if (current !== here || current.answered) return;
+              const correct = mistakes <= chars;
+              record([{ concept: step.unit, outcome: correct ? "right" : "wrong", activity: "write-word", ...TESTS["write-word"] }]);
+              touched.add(step.unit);
+              if (settings.listening.answers) afterAnswerSound(() => voice.speakWord(step.text));
+              finishStep(correct ? "right" : "wrong", { feedbackMeaning: correct ? "right" : "wrong", title: correct ? "Right" : "Not quite", text: `${step.text}: ${step.means}` });
+            },
+          });
+          here.leave = () => written.destroy();
+        }),
+      )
+      .catch(() => current === here && (status.textContent = t("study.write.offline")));
+    setBar(null, el("div", { class: "lx-answer-actions" }, idontknow(step)));
+  }
+
   const idontknow = (step) =>
     ui.button(quiet("I don't know"), {
       variant: "fade",
@@ -1624,7 +1662,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
         if (current.answered) return;
         record([{ concept: step.unit, outcome: "wrong", activity: step.kind, ...TESTS[step.kind] }]);
         touched.add(step.unit);
-        const answer = step.kind === "see" ? `${step.text}: ${step.options[step.correct].label}` : step.kind === "type-word" ? `${step.text}: ${step.means}` : `${step.options[step.correct]}: ${step.means}`;
+        const answer = step.kind === "see" ? `${step.text}: ${step.options[step.correct].label}` : step.kind === "type-word" || step.kind === "write-word" ? `${step.text}: ${step.means}` : `${step.options[step.correct]}: ${step.means}`;
         finishStep("wrong", { feedbackMeaning: "wrong", title: "Here's the answer", text: answer, skipped: true });
       },
     });
@@ -2384,6 +2422,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
   function renderStep() {
     const step = plan.steps[index];
     current?.stopListening?.();
+    current?.leave?.();
     current = { answered: false };
     closeMeaning();
     // The last step's sentence stops when you move on.
@@ -2408,6 +2447,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     else if (step.kind === "see") seeStep(step);
     else if (step.kind === "word") wordStep(step);
     else if (step.kind === "type-word") typeWordStep(step);
+    else if (step.kind === "write-word") writeWordStep(step);
     else if (step.kind === "card") cardStep(step);
     else if (step.kind === "match") matchRound(step);
     else if (["say", "repeat", "say-word", "repeat-word"].includes(step.kind)) sayStep(step);
