@@ -18,6 +18,16 @@ import { DatabaseSync } from "node:sqlite";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
+/** Node 22 to 24 offer mode "transform"; newer Node takes only "strip" (types erased in place), which is enough for the Worker's files. */
+function stripTs(source, url) {
+  try {
+    return stripTypeScriptTypes(source, { mode: "transform", sourceUrl: url });
+  } catch (error) {
+    if (error?.code !== "ERR_INVALID_ARG_VALUE") throw error;
+    return stripTypeScriptTypes(source, { mode: "strip" });
+  }
+}
+
 registerHooks({
   resolve(specifier, context, next) {
     // Extensionless, as the Worker's imports are (a name like weave-rules.generated is still one).
@@ -30,7 +40,7 @@ registerHooks({
   },
   load(url, context, next) {
     if (!url.endsWith(".ts")) return next(url, context);
-    return { format: "module", source: stripTypeScriptTypes(readFileSync(fileURLToPath(url), "utf8"), { mode: "transform", sourceUrl: url }), shortCircuit: true };
+    return { format: "module", source: stripTs(readFileSync(fileURLToPath(url), "utf8"), url), shortCircuit: true };
   },
 });
 
