@@ -22,7 +22,10 @@ mkdirSync(join(outDir, "strokes"), { recursive: true });
 let missing = 0;
 for (const level of levels) {
   const pack = JSON.parse(readFileSync(join(root, "packs", `hsk-zh-${level}.json`), "utf8"));
+  const lower = new Set();
+  for (let l = 1; l < level; l++) for (const word of Object.keys(JSON.parse(readFileSync(join(root, "packs", `hsk-zh-${l}.json`), "utf8")).words)) lower.add(word);
   const words = Object.entries(pack.words)
+    .filter(([word]) => !lower.has(word)) // a level lists only its own new words, never the lower levels'
     .filter(([word]) => word.match(HAN)?.length === [...word].length) // only words written entirely in characters
     .map(([word, gloss]) => [word, pack.readings?.[word] ?? "", gloss]);
   for (const [word] of words) {

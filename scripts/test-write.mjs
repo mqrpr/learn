@@ -56,7 +56,13 @@ for (const level of WRITE_LEVELS) {
 for (const level of WRITE_LEVELS) {
   const pack = read(`packs/hsk-zh-${level}.json`);
   const list = new Set(read(`public/hanzi/hsk${level}.json`).words.map((w) => w[0]));
-  for (const word of Object.keys(pack.words)) if (charsOf(word).length === [...word].length && !list.has(word)) check(false, `HSK ${level}: ${word} missing from the list`);
+  const lower = new Set();
+  for (let l = 1; l < level; l++) for (const word of Object.keys(read(`packs/hsk-zh-${l}.json`).words)) lower.add(word);
+  for (const word of Object.keys(pack.words)) {
+    const whole = charsOf(word).length === [...word].length;
+    if (whole && !lower.has(word) && !list.has(word)) check(false, `HSK ${level}: ${word} missing from the list`);
+    if (lower.has(word) && list.has(word)) check(false, `HSK ${level}: ${word} is a lower level's word, listed again`);
+  }
 }
 check(existsSync(join(root, "public/hanzi/ARPHICPL.TXT")) && /ARPHIC PUBLIC LICENSE/.test(readFileSync(join(root, "public/hanzi/ARPHICPL.TXT"), "utf8")), "the Arphic license ships with the strokes");
 check(/Make Me a Hanzi/.test(readFileSync(join(root, "public/hanzi/CREDITS.md"), "utf8")), "the credits name the data's source");
