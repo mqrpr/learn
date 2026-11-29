@@ -27,7 +27,7 @@ export function writable(word, lang) {
 }
 
 const plain = (text) => text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[\s·'’-]/g, "");
-const FOUND = 40;
+const FOUND = 120;
 
 /** The words of a level that a typed query finds (its characters, its pinyin without tones, or its English), the list's order, at most `limit`; all of them with nothing typed. */
 export function findWords(words, query, limit = FOUND) {

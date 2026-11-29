@@ -86,6 +86,11 @@ check(true, "the page opens on its choice of what to write");
 const found = async () => page.locator(".lx-write-found li").allTextContents();
 const all = (await found()).length;
 check(all > 5, `the list starts with words (${all})`);
+// The words are square tiles: hanzi, reading, English; a row of them side by side, each at least 44 px, none wider than the screen.
+const tiles = await page.locator(".lx-write-tile").evaluateAll((els) => els.slice(0, 12).map((e) => { const r = e.getBoundingClientRect(); return { w: r.width, h: r.height, x: r.x, y: r.y, hanzi: !!e.querySelector(".lx-write-tile-hanzi")?.textContent, reading: !!e.querySelector(".lx-write-tile-reading")?.textContent, gloss: !!e.querySelector(".lx-write-tile-gloss")?.textContent }; }));
+check(tiles.length === 12 && tiles.every((x) => Math.abs(x.w - x.h) < 2 && x.w >= 44 && x.x + x.w <= 390 && x.hanzi && x.reading && x.gloss), "each word is a square tile with hanzi, reading and English");
+check(tiles.filter((x) => x.y === tiles[0].y).length >= 3, "tiles sit side by side");
+await page.screenshot({ path: join(OUT, "tiles.png") });
 await page.locator('[data-part="search-field"] input').fill("ma");
 await page.waitForTimeout(150);
 check((await found()).some((row) => row.includes("吗")), "a search by pinyin finds 吗");

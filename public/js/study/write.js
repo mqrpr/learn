@@ -141,11 +141,17 @@ export function writePage(page, { level = savedLevel() } = {}) {
         list.replaceChildren(
           ...(rows.length
             ? rows.map((entry) =>
-                ui.listRow({
-                  title: entry[0],
-                  sub: entry[1] ? `${entry[1]} · ${entry[2]}` : t("study.write.yours"),
-                  onclick: () => write(entry),
-                }),
+                el(
+                  "li",
+                  { class: "lx-write-cell" },
+                  el(
+                    "button",
+                    { type: "button", class: "lx-write-tile", onclick: () => write(entry) },
+                    el("span", { class: "lx-write-tile-hanzi", lang: "zh" }, entry[0]),
+                    el("span", { class: "lx-write-tile-reading" }, entry[1] || t("study.write.yours")),
+                    ...(entry[2] ? [el("span", { class: "lx-write-tile-gloss" }, entry[2])] : []),
+                  ),
+                ),
               )
             : [el("li", { class: "lx-muted lx-write-none" }, t("study.write.noMatch"))]),
         );
