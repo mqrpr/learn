@@ -76,7 +76,7 @@ function centeredBaseline(g, words, foot) {
  */
 export async function tintaForCard() {
   try {
-    const { stillSvg } = await import("../character/rig/inkdrop/tinta.js");
+    const { stillSvg } = await import("../character/rig/ama/ama.js");
     const url = URL.createObjectURL(new Blob([stillSvg("right", { palette: "dark", size: CHARACTER_BOX.height })], { type: "image/svg+xml" }));
     try {
       const picture = new Image();

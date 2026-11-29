@@ -40,7 +40,7 @@
 //   each, the one it's on marked data-pointed; then it looks back at you. A move, so a press finishes it.
 
 import { motionOn, registerTicker } from "../lx/motion.js";
-import { STATES, VIEW, VIEW_LOADING, tinta } from "./rig/inkdrop/tinta.js";
+import { STATES, VIEW, VIEW_LOADING, tinta } from "./rig/ama/ama.js";
 import { loudness, speechTrack } from "./rig/kit/speech.js";
 import { onSpeech } from "./speaking.js";
 import { hasFirst, inkOf, keepFirst, kindOf, placed } from "./firsts.js";
