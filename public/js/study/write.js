@@ -92,9 +92,10 @@ export function writeWord(HanziWriter, host, word, { onChar = () => {}, onMistak
 export function writePage(page, { level = savedLevel() } = {}) {
   let gone = false;
   let current = null;
+  const head = ui.pageTitle(t("study.write.title"));
   const levels = el(
     "div",
-    { class: "lx-write-actions" },
+    { class: "lx-write-levels" },
     ...WRITE_LEVELS.map((n) =>
       ui.button(t("study.write.level", { n }), {
         variant: n === level ? "white" : "gray",
@@ -111,7 +112,7 @@ export function writePage(page, { level = savedLevel() } = {}) {
     ),
   );
   const body = el("div", { class: "lx-stack lx-write" });
-  page.replaceChildren(levels, body);
+  page.replaceChildren(head, levels, body);
 
   const fail = (text) => !gone && body.replaceChildren(ui.emptyState(text, { pose: "off" }));
 
@@ -132,7 +133,7 @@ export function writePage(page, { level = savedLevel() } = {}) {
     function pick() {
       current?.destroy();
       current = null;
-      levels.hidden = false;
+      head.hidden = levels.hidden = false;
       const list = el("ul", { part: "list", class: "lx-write-found" });
       const draw = (query) => {
         const typed = query.trim();
@@ -157,14 +158,14 @@ export function writePage(page, { level = savedLevel() } = {}) {
         );
       };
       const search = ui.searchField({ label: t("study.write.find"), oninput: draw, onsubmit: draw });
-      body.replaceChildren(search, ui.button(t("study.write.random"), { variant: "white", size: "lg", block: true, icon: "moved", onclick: () => write(randomWord()) }), list);
+      body.replaceChildren(search, ui.button(t("study.write.random"), { variant: "calm", block: true, icon: "moved", onclick: () => write(randomWord()) }), list);
       draw("");
     }
 
     // Writing one word: its English and reading over the board.
     function write([word, reading, gloss]) {
       current?.destroy();
-      levels.hidden = true;
+      head.hidden = levels.hidden = true;
       const host = el("div", { class: "lx-write-host" });
       const status = el("p", { class: "lx-muted lx-write-status", "aria-live": "polite" });
       const caption = el("p", { class: "lx-muted lx-write-char" });

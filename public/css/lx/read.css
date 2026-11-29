@@ -107,7 +107,8 @@
   /* Weave your own (weave-own.js): Read's lead where texts can be woven. Words, a short numbered list, one button its own width. */
   .lx-weave-own { display: flex; flex-direction: column; gap: var(--space-2); align-items: flex-start; }
   .lx-weave-own:empty { display: none; }
-  .lx-weave-own > p { margin: 0; max-width: 62ch; text-wrap: pretty; }
+  /* Its words say what it is; quieter than the heading and the story under them, so the page reads heading, then the thing to press. */
+  .lx-weave-own > p { margin: 0 0 var(--space-2); max-width: 62ch; color: var(--ink-2); line-height: 1.5; text-wrap: pretty; }
   /* The woven story with it: its cover small, and the line that names the press beside it. */
   .lx-weave-own-story { display: flex; align-items: center; gap: var(--space-3); align-self: stretch; }
   .lx-weave-own-story > [data-part="book-tile"] { flex: 0 0 72px; width: 72px; }

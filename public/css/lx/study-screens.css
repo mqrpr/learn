@@ -155,6 +155,8 @@
 
   /* ---------- What you know: the number first, then what opens the rest ---------- */
   .lx-know-top [data-part="empty-state"] { border: 0; padding-block: var(--space-2); }
+  /* A new account's Knowledge: its words, then room before the one way to start. */
+  .lx-know-top [data-part="empty-state"] > p { margin: 0 0 var(--space-5); line-height: 1.5; }
   [data-part="know-headline"] { padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; gap: var(--space-3); }
   [data-part="know-headline"] .lx-know-share-row { grid-template-columns: 120px minmax(0, 1fr); }
   [data-part="know-headline"] [data-part="share-ring"] { width: 120px; height: 120px; }
@@ -212,21 +214,27 @@
 
   /* Write the characters (study/write.js): the English over a square to draw in, HanziWriter's svg inside it. */
   .lx-write { align-items: center; text-align: center; }
+  /* Choosing a word: the levels one row you can scroll (never wrapped into a ragged second line), the search the column's width, the tiles
+     pressable cards as the bible has them (a border, no background, a hard edge under), the character large over its reading. */
+  .lx-write:has(> .lx-write-found) { align-items: stretch; text-align: start; }
+  .lx-write-levels { display: flex; gap: var(--space-2); margin-inline: calc(-1 * var(--space-4)); padding: var(--space-1) var(--space-4) var(--space-2); overflow-x: auto; scrollbar-width: none; }
+  .lx-write-levels::-webkit-scrollbar { display: none; }
+  .lx-write-levels > [data-part="button"] { flex: none; border-radius: var(--radius-full); }
   .lx-write-reading { margin: 0; font-size: var(--size-20, 20px); color: var(--ink-2); }
   .lx-write-gloss { margin: 0; }
   .lx-write-char, .lx-write-status, .lx-write-progress { margin: 0; min-height: 1.4em; }
   .lx-write-host { display: flex; justify-content: center; }
-  .lx-write-board { width: 280px; height: 280px; border: 1px solid var(--ink-4); border-radius: var(--radius-12); background: var(--fill); touch-action: none; user-select: none; -webkit-user-select: none; }
+  .lx-write-board { width: 280px; height: 280px; border: 2px solid var(--line-strong); border-radius: var(--radius-16); background: var(--fill); touch-action: none; user-select: none; -webkit-user-select: none; }
   .lx-write-board[data-state="right"] { border-color: var(--go); }
   .lx-write-board svg { display: block; }
-  .lx-write-found { list-style: none; margin: 0; padding: 0; width: 100%; display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: var(--space-2); }
+  .lx-write-found { list-style: none; margin: 0; padding: 0; width: 100%; display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: var(--space-3) var(--space-2); }
   .lx-write-found .lx-write-none { grid-column: 1 / -1; }
-  .lx-write-cell { display: flex; }
-  .lx-write-tile { flex: 1; aspect-ratio: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: var(--space-2); border: 1px solid var(--ink-4); border-radius: var(--radius-12); background: var(--fill); color: var(--ink); font: inherit; text-align: center; cursor: pointer; overflow: hidden; }
-  .lx-write-tile:active { background: var(--fill-active); }
-  .lx-write-tile-hanzi { font-size: 32px; line-height: 1.15; }
-  .lx-write-tile-reading { font-size: 13px; color: var(--ink-2); max-width: 100%; overflow-wrap: anywhere; }
-  .lx-write-tile-gloss { font-size: 12px; color: var(--ink-2); max-width: 100%; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-  @media (hover: hover) { .lx-write-tile:hover { background: var(--fill-active); } }
+  .lx-write-cell { display: flex; padding-bottom: 3px; }
+  .lx-write-tile { flex: 1; aspect-ratio: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0; padding: var(--space-2); border: 2px solid var(--line-strong); border-radius: var(--radius-16); background: none; box-shadow: 0 3px 0 var(--line-strong); color: var(--ink-1); font: inherit; text-align: center; cursor: pointer; overflow: hidden; transition: transform 70ms var(--ease-standard), box-shadow 70ms var(--ease-standard); }
+  .lx-write-tile:active { background: var(--fill-active); transform: translateY(2px); box-shadow: 0 1px 0 var(--line-strong); }
+  .lx-write-tile-hanzi { font-size: 38px; font-weight: 500; line-height: 1.2; }
+  .lx-write-tile-reading { font-size: var(--size-14); color: var(--ink-1); max-width: 100%; overflow-wrap: anywhere; }
+  .lx-write-tile-gloss { font-size: var(--size-12); color: var(--ink-2); max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  @media (hover: hover) { .lx-write-tile:hover { background: var(--fill-hover); } }
   .lx-write-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); justify-content: center; }
 }
