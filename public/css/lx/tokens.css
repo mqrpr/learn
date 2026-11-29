@@ -38,11 +38,14 @@
 
 @layer lx.tokens {
   :root {
-    /* The way forward (Start, Continue): Tinta's ink, its deep shade the hard edge. */
-    --go: var(--art-violet);
-    --go-deep: var(--art-violet-deep);
-    --on-go: #ffffff;
+    /* The way forward (Start, Continue): the theme's solid ink, black on white or white on black (the black-and-white redesign, 29 Nov 2026). */
+    --go: var(--solid);
+    --go-deep: var(--solid);
+    --on-go: var(--on-solid);
     /* Solid line colors, so lines that meet or cross never double up (docs/design-bible.md). */
+    /* The interface's own accent (progress, the path's strip, a word being said, an idea's words): ink, never a hue, so the art keeps all the color. */
+    --ui-accent: var(--ink-1);
+    --ui-accent-lit: color-mix(in oklab, var(--ink-1) 45%, var(--canvas));
     --line-strong: color-mix(in srgb, var(--ink-1) 26%, var(--canvas));
     --line: color-mix(in srgb, var(--ink-1) 14%, var(--canvas));
     --size-stat: 40px;
@@ -160,9 +163,9 @@
     --bar-edge: rgba(255, 255, 255, 0.13);
     --bar-rim: inset 0 1px 0 rgba(255, 255, 255, 0.09);
     --bar-shadow: 0 10px 28px -6px rgba(0, 0, 0, 0.7);
-    --tab-on: #a68cff;
+    --tab-on: var(--ink-1);
     --tab-bubble: color-mix(in srgb, var(--tab-on) 18%, color-mix(in srgb, var(--chrome) 82%, transparent));
-    --tab-bubble-edge: rgba(166, 140, 255, 0.28);
+    --tab-bubble-edge: color-mix(in srgb, var(--ink-1) 22%, transparent);
     --chrome: #0b0b0a;
     --well: #151513;
     --fill: rgba(30, 29, 26, 0.88);
@@ -227,9 +230,9 @@
     --bar-edge: rgba(255, 255, 255, 0.7);
     --bar-rim: inset 0 1px 0 rgba(255, 255, 255, 0.9);
     --bar-shadow: 0 0 0 0.5px rgba(40, 34, 20, 0.12), 0 10px 28px -8px rgba(40, 30, 10, 0.28);
-    --tab-on: #5e40c4;
+    --tab-on: var(--ink-1);
     --tab-bubble: color-mix(in srgb, var(--tab-on) 10%, rgba(255, 255, 255, 0.88));
-    --tab-bubble-edge: rgba(94, 64, 196, 0.2);
+    --tab-bubble-edge: color-mix(in srgb, var(--ink-1) 18%, transparent);
     --chrome: #f6f5f2;
     --well: #f3f2ee;
     --fill: rgba(250, 249, 246, 0.94);
@@ -290,9 +293,9 @@
       --bar-edge: rgba(255, 255, 255, 0.7);
       --bar-rim: inset 0 1px 0 rgba(255, 255, 255, 0.9);
       --bar-shadow: 0 0 0 0.5px rgba(40, 34, 20, 0.12), 0 10px 28px -8px rgba(40, 30, 10, 0.28);
-      --tab-on: #5e40c4;
+      --tab-on: var(--ink-1);
       --tab-bubble: color-mix(in srgb, var(--tab-on) 10%, rgba(255, 255, 255, 0.88));
-      --tab-bubble-edge: rgba(94, 64, 196, 0.2);
+      --tab-bubble-edge: color-mix(in srgb, var(--ink-1) 18%, transparent);
       --chrome: #f6f5f2;
       --well: #f3f2ee;
       --fill: rgba(250, 249, 246, 0.94);
@@ -381,9 +384,9 @@
     --bar-edge: rgba(255, 255, 255, 0.7);
     --bar-rim: inset 0 1px 0 rgba(255, 255, 255, 0.9);
     --bar-shadow: 0 0 0 0.5px rgba(40, 34, 20, 0.12), 0 10px 28px -8px rgba(40, 30, 10, 0.28);
-    --tab-on: #5e40c4;
+    --tab-on: var(--ink-1);
     --tab-bubble: color-mix(in srgb, var(--tab-on) 10%, rgba(255, 255, 255, 0.88));
-    --tab-bubble-edge: rgba(94, 64, 196, 0.2);
+    --tab-bubble-edge: color-mix(in srgb, var(--ink-1) 18%, transparent);
     --chrome: #efe5cc;
     --well: #ebe0c4;
     --fill: rgba(239, 229, 204, 0.94);

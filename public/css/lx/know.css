@@ -579,7 +579,7 @@
   [data-part="streak-month-days"]:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
   /* A plain day (nothing that day) is a quiet ring in the theme's strong edge: seen as a day, never as missed, quieter than a pause. */
   [data-part="streak-day"] { display: inline-block; width: 14px; height: 14px; border: 1.5px solid var(--edge-strong); border-radius: 50%; box-sizing: border-box; }
-  [data-part="streak-day"][data-state="studied"] { border-color: var(--art-violet); background: var(--art-violet); }
+  [data-part="streak-day"][data-state="studied"] { border-color: var(--ui-accent); background: var(--ui-accent); }
   /* Tinta's ink where it's his in spirit: the streak's drop, the week's splats (the drip he throws into today's square), a studied day here and
      the trail he leaves on Study's path strip (its line, a blot for each lesson done, the ring he stands on) are his ink while a theme colors
      him (character/ink.js publishInk: data-tinta-themed and --tinta-now-*), the art's violet otherwise. */
@@ -1101,7 +1101,7 @@
      page's line), the one you're on outlined; under it that hundred, as its page has it. */
   [data-part="hundreds-strip"] { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 4px; }
   .lx-hundred-bar { position: relative; display: block; height: 10px; border-radius: 3px; background: var(--line); overflow: hidden; }
-  .lx-hundred-bar > i { position: absolute; inset: 0 auto 0 0; width: calc(var(--fill, 0) * 100%); background: var(--art-violet); }
+  .lx-hundred-bar > i { position: absolute; inset: 0 auto 0 0; width: calc(var(--fill, 0) * 100%); background: var(--ui-accent); }
   .lx-hundred-bar[data-on] { outline: 2px solid var(--ink-1); outline-offset: 2px; }
   .lx-everyday-hundred { gap: var(--space-2); }
   /* Everyday: the commonest words as a page, yours in ink, the rest blank, each blank as long as its word. */

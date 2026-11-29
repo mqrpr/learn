@@ -5,21 +5,20 @@
   [data-part="button"][data-variant="go"] {
     position: relative;
     min-height: 56px;
-    margin-bottom: 4px;
     border: 0;
-    border-radius: var(--radius-16);
+    border-radius: var(--radius-full);
     background: var(--go);
     color: var(--on-go);
-    font: 700 18px / 1 var(--type-head);
+    font: 600 17px / 1 var(--type-ui);
     letter-spacing: -0.01em;
-    box-shadow: 0 4px 0 var(--go-deep);
-    transition: transform 70ms var(--ease-standard), box-shadow 70ms var(--ease-standard);
+    transition: transform 90ms var(--ease-standard), filter 90ms var(--ease-standard);
   }
-  [data-part="button"][data-variant="go"]:not(:disabled):active { transform: translateY(3px); box-shadow: 0 1px 0 var(--go-deep); background: var(--go); }
+  /* Flat and round (the black-and-white redesign): a press sinks it a little and dims it, with no edge under it. */
+  [data-part="button"][data-variant="go"]:not(:disabled):active { transform: scale(0.97); filter: brightness(0.85); background: var(--go); }
   @media (hover: hover) { [data-part="button"][data-variant="go"]:not(:disabled):hover { background: var(--go); filter: brightness(1.06); } }
 
   /* The day's already counted: the same action, nothing pushing it. A border, because it's a choice. */
-  [data-part="button"][data-variant="calm"] { min-height: 56px; border: 2px solid var(--line-strong); border-radius: var(--radius-16); background: none; color: var(--ink-1); font: 700 18px / 1 var(--type-head); letter-spacing: -0.01em; }
+  [data-part="button"][data-variant="calm"] { min-height: 56px; border: 1.5px solid var(--line-strong); border-radius: var(--radius-full); background: none; color: var(--ink-1); font: 600 17px / 1 var(--type-ui); letter-spacing: -0.01em; }
   [data-part="button"][data-variant="calm"]:not(:disabled):active { background: var(--fill-active); }
 
   [data-part="app-title"] { font-weight: 700; }
@@ -223,14 +222,14 @@
   .lx-tile-bars { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; align-items: end; height: 22px; margin-top: var(--space-2); }
   .lx-tile-bar { height: max(5px, calc(var(--fill, 0) * 100%)); border-radius: 3px; background: var(--edge-strong); }
   .lx-tile-bar[data-state="future"] { background: var(--hair); }
-  .lx-tile-bar[data-state="done"] { background: var(--art-violet); }
+  .lx-tile-bar[data-state="done"] { background: var(--ui-accent); }
 
   /* The chart: on the page, in Tinta's ink, today bright. */
   [data-part="know-link-card"] { padding: 0; border: 0; border-radius: 0; background: none; }
   [data-part="know-link-card"]:active { background: none; opacity: 0.7; }
   [data-part="know-link-card"] h2 { font: 700 var(--size-20) / 1.2 var(--type-head); }
   [data-part="know-link-card"] .lx-link-card-head { min-height: 0; }
-  [data-part="know-link-card"] [data-part="growth-day"] { background: var(--art-violet); }
+  [data-part="know-link-card"] [data-part="growth-day"] { background: var(--ui-accent); }
   [data-part="know-link-card"] [data-part="growth-day"][data-state="today"] { background: var(--ink-1); }
   [data-part="know-link-card"] .lx-growth-plot { grid-template-columns: minmax(0, 1fr); grid-template-rows: 96px auto; }
   [data-part="know-link-card"] .lx-growth-caption,
@@ -297,11 +296,11 @@
   .lx-path-strip-line { position: relative; display: block; flex: 0 0 100%; padding-top: 33px; }
   .lx-path-strip-line > svg.lx-strip { display: block; width: 100%; height: auto; max-width: none; overflow: visible; }
   .lx-path-strip-line > [data-part="character"] { position: absolute; bottom: 31px; left: calc(var(--at) * 100%); transform: translateX(-50%); }
-  .lx-strip-done { fill: none; stroke: var(--art-violet); stroke-width: 5; stroke-linecap: round; }
+  .lx-strip-done { fill: none; stroke: var(--ui-accent); stroke-width: 5; stroke-linecap: round; }
   .lx-strip-ahead { fill: none; stroke: var(--line-strong); stroke-width: 2; stroke-dasharray: 1 7; stroke-linecap: round; }
-  .lx-strip-blot { fill: var(--art-violet); }
+  .lx-strip-blot { fill: var(--ui-accent); }
   .lx-strip-next { fill: var(--canvas); stroke: var(--line-strong); stroke-width: 2; }
-  .lx-strip-here { fill: var(--canvas); stroke: var(--art-violet); stroke-width: 4; }
+  .lx-strip-here { fill: var(--canvas); stroke: var(--ui-accent); stroke-width: 4; }
   @media (max-width: 359.98px) {
     [data-part="study-door"] { column-gap: var(--space-3); min-height: 92px; }
     [data-part="study-door"] > svg[data-symbol] { width: 64px; height: 64px; }
@@ -364,8 +363,8 @@
   [data-part="progress-step"] { height: 6px; border-radius: 0; background: var(--strength-0); }
   [data-part="progress-step"]:first-child { border-radius: 3px 0 0 3px; }
   [data-part="progress-step"]:last-child { border-radius: 0 3px 3px 0; }
-  [data-part="progress-step"]:is([data-state="right"], [data-state="wrong"]) { background: var(--art-violet); }
-  [data-part="progress-step"][data-state="current"] { background: var(--art-violet-lit); }
+  [data-part="progress-step"]:is([data-state="right"], [data-state="wrong"]) { background: var(--ui-accent); }
+  [data-part="progress-step"][data-state="current"] { background: var(--ui-accent-lit); }
 
   /* The sentence in question, on a flash card: its clipped corner is drawn (session.js), nothing behind it. */
   :is([data-part="activity-prompt"] > p, [data-part="see-word"], [data-part="translate-line"], .lx-stimulus > [data-part="spoken-line"]) { position: relative; box-sizing: border-box; width: 100%; margin-top: var(--space-2); margin-bottom: 3px; padding: var(--space-4); border-radius: 16px; border: 2px solid transparent; background: none; font: 500 22px / 1.3 var(--type-read); }
@@ -385,8 +384,8 @@
   [data-part="feedback"] { align-items: flex-start; }
 
   /* A sentence's new words, and the word being said: a line of ink under them, not a box round them. Nothing moves. */
-  [data-part="target-word"][data-state="target"] { padding-inline: 0; border-color: transparent; outline: 0; background: none; box-shadow: none; color: var(--ink-1); font-weight: 600; text-decoration: underline solid var(--art-violet-lit) 3px; text-underline-position: under; text-underline-offset: 2px; text-decoration-skip-ink: none; }
-  :is([data-part="spoken-word"], [data-part="target-word"])[data-speaking] { background: none; box-shadow: none; text-decoration: underline solid var(--art-violet-lit) 3px; text-underline-position: under; text-underline-offset: 2px; text-decoration-skip-ink: none; }
+  [data-part="target-word"][data-state="target"] { padding-inline: 0; border-color: transparent; outline: 0; background: none; box-shadow: none; color: var(--ink-1); font-weight: 600; text-decoration: underline solid var(--ui-accent-lit) 3px; text-underline-position: under; text-underline-offset: 2px; text-decoration-skip-ink: none; }
+  :is([data-part="spoken-word"], [data-part="target-word"])[data-speaking] { background: none; box-shadow: none; text-decoration: underline solid var(--ui-accent-lit) 3px; text-underline-position: under; text-underline-offset: 2px; text-decoration-skip-ink: none; }
 
   /* ---------- the way in, hanging off the words under the result ---------- */
   [data-part="concept-row"] { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--space-3); padding-left: var(--hang, 0px); }
@@ -424,7 +423,7 @@
   /* A word the rule is about, lit: a wash of the art's violet behind it (it draws in left to right on the picture), the word in full ink. */
   .lx-concept-mark, .lx-rule-word[data-lit] { padding: 0 3px; margin: 0 -1px; border-radius: 6px; background: linear-gradient(var(--rule-lit), var(--rule-lit)) no-repeat left / 100% 100%; color: var(--ink-1); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
   /* The picture's colors on the picture itself, so it carries them wherever it's drawn (the sheet, a lesson's idea, Knowledge's ideas). */
-  [data-part="concept-sheet"], .lx-rule { --rule-lit: color-mix(in srgb, var(--art-violet) 30%, transparent); --rule-piece: color-mix(in srgb, var(--art-violet) 14%, transparent); --rule-ink: color-mix(in oklab, var(--art-violet) 72%, var(--ink-1)); }
+  [data-part="concept-sheet"], .lx-rule { --rule-lit: color-mix(in srgb, var(--ui-accent) 30%, transparent); --rule-piece: color-mix(in srgb, var(--ui-accent) 14%, transparent); --rule-ink: color-mix(in oklab, var(--ui-accent) 72%, var(--ink-1)); }
   /* A rule's picture (study/concept-picture.js): the sentence large, its words lit, the rule's shape drawn on them in the art's violet. */
   .lx-rule { display: flex; flex-direction: column; gap: var(--space-2); margin: 0; }
   .lx-rule-stage { position: relative; padding: var(--space-4) 0 var(--space-3); }
@@ -447,7 +446,7 @@
   .lx-rule-word[data-piece] { padding: 0 3px; margin: 0 -1px; border-radius: 6px; background: linear-gradient(var(--rule-piece), var(--rule-piece)) no-repeat left / 100% 100%; box-shadow: inset 0 0 0 1.5px var(--rule-lit); }
   /* An affix's letters, colored on a range of the word's own text (concept-picture.js, the Highlight API): the word is never split, so
      joined letters keep joining. Without the API, an underline is drawn from the range's rects (lx-rule-affix-line). */
-  ::highlight(lx-rule-affix) { color: var(--art-violet); text-decoration: underline 2px var(--art-violet); text-underline-offset: 4px; }
+  ::highlight(lx-rule-affix) { color: var(--ui-accent); text-decoration: underline 2px var(--ui-accent); text-underline-offset: 4px; }
   .lx-rule-shape { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
   .lx-rule-shape path { stroke: var(--rule-ink); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
   .lx-rule-shape .lx-rule-ring { stroke-width: 1.5; }
