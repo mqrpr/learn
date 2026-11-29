@@ -299,3 +299,9 @@
   :root[data-theme="auto"] .lx-loading .sp-f-drop-glass { fill: var(--tinta-ink-shade, var(--tinta-auto-shade, #7452D6)); }
   :root[data-theme="auto"] .lx-loading .sp-s-drop-glass { stroke: var(--tinta-ink-shade, var(--tinta-auto-shade, #7452D6)); }
 }
+
+/* Ama (the black-and-white redesign, 29 Nov 2026): the splash's frames and the loading picture in the theme's ink on its canvas. */
+.lx-splash .sp-ama-ink, .lx-loading .sp-ama-ink { fill: var(--ink-1, #F1EFEA); }
+.lx-splash .sp-ama-ink-line, .lx-loading .sp-ama-ink-line { stroke: var(--ink-1, #F1EFEA); }
+.lx-splash .sp-ama-bg, .lx-loading .sp-ama-bg { fill: var(--canvas, #000000); }
+.lx-splash .sp-ama-bg-line, .lx-loading .sp-ama-bg-line { stroke: var(--canvas, #000000); }

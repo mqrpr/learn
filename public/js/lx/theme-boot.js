@@ -125,7 +125,8 @@ if (window.performance && performance.setResourceTimingBufferSize) performance.s
       mode = "hold";
     } else {
       localStorage.setItem("lx.splash.day", day);
-      mode = still ? "still" : "play";
+      // Ama has no fall to play (the ink drop's splash went with Tinta): the day's first open shows its still, as with Animations Off.
+      mode = "still";
     }
     root.setAttribute("data-splash", mode);
     // iOS starts the page a screen tall and takes the status bar off it about 90 ms later, so the first paint would draw the
