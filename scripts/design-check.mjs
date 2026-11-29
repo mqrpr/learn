@@ -440,25 +440,20 @@ await stage("Tinta: every state draws, a press finishes a reaction, stills hold,
     return Object.keys(rig).filter((k) => typeof rig[k]?.frame === "function" && (rig[k].loop === true || Number.isFinite(rig[k].dur))).length;
   });
   assert(stateCount >= 5 && moving.stills === stateCount && moving.stillsHeld, `a still for each of its ${stateCount} states, holding: ${JSON.stringify(moving)}`);
-  // Through Right's hop its puddle stays on the ground, only its body jumps: drawn every
-  // frame, at one height.
+  // Through Right's hop it's drawn every frame (Ama, the character since 29 Nov 2026: its bowl, a circle, in every frame).
   const stage = section.locator('.ds-character-stage [data-part="character"]');
   await section.getByRole("button", { name: "Right", exact: true }).click();
-  const puddle = await page.evaluate(async () => {
-    const svg = document.querySelector('.ds-character-stage [data-part="character"] svg');
+  const frames = await page.evaluate(async () => {
     const seen = [];
     const t0 = performance.now();
     while (performance.now() - t0 < 1300) {
-      // The puddle is its widest ellipse (the splat's droplets, drawn before it once it lands, are small ones).
-      const e = [...svg.querySelectorAll("ellipse")].sort((a, b) => Number(b.getAttribute("rx")) - Number(a.getAttribute("rx")))[0];
-      seen.push(e && Number(e.getAttribute("rx")) > 10 ? Number(e.getAttribute("cy")) : null);
+      const svg = document.querySelector('.ds-character-stage [data-part="character"] svg');
+      seen.push(Boolean(svg?.querySelector("circle")));
       await new Promise((r) => requestAnimationFrame(r));
     }
     return seen;
   });
-  const heights = puddle.filter((v) => v !== null);
-  assert(puddle.length > 20 && heights.length === puddle.length && Math.max(...heights) - Math.min(...heights) < 0.05,
-    `through its hop its puddle should stay on the ground, drawn every frame: ${puddle.length} frames, ${puddle.length - heights.length} without it, heights ${Math.min(...heights)}…${Math.max(...heights)}`);
+  assert(frames.length > 20 && frames.every(Boolean), `through its hop it should be drawn every frame: ${frames.length} frames, ${frames.filter((v) => !v).length} without it`);
   // A reaction plays once; a press finishes it at once, and nothing is left running.
   await section.getByRole("button", { name: "Right", exact: true }).click();
   const during = await stage.getAttribute("data-state");
@@ -480,14 +475,14 @@ await stage("Tinta: every state draws, a press finishes a reaction, stills hold,
   const box = await stage.boundingBox();
   const hit = await page.evaluate(([x, y]) => { const n = document.elementFromPoint(x, y); return n?.closest('[data-part="character"]') ? "Tinta" : n?.tagName; }, [box.x + box.width / 2, box.y + box.height / 2]);
   assert(hit !== "Tinta", "a press on Tinta should go to what's under it");
-  // Its ink follows the theme: the light one on paper.
+  // Its ink follows the theme: Paper's own ink on paper.
   await useBuiltIn("Paper", "paper");
   const paper = await page.evaluate(async () => {
     await new Promise((r) => setTimeout(r, 300));
-    return document.querySelector('#character [data-part="character"]:not([data-still]) svg').innerHTML.includes("#9370F0");
+    return document.querySelector('#character [data-part="character"]:not([data-still]) svg').innerHTML.toLowerCase().includes("#1b1a17");
   });
   await useBuiltIn("Graphite", "graphite");
-  assert(paper, "on paper Tinta should draw in the light ink (#9370F0)");
+  assert(paper, "on paper the character should draw in Paper's ink (#1b1a17)");
   // Animations off: every Tinta holds still, and a reaction shows its still at once.
   const off = await page.evaluate(async () => {
     const motion = await import("/js/lx/motion.js");
@@ -523,7 +518,7 @@ await stage("Tinta: every state draws, a press finishes a reaction, stills hold,
     return { frames: n.stats.frames, ms: n.stats.ms / Math.max(1, n.stats.frames), breathing, state: n.getAttribute("data-state") };
   });
   assert(cost.frames > 10 || cost.breathing, `the 72 px Tinta should keep moving (drawing every frame, or breathing on the compositor): ${JSON.stringify(cost)}`);
-  return `${drawn.count} drawn; idle moving, stills holding; its puddle on the ground through Right's hop (${puddle.length} frames); a press 120 ms into Right put it back to idle, nothing running; presses pass through; light ink on paper; animations off holds all; a 72 px Tinta ${cost.breathing ? `(${cost.state}) breathing on the compositor, ${cost.frames} frames drawn in 1.5 s` : `frame ${cost.ms.toFixed(2)} ms (${cost.frames} frames)`}`;
+  return `${drawn.count} drawn; idle moving, stills holding; drawn every frame through Right's hop (${frames.length} frames); a press 120 ms into Right put it back to idle, nothing running; presses pass through; light ink on paper; animations off holds all; a 72 px Tinta ${cost.breathing ? `(${cost.state}) breathing on the compositor, ${cost.frames} frames drawn in 1.5 s` : `frame ${cost.ms.toFixed(2)} ms (${cost.frames} frames)`}`;
 });
 
 await stage("Tinta's eyes follow what you touch (watch), then go back to its own", async () => {
