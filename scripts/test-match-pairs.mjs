@@ -168,5 +168,14 @@ await test("…nor a week of Practice, nor Match on its own, for a learner 20 le
   return `${rounds} round(s)`;
 });
 
+await test("a game alone draws widely: five presses of Choose on that learner ask many sentences", () => {
+  // (plan.js variedOrder: before it, once six sentences had been played the game asked only those, the same six each time.)
+  const now = at + 40 * 86_400_000;
+  const seen = new Set();
+  for (let press = 0; press < 5; press++) for (const step of planSession("game", "choose", now + press * 1000).steps) if (step.item) seen.add(step.item.id);
+  ok(seen.size >= 12, `only ${seen.size} sentences in 5 sessions`);
+  return `${seen.size} sentences in 5 sessions`;
+});
+
 console.log(`${passed}/${passed + failed} passed`);
 process.exit(failed ? 1 : 0);

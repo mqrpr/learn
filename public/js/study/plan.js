@@ -1951,18 +1951,50 @@ function plannedSession(mode, arg, now) {
           else hadByUnit.set(unit, [info]);
         }
       }
-      const dueFirst = ctx.due.flatMap((due) => hadByUnit.get(due.unit) ?? []);
+      const dueFirst = [...new Set(ctx.due.flatMap((due) => hadByUnit.get(due.unit) ?? []))];
       const weak = ctx.infos.filter((i) => !i.isNew && !i.due).sort((a, b) => a.level - b.level || a.lastAt - b.lastAt);
+      dueCount = dueFirst.length;
       return (had = [...new Set([...dueFirst, ...weak])]);
     };
-    // The first `need` of the whole order (what's due, what you've played, then fresh by fewest new words) that pass.
-    const firstInOrder = (need, pass = null) => {
-      const out = [];
-      for (const info of hadFirst()) {
-        if (out.length >= need) return out;
-        if (!pass || pass(info)) out.push(info);
+    let dueCount = 0;
+    // Each session of a game draws differently: seeded by the game and the moment, so two presses in a row ask different things.
+    const random = seededRandom(`game:${arg}:${now}`);
+    const shuffled = (list) => {
+      const out = [...list];
+      for (let i = out.length - 1; i > 0; i--) {
+        const j = Math.floor(random() * (i + 1));
+        [out[i], out[j]] = [out[j], out[i]];
       }
-      return out.length >= need ? out : [...out, ...firstFresh(ctx.unstudied() ? ctx.infos : ctx.infos.filter((i) => i.isNew), ctx, need - out.length, pass)];
+      return out;
+    };
+    // The order a game takes, varied: what's due first (up to half the game, the most urgent first), then a mix of what you've played and fresh
+    // sentences you can read, each picked at random from a window three times the game's size. Only taking the first of each fixed order showed
+    // the same few sentences every time: once a few had been played, no fresh one ever came (a placed learner's thousands never did).
+    const variedOrder = (need, pass = null) => {
+      const order = hadFirst();
+      const ok = (info) => !pass || pass(info);
+      const due = [];
+      const weak = [];
+      for (let i = 0; i < order.length && (due.length < need || weak.length < 3 * need); i++) {
+        const info = order[i];
+        if (i < dueCount) {
+          if (due.length < need && ok(info)) due.push(info);
+        } else if (weak.length < 3 * need && !resting(info, ctx.now) && ok(info)) weak.push(info);
+      }
+      // Fresh: sentences with at most one new word (whole-sentence games never ask more), none at all where there are enough.
+      const unseen = ctx.unstudied() ? ctx.infos : ctx.infos.filter((i) => i.isNew);
+      const readable = (most) => (info) => ctx.newInAtMost(info, most) && ok(info);
+      let fresh = firstFresh(unseen, ctx, 3 * need, readable(0));
+      if (fresh.length < need) fresh = [...fresh, ...firstFresh(unseen.filter((info) => !fresh.includes(info)), ctx, need - fresh.length, readable(1))];
+      const out = due.slice(0, Math.ceil(need / 2));
+      const pools = [shuffled(fresh), shuffled(weak)];
+      for (let turn = 0; out.length < need && (pools[0].length || pools[1].length); turn++) {
+        const pool = pools[turn % 2].length ? pools[turn % 2] : pools[(turn + 1) % 2];
+        out.push(pool.shift());
+      }
+      // Short of both: the rest of what's due.
+      for (const info of due.slice(out.length)) if (out.length < need && !out.includes(info)) out.push(info);
+      return shuffled(out);
     };
     // Too few words known for this game yet: a few new ones first, and it opens up as you learn them.
     const startWithWords = (have, title) => {
@@ -1976,11 +2008,15 @@ function plannedSession(mode, arg, now) {
       const steps = [];
       if (arg === "translate") {
         // A wider pick, the recorded first, then six.
-        const readable = recordedFirst(firstInOrder(18, (info) => ctx.newInAtMost(info, 0)), (info) => recordedHere(info.item)).slice(0, 6);
+        const readable = recordedFirst(variedOrder(18, (info) => ctx.newInAtMost(info, 0)), (info) => recordedHere(info.item)).slice(0, 6);
         for (const info of readable) steps.push(translateStep(info.item, readable.map((one) => one.item), pool));
       } else {
+        // What's due first, then the weakest, picked at random from a window of 36 so a game isn't always the same six; then the rest.
+        const dueUnits = new Set(ctx.due.map((d) => d.unit));
         const byLevel = [...pool].sort((a, b) => ctx.st(a.thing.unit).level - ctx.st(b.thing.unit).level);
-        for (const one of arg === "repeat-word" ? recordedFirst(byLevel, (entry) => wordRecordedHere(entry.text)) : byLevel) {
+        const others = byLevel.filter((one) => !dueUnits.has(one.thing.unit));
+        const ordered = [...shuffled(byLevel.filter((one) => dueUnits.has(one.thing.unit))), ...shuffled(others.slice(0, 36)), ...others.slice(36)];
+        for (const one of arg === "repeat-word" ? recordedFirst(ordered, (entry) => wordRecordedHere(entry.text)) : ordered) {
           if (steps.length >= 6) break;
           const step = wordGameStep(arg, one, pool);
           if (step) steps.push(step);
@@ -2001,7 +2037,7 @@ function plannedSession(mode, arg, now) {
       return startWithWords(steps, GAMES[arg].name);
     }
     if (arg === "match") {
-      const pool = firstInOrder(9).map((i) => i.item);
+      const pool = variedOrder(9).map((i) => i.item);
       const rounds = [0, 1, 2].map((r) => matchStep(pool.slice(r * 3, r * 3 + 3), settings.match.pairs, ctx)).filter(Boolean);
       if (rounds.length) return { title: GAMES.match.name, steps: rounds };
       // Too few words known for a round: the path's next words met as a lesson meets them, then a round of Match on them.
@@ -2012,7 +2048,11 @@ function plannedSession(mode, arg, now) {
     if (arg === "meaning") {
       const used = new Set();
       const steps = [];
-      for (const weak of weakWords(ctx)) {
+      // What's due first, then the weakest picked at random from a window of 30.
+      const weakest = weakWords(ctx);
+      const dueUnits = new Set(ctx.due.map((d) => d.unit));
+      const others = weakest.filter((w) => !dueUnits.has(w.unit));
+      for (const weak of [...weakest.filter((w) => dueUnits.has(w.unit)), ...shuffled(others.slice(0, 30)), ...others.slice(30)]) {
         if (steps.length >= 6) break;
         const lemma = weak.unit.slice(2);
         const info = sentenceInfo(lemma, ctx, used);
@@ -2025,7 +2065,7 @@ function plannedSession(mode, arg, now) {
     // Only this game: its version that tests the strength due, where the game has versions, on sentences it can run on.
     const steps = [];
     const fitting = (one) => fits([arg], one, ctx, null) && canPlay([arg], one.item, settings);
-    const picked = LISTENING_GAMES.has(arg) ? recordedFirst(firstInOrder(18, fitting), (info) => recordedHere(info.item)).slice(0, 6) : firstInOrder(6, fitting);
+    const picked = LISTENING_GAMES.has(arg) ? recordedFirst(variedOrder(18, fitting), (info) => recordedHere(info.item)).slice(0, 6) : variedOrder(6, fitting);
     for (const info of picked) {
       const due = ctx.due.find((d) => info.units.includes(d.unit));
       const step = gameFor(info, due ?? weakestFocus(info, ctx), null, [arg], settings, ctx);
