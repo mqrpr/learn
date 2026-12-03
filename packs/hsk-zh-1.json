@@ -1,0 +1,6735 @@
+{
+  "format": "lexicommons-pack",
+  "version": 2,
+  "id": "hsk-zh-1",
+  "name": "HSK 1",
+  "about": "x",
+  "language": "zh",
+  "from": "en",
+  "topics": {
+    "talk": "Everyday talk",
+    "home": "At home",
+    "food": "Food & drink",
+    "out": "Out and about",
+    "people": "People",
+    "feelings": "Feelings",
+    "health": "Health",
+    "work": "Work & school",
+    "time": "Time",
+    "shopping": "Shopping",
+    "free": "Free time",
+    "travel": "Travel"
+  },
+  "words": {
+    "一": "one",
+    "二": "two, 2",
+    "三": "three",
+    "我": "I; me",
+    "有": "to have; there is",
+    "八": "eight",
+    "本": "(measure word for books)",
+    "书": "book",
+    "这": "this",
+    "个": "(general measure word)",
+    "九": "nine, 9",
+    "块": "yuan",
+    "钱": "coin, money",
+    "很": "very",
+    "多": "many; much",
+    "学校": "school",
+    "里": "inside",
+    "学生": "student",
+    "走": "to walk; to leave",
+    "分钟": "minute",
+    "快": "fast; quick",
+    "杯子": "cup",
+    "是": "to be",
+    "的": "'s; (links a describing word and its noun)",
+    "电脑": "computer",
+    "狗": "dog",
+    "小": "small",
+    "买": "to buy",
+    "了": "(completed action marker)",
+    "东西": "things",
+    "学习": "to learn, to study",
+    "汉语": "Chinese (language)",
+    "儿子": "son",
+    "喜欢": "to like; to be fond of",
+    "我们": "we, us",
+    "去": "to go",
+    "饭馆": "restaurant",
+    "吃": "to eat",
+    "饭": "meal; cooked rice",
+    "坐": "to sit, to take a seat",
+    "出租车": "taxi, rental car",
+    "飞机": "airplane",
+    "在": "at; in; (in the middle of)",
+    "后面": "behind; the back; the rear",
+    "想": "to want; to think",
+    "回": "to return; to go back",
+    "家": "home; family; (measure word for shops)",
+    "看见": "to see",
+    "朋友": "friend",
+    "爱": "to love; to be fond of; to like, affection",
+    "妈妈": "mama, mommy",
+    "认识": "to know, to recognize",
+    "你": "you",
+    "高兴": "happy, glad",
+    "对不起": "I'm sorry",
+    "不": "not",
+    "懂": "to understand",
+    "谢谢": "thanks",
+    "不客气": "you're welcome",
+    "给": "to give; for",
+    "打电话": "to make a phone call",
+    "每天": "every day",
+    "读": "to read; to study",
+    "六": "six",
+    "岁": "years old",
+    "几": "how many; a few",
+    "他": "he; him",
+    "四": "four",
+    "十": "ten",
+    "电话": "phone, phone call",
+    "零": "zero",
+    "七": "seven",
+    "北京": "Beijing",
+    "住": "to live, to dwell",
+    "年": "year",
+    "她": "she",
+    "谁": "who; whom",
+    "女儿": "daughter",
+    "人": "person",
+    "这里": "here",
+    "少": "few",
+    "没关系": "it doesn't matter",
+    "苹果": "apple",
+    "水果": "fruit",
+    "商店": "shop",
+    "前面": "ahead; in front",
+    "今天": "today",
+    "热": "hot",
+    "那": "that",
+    "只": "(measure word for animals; one of a pair)",
+    "猫": "cat",
+    "漂亮": "pretty",
+    "吗": "(question particle)",
+    "哪": "which",
+    "上午": "morning",
+    "请": "please; to invite",
+    "上": "get on",
+    "车": "vehicle; car",
+    "什么": "what?, something",
+    "时候": "time; moment; when",
+    "说话": "talk",
+    "明天": "tomorrow",
+    "日": "day of month",
+    "喂": "hello (on the phone)",
+    "好": "good",
+    "同学": "classmate; fellow student",
+    "先生": "sir; Mr.",
+    "小姐": "miss; young lady",
+    "杯": "(measure word: cups)",
+    "水": "water",
+    "都": "all",
+    "再见": "goodbye",
+    "天气": "weather",
+    "太": "too; so much",
+    "冷": "cold",
+    "怎么样": "how about it?",
+    "菜": "dish, vegetable",
+    "怎么": "how?; why?",
+    "老师": "teacher",
+    "说": "to speak; to say",
+    "听": "to listen; to hear",
+    "中午": "noon",
+    "下午": "afternoon",
+    "星期": "week",
+    "五": "five",
+    "下": "next; below",
+    "月": "month",
+    "中国": "China",
+    "时间": "time, period",
+    "房间": "room",
+    "桌子": "table",
+    "和": "and; with",
+    "椅子": "chair",
+    "手机": "mobile phone",
+    "那里": "there",
+    "写": "to write",
+    "字": "character; word",
+    "些": "some",
+    "茶": "tea, tea plant",
+    "衣服": "clothes",
+    "妹妹": "younger sister",
+    "医生": "doctor",
+    "医院": "hospital",
+    "工作": "work; job",
+    "把": "(measure word for chairs, knives, things with a handle)"
+  },
+  "readings": {
+    "一": "yī",
+    "二": "èr",
+    "三": "sān",
+    "我": "wǒ",
+    "有": "yǒu",
+    "八": "bā",
+    "本": "běn",
+    "书": "shū",
+    "这": "zhè",
+    "个": "gè",
+    "九": "jiǔ",
+    "块": "kuài",
+    "钱": "qián",
+    "很": "hěn",
+    "多": "duō",
+    "学校": "xué xiào",
+    "里": "lǐ",
+    "学生": "xué sheng",
+    "走": "zǒu",
+    "分钟": "fēn zhōng",
+    "快": "kuài",
+    "杯子": "bēi zi",
+    "是": "shì",
+    "的": "de",
+    "电脑": "diàn nǎo",
+    "狗": "gǒu",
+    "小": "xiǎo",
+    "买": "mǎi",
+    "了": "le",
+    "东西": "dōng xī",
+    "学习": "xué xí",
+    "汉语": "hàn yǔ",
+    "儿子": "ér zi",
+    "喜欢": "xǐ huan",
+    "我们": "wǒ men",
+    "去": "qù",
+    "饭馆": "fàn guǎn",
+    "吃": "chī",
+    "饭": "fàn",
+    "坐": "zuò",
+    "出租车": "chū zū chē",
+    "飞机": "fēi jī",
+    "在": "zài",
+    "后面": "hòu mian",
+    "想": "xiǎng",
+    "回": "huí",
+    "家": "jiā",
+    "看见": "kàn jiàn",
+    "朋友": "péng you",
+    "爱": "ài",
+    "妈妈": "mā ma",
+    "认识": "rèn shi",
+    "你": "nǐ",
+    "高兴": "gāo xìng",
+    "对不起": "duì bu qǐ",
+    "不": "bù",
+    "懂": "dǒng",
+    "谢谢": "xiè xie",
+    "不客气": "bú kè qi",
+    "给": "gěi",
+    "打电话": "dǎ diàn huà",
+    "每天": "měi tiān",
+    "读": "dú",
+    "六": "liù",
+    "岁": "suì",
+    "几": "jǐ",
+    "他": "tā",
+    "四": "sì",
+    "十": "shí",
+    "电话": "diàn huà",
+    "零": "líng",
+    "七": "qī",
+    "北京": "Běi jīng",
+    "住": "zhù",
+    "年": "nián",
+    "她": "tā",
+    "谁": "shéi",
+    "女儿": "nǚ ér",
+    "人": "rén",
+    "这里": "zhè lǐ",
+    "少": "shǎo",
+    "没关系": "méi guān xi",
+    "苹果": "píng guǒ",
+    "水果": "shuǐ guǒ",
+    "商店": "shāng diàn",
+    "前面": "qián miàn",
+    "今天": "jīn tiān",
+    "热": "rè",
+    "那": "nà",
+    "只": "zhī",
+    "猫": "māo",
+    "漂亮": "piào liang",
+    "吗": "ma",
+    "哪": "nǎ",
+    "上午": "shàng wǔ",
+    "请": "qǐng",
+    "上": "shàng",
+    "车": "chē",
+    "什么": "shén me",
+    "时候": "shí hou",
+    "说话": "shuō huà",
+    "明天": "míng tiān",
+    "日": "rì",
+    "喂": "wèi",
+    "好": "hǎo",
+    "同学": "tóng xué",
+    "先生": "xiān sheng",
+    "小姐": "xiǎo jie",
+    "杯": "bēi",
+    "水": "shuǐ",
+    "都": "dōu",
+    "再见": "zài jiàn",
+    "天气": "tiān qì",
+    "太": "tài",
+    "冷": "lěng",
+    "怎么样": "zěn me yàng",
+    "菜": "cài",
+    "怎么": "zěn me",
+    "老师": "lǎo shī",
+    "说": "shuō",
+    "听": "tīng",
+    "中午": "zhōng wǔ",
+    "下午": "xià wǔ",
+    "星期": "xīng qī",
+    "五": "wǔ",
+    "下": "xià",
+    "月": "yuè",
+    "中国": "Zhōng guó",
+    "时间": "shí jiān",
+    "房间": "fáng jiān",
+    "桌子": "zhuō zi",
+    "和": "hé",
+    "椅子": "yǐ zi",
+    "手机": "shǒu jī",
+    "那里": "nà lǐ",
+    "写": "xiě",
+    "字": "zì",
+    "些": "xiē",
+    "茶": "chá",
+    "衣服": "yī fu",
+    "妹妹": "mèi mei",
+    "医生": "yī shēng",
+    "医院": "yī yuàn",
+    "工作": "gōng zuò",
+    "把": "bǎ"
+  },
+  "chunks": {},
+  "patterns": {},
+  "items": [
+    {
+      "id": "h1-1-01-1",
+      "topic": "shopping",
+      "concepts": [
+        "svo"
+      ],
+      "text": "一、二、三！",
+      "means": "One, two, three!",
+      "words": [
+        [
+          "一、",
+          "一",
+          "yí"
+        ],
+        [
+          "二、",
+          "二",
+          "èr"
+        ],
+        [
+          "三",
+          "三",
+          "sān"
+        ]
+      ],
+      "punct": "！",
+      "literal": [
+        [
+          "one"
+        ],
+        [
+          "two"
+        ],
+        [
+          "three"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "二、一、三！",
+        "一、三、二！"
+      ],
+      "gap": {
+        "index": 1,
+        "options": [
+          {
+            "text": "吧、",
+            "reading": "ba"
+          },
+          {
+            "text": "二、",
+            "reading": "èr"
+          },
+          {
+            "text": "吗、",
+            "reading": "ma"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-1-01-2",
+      "topic": "shopping",
+      "concepts": [
+        "you",
+        "measure-words"
+      ],
+      "text": "我有八本书。",
+      "means": "I have eight books.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "有",
+          "有",
+          "yǒu"
+        ],
+        [
+          "八",
+          "八",
+          "bā"
+        ],
+        [
+          "本",
+          "本",
+          "běn"
+        ],
+        [
+          "书",
+          "书",
+          "shū"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "I"
+        ],
+        [
+          "have"
+        ],
+        [
+          "eight"
+        ],
+        [
+          "measure word"
+        ],
+        [
+          "book"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我有八书本。"
+      ],
+      "gap": {
+        "index": 2,
+        "options": [
+          {
+            "text": "的",
+            "reading": "de"
+          },
+          {
+            "text": "八",
+            "reading": "bā"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-1-01-3",
+      "topic": "shopping",
+      "concepts": [
+        "measure-words"
+      ],
+      "text": "这是九块钱。",
+      "means": "This is nine yuan.",
+      "words": [
+        [
+          "这",
+          "这",
+          "zhè"
+        ],
+        [
+          "是",
+          "是",
+          "shì"
+        ],
+        [
+          "九",
+          "九",
+          "jiǔ"
+        ],
+        [
+          "块",
+          "块",
+          "kuài"
+        ],
+        [
+          "钱",
+          "钱",
+          "qián"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "this"
+        ],
+        [
+          "measure word"
+        ],
+        [
+          "nine"
+        ],
+        [
+          "yuan"
+        ],
+        [
+          "money"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "是这九块钱。",
+        "这是九钱块。"
+      ],
+      "gap": {
+        "index": 3,
+        "options": [
+          {
+            "text": "块",
+            "reading": "kuài"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "的",
+            "reading": "de"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-1-01-4",
+      "topic": "shopping",
+      "concepts": [
+        "you"
+      ],
+      "text": "我有很多书。",
+      "means": "I have a lot of books.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "有",
+          "有",
+          "yǒu"
+        ],
+        [
+          "很",
+          "很",
+          "hěn"
+        ],
+        [
+          "多",
+          "多",
+          "duō"
+        ],
+        [
+          "书",
+          "书",
+          "shū"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "I"
+        ],
+        [
+          "have"
+        ],
+        [
+          "very"
+        ],
+        [
+          "many"
+        ],
+        [
+          "books"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我有多很书。",
+        "有我很多书。"
+      ],
+      "gap": {
+        "index": 3,
+        "options": [
+          {
+            "text": "了",
+            "reading": "le"
+          },
+          {
+            "text": "多",
+            "reading": "duō"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-1-01-5",
+      "topic": "shopping",
+      "concepts": [
+        "existential",
+        "you"
+      ],
+      "text": "学校里有很多学生。",
+      "means": "There are a lot of students at school.",
+      "words": [
+        [
+          "学校",
+          "学校",
+          "xué xiào"
+        ],
+        [
+          "里",
+          "里",
+          "lǐ"
+        ],
+        [
+          "有",
+          "有",
+          "yǒu"
+        ],
+        [
+          "很",
+          "很",
+          "hěn"
+        ],
+        [
+          "多",
+          "多",
+          "duō"
+        ],
+        [
+          "学生",
+          "学生",
+          "xué sheng"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "school"
+        ],
+        [
+          "inside"
+        ],
+        [
+          "there are"
+        ],
+        [
+          "very"
+        ],
+        [
+          "many"
+        ],
+        [
+          "students"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "学校有里很多学生。",
+        "里学校有很多学生。"
+      ],
+      "gap": {
+        "index": 4,
+        "options": [
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "吧",
+            "reading": "ba"
+          },
+          {
+            "text": "多",
+            "reading": "duō"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-1-01-6",
+      "topic": "shopping",
+      "concepts": [
+        "duration",
+        "adjectives"
+      ],
+      "text": "我走八分钟，很快。",
+      "means": "I walk for eight minutes; it's quick.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "走",
+          "走",
+          "zǒu"
+        ],
+        [
+          "八",
+          "八",
+          "bā"
+        ],
+        [
+          "分钟，",
+          "分钟",
+          "fēn zhōng"
+        ],
+        [
+          "很",
+          "很",
+          "hěn"
+        ],
+        [
+          "快",
+          "快",
+          "kuài"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "I"
+        ],
+        [
+          "walk"
+        ],
+        [
+          "eight"
+        ],
+        [
+          "minutes"
+        ],
+        [
+          "very"
+        ],
+        [
+          "fast"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我走八很，分钟快。"
+      ],
+      "gap": {
+        "index": 3,
+        "options": [
+          {
+            "text": "吗，",
+            "reading": "ma"
+          },
+          {
+            "text": "的，",
+            "reading": "de"
+          },
+          {
+            "text": "分钟，",
+            "reading": "fēn zhōng"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-1-02-1",
+      "topic": "home",
+      "concepts": [
+        "you",
+        "measure-words"
+      ],
+      "text": "我有一个杯子。",
+      "means": "I have a cup.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "有",
+          "有",
+          "yǒu"
+        ],
+        [
+          "一",
+          "一",
+          "yí"
+        ],
+        [
+          "个",
+          "个",
+          "gè"
+        ],
+        [
+          "杯子",
+          "杯子",
+          "bēi zi"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "I"
+        ],
+        [
+          "have"
+        ],
+        [
+          "one"
+        ],
+        [
+          "measure word"
+        ],
+        [
+          "cup"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我有个一杯子。"
+      ],
+      "gap": {
+        "index": 4,
+        "options": [
+          {
+            "text": "吧",
+            "reading": "ba"
+          },
+          {
+            "text": "杯子",
+            "reading": "bēi zi"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-1-02-2",
+      "topic": "home",
+      "concepts": [
+        "shi",
+        "de"
+      ],
+      "text": "这是我的电脑。",
+      "means": "This is my computer.",
+      "words": [
+        [
+          "这",
+          "这",
+          "zhè"
+        ],
+        [
+          "是",
+          "是",
+          "shì"
+        ],
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "的",
+          "的",
+          "de"
+        ],
+        [
+          "电脑",
+          "电脑",
+          "diàn nǎo"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "this"
+        ],
+        [
+          "is"
+        ],
+        [
+          "my"
+        ],
+        [
+          "computer"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "是这我的电脑。",
+        "这是的我电脑。"
+      ],
+      "gap": {
+        "index": 4,
+        "options": [
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "了",
+            "reading": "le"
+          },
+          {
+            "text": "电脑",
+            "reading": "diàn nǎo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-1-02-3",
+      "topic": "home",
+      "concepts": [
+        "de",
+        "adjectives"
+      ],
+      "text": "我的狗很小。",
+      "means": "My dog is very small.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "的",
+          "的",
+          "de"
+        ],
+        [
+          "狗",
+          "狗",
+          "gǒu"
+        ],
+        [
+          "很",
+          "很",
+          "hěn"
+        ],
+        [
+          "小",
+          "小",
+          "xiǎo"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "my"
+        ],
+        [
+          "dog"
+        ],
+        [
+          "very"
+        ],
+        [
+          "small"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我的很狗小。"
+      ],
+      "gap": {
+        "index": 2,
+        "options": [
+          {
+            "text": "狗",
+            "reading": "gǒu"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "了",
+            "reading": "le"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-1-02-4",
+      "topic": "home",
+      "concepts": [
+        "le"
+      ],
+      "text": "我买了很多东西。",
+      "means": "I bought a lot of things.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "买",
+          "买",
+          "mǎi"
+        ],
+        [
+          "了",
+          "了",
+          "le"
+        ],
+        [
+          "很",
+          "很",
+          "hěn"
+        ],
+        [
+          "多",
+          "多",
+          "duō"
+        ],
+        [
+          "东西",
+          "东西",
+          "dōng xī"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "I"
+        ],
+        [
+          "bought"
+        ],
+        [
+          "very"
+        ],
+        [
+          "many"
+        ],
+        [
+          "things"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我买了多很东西。",
+        "我买了很东西多。"
+      ],
+      "gap": {
+        "index": 5,
+        "options": [
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "吧",
+            "reading": "ba"
+          },
+          {
+            "text": "东西",
+            "reading": "dōng xī"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-1-02-5",
+      "topic": "home",
+      "concepts": [
+        "svo"
+      ],
+      "text": "我学习汉语。",
+      "means": "I study Chinese.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "学习",
+          "学习",
+          "xué xí"
+        ],
+        [
+          "汉语",
+          "汉语",
+          "hàn yǔ"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "I"
+        ],
+        [
+          "study"
+        ],
+        [
+          "Chinese"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "学习我汉语。",
+        "我汉语学习。"
+      ],
+      "gap": {
+        "index": 2,
+        "options": [
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "的",
+            "reading": "de"
+          },
+          {
+            "text": "汉语",
+            "reading": "hàn yǔ"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-1-02-6",
+      "topic": "home",
+      "concepts": [
+        "de"
+      ],
+      "text": "我儿子喜欢我的狗。",
+      "means": "My son likes my dog.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "儿子",
+          "儿子",
+          "ér zi"
+        ],
+        [
+          "喜欢",
+          "喜欢",
+          "xǐ huan"
+        ],
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "的",
+          "的",
+          "de"
+        ],
+        [
+          "狗",
+          "狗",
+          "gǒu"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "my"
+        ],
+        [
+          "son"
+        ],
+        [
+          "likes"
+        ],
+        [
+          "my"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我儿子喜欢我狗的。"
+      ],
+      "gap": {
+        "index": 1,
+        "options": [
+          {
+            "text": "儿子",
+            "reading": "ér zi"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "吧",
+            "reading": "ba"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-1-03-1",
+      "topic": "out",
+      "concepts": [
+        "serial-verbs"
+      ],
+      "text": "我们去饭馆吃饭。",
+      "means": "We go to a restaurant to eat.",
+      "words": [
+        [
+          "我们",
+          "我们",
+          "wǒ men"
+        ],
+        [
+          "去",
+          "去",
+          "qù"
+        ],
+        [
+          "饭馆",
+          "饭馆",
+          "fàn guǎn"
+        ],
+        [
+          "吃",
+          "吃",
+          "chī"
+        ],
+        [
+          "饭",
+          "饭",
+          "fàn"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "we"
+        ],
+        [
+          "go"
+        ],
+        [
+          "restaurant"
+        ],
+        [
+          "eat"
+        ],
+        [
+          "meal"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我们去吃饭馆饭。",
+        "去我们饭馆吃饭。"
+      ],
+      "gap": {
+        "index": 2,
+        "options": [
+          {
+            "text": "饭馆",
+            "reading": "fàn guǎn"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "的",
+            "reading": "de"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-1-03-2",
+      "topic": "out",
+      "concepts": [
+        "serial-verbs"
+      ],
+      "text": "我坐出租车去学校。",
+      "means": "I take a taxi to school.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "坐",
+          "坐",
+          "zuò"
+        ],
+        [
+          "出租车",
+          "出租车",
+          "chū zū chē"
+        ],
+        [
+          "去",
+          "去",
+          "qù"
+        ],
+        [
+          "学校",
+          "学校",
+          "xué xiào"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "I"
+        ],
+        [
+          "take"
+        ],
+        [
+          "taxi"
+        ],
+        [
+          "go"
+        ],
+        [
+          "school"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我坐去出租车学校。"
+      ],
+      "gap": {
+        "index": 2,
+        "options": [
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "了",
+            "reading": "le"
+          },
+          {
+            "text": "出租车",
+            "reading": "chū zū chē"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-1-03-3",
+      "topic": "out",
+      "concepts": [
+        "adjectives"
+      ],
+      "text": "飞机很快。",
+      "means": "Planes are fast.",
+      "words": [
+        [
+          "飞机",
+          "飞机",
+          "fēi jī"
+        ],
+        [
+          "很",
+          "很",
+          "hěn"
+        ],
+        [
+          "快",
+          "快",
+          "kuài"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "plane"
+        ],
+        [
+          "very"
+        ],
+        [
+          "fast"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "很飞机快。",
+        "飞机快很。"
+      ],
+      "gap": {
+        "index": 0,
+        "options": [
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "吧",
+            "reading": "ba"
+          },
+          {
+            "text": "飞机",
+            "reading": "fēi jī"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-1-03-4",
+      "topic": "out",
+      "concepts": [
+        "place-zai"
+      ],
+      "text": "饭馆在学校后面。",
+      "means": "The restaurant is behind the school.",
+      "words": [
+        [
+          "饭馆",
+          "饭馆",
+          "fàn guǎn"
+        ],
+        [
+          "在",
+          "在",
+          "zài"
+        ],
+        [
+          "学校",
+          "学校",
+          "xué xiào"
+        ],
+        [
+          "后面",
+          "后面",
+          "hòu mian"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "restaurant"
+        ],
+        [
+          "is at"
+        ],
+        [
+          "school"
+        ],
+        [
+          "behind"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "饭馆在后面学校。"
+      ],
+      "gap": {
+        "index": 3,
+        "options": [
+          {
+            "text": "了",
+            "reading": "le"
+          },
+          {
+            "text": "后面",
+            "reading": "hòu mian"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-1-03-5",
+      "topic": "out",
+      "concepts": [
+        "want"
+      ],
+      "text": "我想回家。",
+      "means": "I want to go home.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "想",
+          "想",
+          "xiǎng"
+        ],
+        [
+          "回",
+          "回",
+          "huí"
+        ],
+        [
+          "家",
+          "家",
+          "jiā"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "I"
+        ],
+        [
+          "want"
+        ],
+        [
+          "go back"
+        ],
+        [
+          "home"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "想我回家。",
+        "我想家回。"
+      ],
+      "gap": {
+        "index": 2,
+        "options": [
+          {
+            "text": "回",
+            "reading": "huí"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "的",
+            "reading": "de"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-1-03-6",
+      "topic": "out",
+      "concepts": [
+        "result-comp",
+        "le",
+        "de"
+      ],
+      "text": "我看见我的朋友了。",
+      "means": "I saw my friend.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "看见",
+          "看见",
+          "kàn jiàn"
+        ],
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "的",
+          "的",
+          "de"
+        ],
+        [
+          "朋友",
+          "朋友",
+          "péng you"
+        ],
+        [
+          "了",
+          "了",
+          "le"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "I"
+        ],
+        [
+          "saw"
+        ],
+        [
+          "my"
+        ],
+        [
+          "friend"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我我看见的朋友了。"
+      ],
+      "gap": {
+        "index": 1,
+        "options": [
+          {
+            "text": "的",
+            "reading": "de"
+          },
+          {
+            "text": "看见",
+            "reading": "kàn jiàn"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-1-04-1",
+      "topic": "feelings",
+      "concepts": [
+        "svo"
+      ],
+      "text": "我爱妈妈。",
+      "means": "I love Mom.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "爱",
+          "爱",
+          "ài"
+        ],
+        [
+          "妈妈",
+          "妈妈",
+          "mā ma"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "I"
+        ],
+        [
+          "love"
+        ],
+        [
+          "Mom"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我妈妈爱。",
+        "爱我妈妈。"
+      ],
+      "gap": {
+        "index": 1,
+        "options": [
+          {
+            "text": "了",
+            "reading": "le"
+          },
+          {
+            "text": "爱",
+            "reading": "ài"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-1-04-2",
+      "topic": "feelings",
+      "concepts": [
+        "adjectives"
+      ],
+      "text": "认识你，我很高兴。",
+      "means": "I'm happy to meet you.",
+      "words": [
+        [
+          "认识",
+          "认识",
+          "rèn shi"
+        ],
+        [
+          "你，",
+          "你",
+          "nǐ"
+        ],
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "很",
+          "很",
+          "hěn"
+        ],
+        [
+          "高兴",
+          "高兴",
+          "gāo xìng"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "know"
+        ],
+        [
+          "you"
+        ],
+        [
+          "I"
+        ],
+        [
+          "very happy"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "认识我，你很高兴。"
+      ],
+      "gap": {
+        "index": 4,
+        "options": [
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "吧",
+            "reading": "ba"
+          },
+          {
+            "text": "高兴",
+            "reading": "gāo xìng"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-1-04-3",
+      "topic": "feelings",
+      "concepts": [
+        "negative-bu"
+      ],
+      "text": "对不起，我不懂。",
+      "means": "Sorry, I don't understand.",
+      "words": [
+        [
+          "对不起，",
+          "对不起",
+          "duì bu qǐ"
+        ],
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "不",
+          "不",
+          "bù"
+        ],
+        [
+          "懂",
+          "懂",
+          "dǒng"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "sorry"
+        ],
+        [
+          "I"
+        ],
+        [
+          "don't"
+        ],
+        [
+          "understand"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "对不起，我懂不。",
+        "我，对不起不懂。"
+      ],
+      "gap": {
+        "index": 0,
+        "options": [
+          {
+            "text": "吗，",
+            "reading": "ma"
+          },
+          {
+            "text": "的，",
+            "reading": "de"
+          },
+          {
+            "text": "对不起，",
+            "reading": "duì bu qǐ"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-1-04-4",
+      "topic": "feelings",
+      "concepts": [
+        "svo"
+      ],
+      "text": "谢谢！不客气。",
+      "means": "Thank you! You're welcome.",
+      "words": [
+        [
+          "谢谢！",
+          "谢谢",
+          "xiè xie"
+        ],
+        [
+          "不客气",
+          "不客气",
+          "bú kè qi"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "thanks"
+        ],
+        [
+          "you're welcome"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "不客气！谢谢。"
+      ],
+      "gap": {
+        "index": 1,
+        "options": [
+          {
+            "text": "的",
+            "reading": "de"
+          },
+          {
+            "text": "不客气",
+            "reading": "bú kè qi"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-1-04-5",
+      "topic": "feelings",
+      "concepts": [
+        "give-gei"
+      ],
+      "text": "我给妈妈打电话。",
+      "means": "I call Mom.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "给",
+          "给",
+          "gěi"
+        ],
+        [
+          "妈妈",
+          "妈妈",
+          "mā ma"
+        ],
+        [
+          "打电话",
+          "打电话",
+          "dǎ diàn huà"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "I"
+        ],
+        [
+          "to"
+        ],
+        [
+          "Mom"
+        ],
+        [
+          "make a call"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "给我妈妈打电话。"
+      ],
+      "gap": {
+        "index": 3,
+        "options": [
+          {
+            "text": "打电话",
+            "reading": "dǎ diàn huà"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "的",
+            "reading": "de"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-1-04-6",
+      "topic": "feelings",
+      "concepts": [
+        "mei-every"
+      ],
+      "text": "我每天读书。",
+      "means": "I read books every day.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "每天",
+          "每天",
+          "měi tiān"
+        ],
+        [
+          "读",
+          "读",
+          "dú"
+        ],
+        [
+          "书",
+          "书",
+          "shū"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "I"
+        ],
+        [
+          "every day"
+        ],
+        [
+          "read"
+        ],
+        [
+          "books"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我读每天书。",
+        "我每天书读。"
+      ],
+      "gap": {
+        "index": 2,
+        "options": [
+          {
+            "text": "读",
+            "reading": "dú"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "了",
+            "reading": "le"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-01-1",
+      "topic": "talk",
+      "concepts": [
+        "svo"
+      ],
+      "text": "我六岁。",
+      "means": "I am six years old.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "六",
+          "六",
+          "liù"
+        ],
+        [
+          "岁",
+          "岁",
+          "suì"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "I"
+        ],
+        [
+          "six"
+        ],
+        [
+          "years old"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "六我岁。",
+        "我岁六。"
+      ],
+      "gap": {
+        "index": 1,
+        "options": [
+          {
+            "text": "六",
+            "reading": "liù"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "的",
+            "reading": "de"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-01-2",
+      "topic": "talk",
+      "concepts": [
+        "question-words",
+        "numbers-ordinals"
+      ],
+      "text": "你几岁？",
+      "means": "How old are you?",
+      "words": [
+        [
+          "你",
+          "你",
+          "nǐ"
+        ],
+        [
+          "几",
+          "几",
+          "jǐ"
+        ],
+        [
+          "岁",
+          "岁",
+          "suì"
+        ]
+      ],
+      "punct": "？",
+      "literal": [
+        [
+          "you"
+        ],
+        [
+          "how many"
+        ],
+        [
+          "years old"
+        ],
+        [
+          "?"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "你岁几？",
+        "几你岁？"
+      ],
+      "gap": {
+        "index": 2,
+        "options": [
+          {
+            "text": "的",
+            "reading": "de"
+          },
+          {
+            "text": "岁",
+            "reading": "suì"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-01-3",
+      "topic": "talk",
+      "concepts": [
+        "le"
+      ],
+      "text": "他四岁了。",
+      "means": "He is four now.",
+      "words": [
+        [
+          "他",
+          "他",
+          "tā"
+        ],
+        [
+          "四",
+          "四",
+          "sì"
+        ],
+        [
+          "岁",
+          "岁",
+          "suì"
+        ],
+        [
+          "了",
+          "了",
+          "le"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "he"
+        ],
+        [
+          "four"
+        ],
+        [
+          "years old"
+        ],
+        [
+          "now"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "四他岁了。"
+      ],
+      "gap": {
+        "index": 1,
+        "options": [
+          {
+            "text": "很",
+            "reading": "hěn"
+          },
+          {
+            "text": "四",
+            "reading": "sì"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-01-4",
+      "topic": "talk",
+      "concepts": [
+        "you",
+        "measure-words"
+      ],
+      "text": "我有十个朋友。",
+      "means": "I have ten friends.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "有",
+          "有",
+          "yǒu"
+        ],
+        [
+          "十",
+          "十",
+          "shí"
+        ],
+        [
+          "个",
+          "个",
+          "gè"
+        ],
+        [
+          "朋友",
+          "朋友",
+          "péng you"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "I"
+        ],
+        [
+          "have"
+        ],
+        [
+          "ten"
+        ],
+        [
+          "measure word"
+        ],
+        [
+          "friends"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我十有个朋友。",
+        "我有个十朋友。"
+      ],
+      "gap": {
+        "index": 2,
+        "options": [
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "的",
+            "reading": "de"
+          },
+          {
+            "text": "十",
+            "reading": "shí"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-01-5",
+      "topic": "talk",
+      "concepts": [
+        "shi",
+        "de"
+      ],
+      "text": "我的电话是三零七六四。",
+      "means": "My phone number is 3 0 7 6 4.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "的",
+          "的",
+          "de"
+        ],
+        [
+          "电话",
+          "电话",
+          "diàn huà"
+        ],
+        [
+          "是",
+          "是",
+          "shì"
+        ],
+        [
+          "三",
+          "三",
+          "sān"
+        ],
+        [
+          "零",
+          "零",
+          "líng"
+        ],
+        [
+          "七",
+          "七",
+          "qī"
+        ],
+        [
+          "六",
+          "六",
+          "liù"
+        ],
+        [
+          "四",
+          "四",
+          "sì"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "my"
+        ],
+        [
+          "phone"
+        ],
+        [
+          "is"
+        ],
+        [
+          "three"
+        ],
+        [
+          "zero"
+        ],
+        [
+          "seven"
+        ],
+        [
+          "six"
+        ],
+        [
+          "four"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我的电话是三零七四六。",
+        "的我电话是三零七六四。"
+      ],
+      "gap": {
+        "index": 5,
+        "options": [
+          {
+            "text": "零",
+            "reading": "líng"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "的",
+            "reading": "de"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-01-6",
+      "topic": "talk",
+      "concepts": [
+        "place-zai",
+        "duration",
+        "le"
+      ],
+      "text": "我在北京住了四年。",
+      "means": "I have lived in Beijing for four years.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "在",
+          "在",
+          "zài"
+        ],
+        [
+          "北京",
+          "北京",
+          "Běi jīng"
+        ],
+        [
+          "住",
+          "住",
+          "zhù"
+        ],
+        [
+          "了",
+          "了",
+          "le"
+        ],
+        [
+          "四",
+          "四",
+          "sì"
+        ],
+        [
+          "年",
+          "年",
+          "nián"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "I"
+        ],
+        [
+          "in"
+        ],
+        [
+          "Beijing"
+        ],
+        [
+          "live"
+        ],
+        [
+          "-ed"
+        ],
+        [
+          "four"
+        ],
+        [
+          "years"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "在我北京住了四年。",
+        "我在住北京了四年。"
+      ],
+      "gap": {
+        "index": 6,
+        "options": [
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "很",
+            "reading": "hěn"
+          },
+          {
+            "text": "年",
+            "reading": "nián"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-02-1",
+      "topic": "people",
+      "concepts": [
+        "shi",
+        "de"
+      ],
+      "text": "她是我的朋友。",
+      "means": "She is my friend.",
+      "words": [
+        [
+          "她",
+          "她",
+          "tā"
+        ],
+        [
+          "是",
+          "是",
+          "shì"
+        ],
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "的",
+          "的",
+          "de"
+        ],
+        [
+          "朋友",
+          "朋友",
+          "péng you"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "she"
+        ],
+        [
+          "is"
+        ],
+        [
+          "my"
+        ],
+        [
+          "friend"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "她是的我朋友。",
+        "她我是的朋友。"
+      ],
+      "gap": {
+        "index": 0,
+        "options": [
+          {
+            "text": "她",
+            "reading": "tā"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "的",
+            "reading": "de"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-02-2",
+      "topic": "people",
+      "concepts": [
+        "shi",
+        "question-words"
+      ],
+      "text": "她是谁？",
+      "means": "Who is she?",
+      "words": [
+        [
+          "她",
+          "她",
+          "tā"
+        ],
+        [
+          "是",
+          "是",
+          "shì"
+        ],
+        [
+          "谁",
+          "谁",
+          "shéi"
+        ]
+      ],
+      "punct": "？",
+      "literal": [
+        [
+          "she"
+        ],
+        [
+          "is"
+        ],
+        [
+          "who"
+        ],
+        [
+          "?"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "她谁是？"
+      ],
+      "gap": {
+        "index": 2,
+        "options": [
+          {
+            "text": "谁",
+            "reading": "shéi"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "的",
+            "reading": "de"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-02-3",
+      "topic": "people",
+      "concepts": [
+        "you",
+        "measure-words"
+      ],
+      "text": "我有一个女儿。",
+      "means": "I have a daughter.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "有",
+          "有",
+          "yǒu"
+        ],
+        [
+          "一",
+          "一",
+          "yí"
+        ],
+        [
+          "个",
+          "个",
+          "gè"
+        ],
+        [
+          "女儿",
+          "女儿",
+          "nǚ ér"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "I"
+        ],
+        [
+          "have"
+        ],
+        [
+          "one"
+        ],
+        [
+          "measure word"
+        ],
+        [
+          "daughter"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我一有个女儿。",
+        "我有一女儿个。"
+      ],
+      "gap": {
+        "index": 4,
+        "options": [
+          {
+            "text": "女儿",
+            "reading": "nǚ ér"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "很",
+            "reading": "hěn"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-02-4",
+      "topic": "people",
+      "concepts": [
+        "you",
+        "measure-words"
+      ],
+      "text": "我家有四个人。",
+      "means": "There are four people in my family.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "家",
+          "家",
+          "jiā"
+        ],
+        [
+          "有",
+          "有",
+          "yǒu"
+        ],
+        [
+          "四",
+          "四",
+          "sì"
+        ],
+        [
+          "个",
+          "个",
+          "gè"
+        ],
+        [
+          "人",
+          "人",
+          "rén"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "my home"
+        ],
+        [
+          "has"
+        ],
+        [
+          "four"
+        ],
+        [
+          "measure word"
+        ],
+        [
+          "people"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我家四有个人。",
+        "我家有个四人。"
+      ],
+      "gap": {
+        "index": 5,
+        "options": [
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "的",
+            "reading": "de"
+          },
+          {
+            "text": "人",
+            "reading": "rén"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-02-5",
+      "topic": "people",
+      "concepts": [
+        "de",
+        "adjectives"
+      ],
+      "text": "这里的人很少。",
+      "means": "There are few people here.",
+      "words": [
+        [
+          "这里",
+          "这里",
+          "zhè lǐ"
+        ],
+        [
+          "的",
+          "的",
+          "de"
+        ],
+        [
+          "人",
+          "人",
+          "rén"
+        ],
+        [
+          "很",
+          "很",
+          "hěn"
+        ],
+        [
+          "少",
+          "少",
+          "shǎo"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "here"
+        ],
+        [
+          "'s"
+        ],
+        [
+          "people"
+        ],
+        [
+          "very"
+        ],
+        [
+          "few"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "的这里人很少。",
+        "这里的人少很。"
+      ],
+      "gap": {
+        "index": 4,
+        "options": [
+          {
+            "text": "的",
+            "reading": "de"
+          },
+          {
+            "text": "少",
+            "reading": "shǎo"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-02-6",
+      "topic": "people",
+      "concepts": [
+        "svo"
+      ],
+      "text": "谢谢！没关系。",
+      "means": "Thank you! It doesn't matter.",
+      "words": [
+        [
+          "谢谢！",
+          "谢谢",
+          "xiè xie"
+        ],
+        [
+          "没关系",
+          "没关系",
+          "méi guān xi"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "thank you"
+        ],
+        [
+          "it doesn't matter"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "没关系！谢谢。"
+      ],
+      "gap": {
+        "index": 1,
+        "options": [
+          {
+            "text": "的",
+            "reading": "de"
+          },
+          {
+            "text": "没关系",
+            "reading": "méi guān xi"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-03-1",
+      "topic": "food",
+      "concepts": [
+        "svo"
+      ],
+      "text": "我喜欢吃苹果。",
+      "means": "I like eating apples.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "喜欢",
+          "喜欢",
+          "xǐ huan"
+        ],
+        [
+          "吃",
+          "吃",
+          "chī"
+        ],
+        [
+          "苹果",
+          "苹果",
+          "píng guǒ"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "I"
+        ],
+        [
+          "like"
+        ],
+        [
+          "eat"
+        ],
+        [
+          "apples"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我喜欢苹果吃。",
+        "我吃喜欢苹果。"
+      ],
+      "gap": {
+        "index": 3,
+        "options": [
+          {
+            "text": "的",
+            "reading": "de"
+          },
+          {
+            "text": "苹果",
+            "reading": "píng guǒ"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-03-2",
+      "topic": "food",
+      "concepts": [
+        "want"
+      ],
+      "text": "我想买水果。",
+      "means": "I want to buy some fruit.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "想",
+          "想",
+          "xiǎng"
+        ],
+        [
+          "买",
+          "买",
+          "mǎi"
+        ],
+        [
+          "水果",
+          "水果",
+          "shuǐ guǒ"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "I"
+        ],
+        [
+          "want"
+        ],
+        [
+          "buy"
+        ],
+        [
+          "fruit"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "想我买水果。"
+      ],
+      "gap": {
+        "index": 3,
+        "options": [
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "的",
+            "reading": "de"
+          },
+          {
+            "text": "水果",
+            "reading": "shuǐ guǒ"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-03-3",
+      "topic": "food",
+      "concepts": [
+        "place-zai"
+      ],
+      "text": "商店在学校前面。",
+      "means": "The shop is in front of the school.",
+      "words": [
+        [
+          "商店",
+          "商店",
+          "shāng diàn"
+        ],
+        [
+          "在",
+          "在",
+          "zài"
+        ],
+        [
+          "学校",
+          "学校",
+          "xué xiào"
+        ],
+        [
+          "前面",
+          "前面",
+          "qián miàn"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "shop"
+        ],
+        [
+          "is at"
+        ],
+        [
+          "school"
+        ],
+        [
+          "in front"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "商店在前面学校。"
+      ],
+      "gap": {
+        "index": 0,
+        "options": [
+          {
+            "text": "的",
+            "reading": "de"
+          },
+          {
+            "text": "商店",
+            "reading": "shāng diàn"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-03-4",
+      "topic": "food",
+      "concepts": [
+        "time-first",
+        "adjectives"
+      ],
+      "text": "今天很热。",
+      "means": "It is hot today.",
+      "words": [
+        [
+          "今天",
+          "今天",
+          "jīn tiān"
+        ],
+        [
+          "很",
+          "很",
+          "hěn"
+        ],
+        [
+          "热",
+          "热",
+          "rè"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "today"
+        ],
+        [
+          "very"
+        ],
+        [
+          "hot"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "很今天热。",
+        "今天热很。"
+      ],
+      "gap": {
+        "index": 2,
+        "options": [
+          {
+            "text": "热",
+            "reading": "rè"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "和",
+            "reading": "hé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-03-5",
+      "topic": "food",
+      "concepts": [
+        "measure-words",
+        "adjectives"
+      ],
+      "text": "那只猫很漂亮。",
+      "means": "That cat is pretty.",
+      "words": [
+        [
+          "那",
+          "那",
+          "nà"
+        ],
+        [
+          "只",
+          "只",
+          "zhī"
+        ],
+        [
+          "猫",
+          "猫",
+          "māo"
+        ],
+        [
+          "很",
+          "很",
+          "hěn"
+        ],
+        [
+          "漂亮",
+          "漂亮",
+          "piào liang"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "that"
+        ],
+        [
+          "measure word"
+        ],
+        [
+          "cat"
+        ],
+        [
+          "very"
+        ],
+        [
+          "pretty"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "那猫只很漂亮。",
+        "那只猫漂亮很。"
+      ],
+      "gap": {
+        "index": 4,
+        "options": [
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "和",
+            "reading": "hé"
+          },
+          {
+            "text": "漂亮",
+            "reading": "piào liang"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-03-6",
+      "topic": "food",
+      "concepts": [
+        "shi",
+        "question-ma"
+      ],
+      "text": "那是苹果吗？",
+      "means": "Is that an apple?",
+      "words": [
+        [
+          "那",
+          "那",
+          "nà"
+        ],
+        [
+          "是",
+          "是",
+          "shì"
+        ],
+        [
+          "苹果",
+          "苹果",
+          "píng guǒ"
+        ],
+        [
+          "吗",
+          "吗",
+          "ma"
+        ]
+      ],
+      "punct": "？",
+      "literal": [
+        [
+          "that"
+        ],
+        [
+          "is"
+        ],
+        [
+          "apple"
+        ],
+        [
+          "?"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "那苹果是吗？"
+      ],
+      "gap": {
+        "index": 2,
+        "options": [
+          {
+            "text": "的",
+            "reading": "de"
+          },
+          {
+            "text": "苹果",
+            "reading": "píng guǒ"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-04-1",
+      "topic": "time",
+      "concepts": [
+        "question-words",
+        "measure-words"
+      ],
+      "text": "你喜欢哪个？",
+      "means": "Which one do you like?",
+      "words": [
+        [
+          "你",
+          "你",
+          "nǐ"
+        ],
+        [
+          "喜欢",
+          "喜欢",
+          "xǐ huan"
+        ],
+        [
+          "哪",
+          "哪",
+          "nǎ"
+        ],
+        [
+          "个",
+          "个",
+          "gè"
+        ]
+      ],
+      "punct": "？",
+      "literal": [
+        [
+          "you"
+        ],
+        [
+          "like"
+        ],
+        [
+          "which"
+        ],
+        [
+          "measure word"
+        ],
+        [
+          "?"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "喜欢你哪个？",
+        "你喜欢个哪？"
+      ],
+      "gap": {
+        "index": 2,
+        "options": [
+          {
+            "text": "的",
+            "reading": "de"
+          },
+          {
+            "text": "哪",
+            "reading": "nǎ"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-04-2",
+      "topic": "time",
+      "concepts": [
+        "time-first",
+        "place-zai"
+      ],
+      "text": "我上午在学校。",
+      "means": "I am at school in the morning.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "上午",
+          "上午",
+          "shàng wǔ"
+        ],
+        [
+          "在",
+          "在",
+          "zài"
+        ],
+        [
+          "学校",
+          "学校",
+          "xué xiào"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "I"
+        ],
+        [
+          "morning"
+        ],
+        [
+          "at"
+        ],
+        [
+          "school"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "上午我在学校。"
+      ],
+      "gap": {
+        "index": 1,
+        "options": [
+          {
+            "text": "上午",
+            "reading": "shàng wǔ"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "的",
+            "reading": "de"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-04-3",
+      "topic": "time",
+      "concepts": [
+        "please-qing"
+      ],
+      "text": "请上车。",
+      "means": "Please get on.",
+      "words": [
+        [
+          "请",
+          "请",
+          "qǐng"
+        ],
+        [
+          "上",
+          "上",
+          "shàng"
+        ],
+        [
+          "车",
+          "车",
+          "chē"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "please"
+        ],
+        [
+          "get on"
+        ],
+        [
+          "car"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "请车上。"
+      ],
+      "gap": {
+        "index": 1,
+        "options": [
+          {
+            "text": "的",
+            "reading": "de"
+          },
+          {
+            "text": "上",
+            "reading": "shàng"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-04-4",
+      "topic": "time",
+      "concepts": [
+        "question-words"
+      ],
+      "text": "你什么时候去？",
+      "means": "When are you going?",
+      "words": [
+        [
+          "你",
+          "你",
+          "nǐ"
+        ],
+        [
+          "什么",
+          "什么",
+          "shén me"
+        ],
+        [
+          "时候",
+          "时候",
+          "shí hou"
+        ],
+        [
+          "去",
+          "去",
+          "qù"
+        ]
+      ],
+      "punct": "？",
+      "literal": [
+        [
+          "you"
+        ],
+        [
+          "what"
+        ],
+        [
+          "time"
+        ],
+        [
+          "go"
+        ],
+        [
+          "?"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "什么你时候去？"
+      ],
+      "gap": {
+        "index": 2,
+        "options": [
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "的",
+            "reading": "de"
+          },
+          {
+            "text": "时候",
+            "reading": "shí hou"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-04-5",
+      "topic": "time",
+      "concepts": [
+        "negative-bu",
+        "want"
+      ],
+      "text": "他不想说话。",
+      "means": "He doesn't want to talk.",
+      "words": [
+        [
+          "他",
+          "他",
+          "tā"
+        ],
+        [
+          "不",
+          "不",
+          "bù"
+        ],
+        [
+          "想",
+          "想",
+          "xiǎng"
+        ],
+        [
+          "说话",
+          "说话",
+          "shuō huà"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "he"
+        ],
+        [
+          "not"
+        ],
+        [
+          "want"
+        ],
+        [
+          "talk"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "不他想说话。"
+      ],
+      "gap": {
+        "index": 3,
+        "options": [
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "的",
+            "reading": "de"
+          },
+          {
+            "text": "说话",
+            "reading": "shuō huà"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-2-04-6",
+      "topic": "time",
+      "concepts": [
+        "shi",
+        "time-first"
+      ],
+      "text": "明天是十日。",
+      "means": "Tomorrow is the tenth.",
+      "words": [
+        [
+          "明天",
+          "明天",
+          "míng tiān"
+        ],
+        [
+          "是",
+          "是",
+          "shì"
+        ],
+        [
+          "十",
+          "十",
+          "shí"
+        ],
+        [
+          "日",
+          "日",
+          "rì"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "tomorrow"
+        ],
+        [
+          "is"
+        ],
+        [
+          "ten"
+        ],
+        [
+          "day"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "明天十是日。",
+        "是明天十日。"
+      ],
+      "gap": {
+        "index": 3,
+        "options": [
+          {
+            "text": "日",
+            "reading": "rì"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "的",
+            "reading": "de"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-01-1",
+      "topic": "people",
+      "concepts": [
+        "question-ma"
+      ],
+      "text": "喂，你好吗？",
+      "means": "Hello, how are you?",
+      "words": [
+        [
+          "喂，",
+          "喂",
+          "wèi"
+        ],
+        [
+          "你",
+          "你",
+          "nǐ"
+        ],
+        [
+          "好",
+          "好",
+          "hǎo"
+        ],
+        [
+          "吗",
+          "吗",
+          "ma"
+        ]
+      ],
+      "punct": "？",
+      "literal": [
+        [
+          "hello (phone)"
+        ],
+        [
+          "you"
+        ],
+        [
+          "good"
+        ],
+        [
+          "?"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "你，喂好吗？",
+        "喂，好你吗？"
+      ],
+      "gap": {
+        "index": 0,
+        "options": [
+          {
+            "text": "书，",
+            "reading": "shū"
+          },
+          {
+            "text": "学校，",
+            "reading": "xué xiào"
+          },
+          {
+            "text": "喂，",
+            "reading": "wèi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-01-2",
+      "topic": "people",
+      "concepts": [
+        "shi",
+        "de"
+      ],
+      "text": "他是我的同学。",
+      "means": "He is my classmate.",
+      "words": [
+        [
+          "他",
+          "他",
+          "tā"
+        ],
+        [
+          "是",
+          "是",
+          "shì"
+        ],
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "的",
+          "的",
+          "de"
+        ],
+        [
+          "同学",
+          "同学",
+          "tóng xué"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "he"
+        ],
+        [
+          "is"
+        ],
+        [
+          "my"
+        ],
+        [
+          "classmate"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "他是我同学的。"
+      ],
+      "gap": {
+        "index": 4,
+        "options": [
+          {
+            "text": "水",
+            "reading": "shuǐ"
+          },
+          {
+            "text": "咖啡",
+            "reading": "kā fēi"
+          },
+          {
+            "text": "同学",
+            "reading": "tóng xué"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-01-3",
+      "topic": "people",
+      "concepts": [
+        "please-qing"
+      ],
+      "text": "先生，请坐。",
+      "means": "Please sit down, sir.",
+      "words": [
+        [
+          "先生，",
+          "先生",
+          "xiān sheng"
+        ],
+        [
+          "请",
+          "请",
+          "qǐng"
+        ],
+        [
+          "坐",
+          "坐",
+          "zuò"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "sir"
+        ],
+        [
+          "please"
+        ],
+        [
+          "sit"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "先生，坐请。"
+      ],
+      "gap": {
+        "index": 0,
+        "options": [
+          {
+            "text": "书，",
+            "reading": "shū"
+          },
+          {
+            "text": "先生，",
+            "reading": "xiān sheng"
+          },
+          {
+            "text": "咖啡，",
+            "reading": "kā fēi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-01-4",
+      "topic": "people",
+      "concepts": [
+        "please-qing",
+        "give-gei",
+        "measure-words"
+      ],
+      "text": "小姐，请给我一杯水。",
+      "means": "Miss, a glass of water, please.",
+      "words": [
+        [
+          "小姐，",
+          "小姐",
+          "xiǎo jie"
+        ],
+        [
+          "请",
+          "请",
+          "qǐng"
+        ],
+        [
+          "给",
+          "给",
+          "gěi"
+        ],
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "一",
+          "一",
+          "yì"
+        ],
+        [
+          "杯",
+          "杯",
+          "bēi"
+        ],
+        [
+          "水",
+          "水",
+          "shuǐ"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "miss"
+        ],
+        [
+          "please"
+        ],
+        [
+          "give me"
+        ],
+        [
+          "one"
+        ],
+        [
+          "glass"
+        ],
+        [
+          "water"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "小姐，请给我一水杯。",
+        "小姐，请给一我杯水。"
+      ],
+      "gap": {
+        "index": 0,
+        "options": [
+          {
+            "text": "小姐，",
+            "reading": "xiǎo jie"
+          },
+          {
+            "text": "书，",
+            "reading": "shū"
+          },
+          {
+            "text": "手机，",
+            "reading": "shǒu jī"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-01-5",
+      "topic": "people",
+      "concepts": [
+        "dou",
+        "shi",
+        "de"
+      ],
+      "text": "我的同学都是学生。",
+      "means": "My classmates are all students.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "的",
+          "的",
+          "de"
+        ],
+        [
+          "同学",
+          "同学",
+          "tóng xué"
+        ],
+        [
+          "都",
+          "都",
+          "dōu"
+        ],
+        [
+          "是",
+          "是",
+          "shì"
+        ],
+        [
+          "学生",
+          "学生",
+          "xué sheng"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "my"
+        ],
+        [
+          "classmates"
+        ],
+        [
+          "all"
+        ],
+        [
+          "are"
+        ],
+        [
+          "students"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我的同学都学生是。",
+        "我的都同学是学生。"
+      ],
+      "gap": {
+        "index": 2,
+        "options": [
+          {
+            "text": "茶",
+            "reading": "chá"
+          },
+          {
+            "text": "同学",
+            "reading": "tóng xué"
+          },
+          {
+            "text": "水",
+            "reading": "shuǐ"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-01-6",
+      "topic": "people",
+      "concepts": [
+        "time-first"
+      ],
+      "text": "再见，同学！我明天去学校。",
+      "means": "Goodbye, classmate! I'm going to school tomorrow.",
+      "words": [
+        [
+          "再见，",
+          "再见",
+          "zài jiàn"
+        ],
+        [
+          "同学！",
+          "同学",
+          "tóng xué"
+        ],
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "明天",
+          "明天",
+          "míng tiān"
+        ],
+        [
+          "去",
+          "去",
+          "qù"
+        ],
+        [
+          "学校",
+          "学校",
+          "xué xiào"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "goodbye"
+        ],
+        [
+          "classmate"
+        ],
+        [
+          "I"
+        ],
+        [
+          "tomorrow"
+        ],
+        [
+          "go"
+        ],
+        [
+          "school"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "再见，我！同学明天去学校。",
+        "同学，再见！我明天去学校。"
+      ],
+      "gap": {
+        "index": 0,
+        "options": [
+          {
+            "text": "再见，",
+            "reading": "zài jiàn"
+          },
+          {
+            "text": "咖啡，",
+            "reading": "kā fēi"
+          },
+          {
+            "text": "手机，",
+            "reading": "shǒu jī"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-02-1",
+      "topic": "talk",
+      "concepts": [
+        "time-first",
+        "adjectives"
+      ],
+      "text": "今天天气很好。",
+      "means": "The weather is very good today.",
+      "words": [
+        [
+          "今天",
+          "今天",
+          "jīn tiān"
+        ],
+        [
+          "天气",
+          "天气",
+          "tiān qì"
+        ],
+        [
+          "很",
+          "很",
+          "hěn"
+        ],
+        [
+          "好",
+          "好",
+          "hǎo"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "today"
+        ],
+        [
+          "weather"
+        ],
+        [
+          "very good"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "天气今天很好。",
+        "今天很天气好。"
+      ],
+      "gap": {
+        "index": 1,
+        "options": [
+          {
+            "text": "学校",
+            "reading": "xué xiào"
+          },
+          {
+            "text": "天气",
+            "reading": "tiān qì"
+          },
+          {
+            "text": "书",
+            "reading": "shū"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-02-2",
+      "topic": "talk",
+      "concepts": [
+        "degree-adverbs",
+        "le"
+      ],
+      "text": "今天太冷了。",
+      "means": "It's too cold today.",
+      "words": [
+        [
+          "今天",
+          "今天",
+          "jīn tiān"
+        ],
+        [
+          "太",
+          "太",
+          "tài"
+        ],
+        [
+          "冷",
+          "冷",
+          "lěng"
+        ],
+        [
+          "了",
+          "了",
+          "le"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "today"
+        ],
+        [
+          "too"
+        ],
+        [
+          "cold"
+        ],
+        [
+          "(change)"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "今天冷太了。"
+      ],
+      "gap": {
+        "index": 1,
+        "options": [
+          {
+            "text": "太",
+            "reading": "tài"
+          },
+          {
+            "text": "书",
+            "reading": "shū"
+          },
+          {
+            "text": "学校",
+            "reading": "xué xiào"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-02-3",
+      "topic": "talk",
+      "concepts": [
+        "time-first",
+        "question-words"
+      ],
+      "text": "明天天气怎么样？",
+      "means": "How will the weather be tomorrow?",
+      "words": [
+        [
+          "明天",
+          "明天",
+          "míng tiān"
+        ],
+        [
+          "天气",
+          "天气",
+          "tiān qì"
+        ],
+        [
+          "怎么样",
+          "怎么样",
+          "zěn me yàng"
+        ]
+      ],
+      "punct": "？",
+      "literal": [
+        [
+          "tomorrow"
+        ],
+        [
+          "weather"
+        ],
+        [
+          "how is it?"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "明天怎么样天气？"
+      ],
+      "gap": {
+        "index": 2,
+        "options": [
+          {
+            "text": "书",
+            "reading": "shū"
+          },
+          {
+            "text": "学校",
+            "reading": "xué xiào"
+          },
+          {
+            "text": "怎么样",
+            "reading": "zěn me yàng"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-02-4",
+      "topic": "talk",
+      "concepts": [
+        "question-words",
+        "measure-words"
+      ],
+      "text": "这个菜怎么样？",
+      "means": "How is this dish?",
+      "words": [
+        [
+          "这",
+          "这",
+          "zhè"
+        ],
+        [
+          "个",
+          "个",
+          "gè"
+        ],
+        [
+          "菜",
+          "菜",
+          "cài"
+        ],
+        [
+          "怎么样",
+          "怎么样",
+          "zěn me yàng"
+        ]
+      ],
+      "punct": "？",
+      "literal": [
+        [
+          "this"
+        ],
+        [
+          "measure word"
+        ],
+        [
+          "dish"
+        ],
+        [
+          "how is it?"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "个这菜怎么样？",
+        "这菜个怎么样？"
+      ],
+      "gap": {
+        "index": 3,
+        "options": [
+          {
+            "text": "手机",
+            "reading": "shǒu jī"
+          },
+          {
+            "text": "怎么样",
+            "reading": "zěn me yàng"
+          },
+          {
+            "text": "书",
+            "reading": "shū"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-02-5",
+      "topic": "talk",
+      "concepts": [
+        "question-words"
+      ],
+      "text": "你怎么去学校？",
+      "means": "How do you get to school?",
+      "words": [
+        [
+          "你",
+          "你",
+          "nǐ"
+        ],
+        [
+          "怎么",
+          "怎么",
+          "zěn me"
+        ],
+        [
+          "去",
+          "去",
+          "qù"
+        ],
+        [
+          "学校",
+          "学校",
+          "xué xiào"
+        ]
+      ],
+      "punct": "？",
+      "literal": [
+        [
+          "you"
+        ],
+        [
+          "how"
+        ],
+        [
+          "go"
+        ],
+        [
+          "school"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "怎么你去学校？",
+        "你怎么学校去？"
+      ],
+      "gap": {
+        "index": 1,
+        "options": [
+          {
+            "text": "老师",
+            "reading": "lǎo shī"
+          },
+          {
+            "text": "怎么",
+            "reading": "zěn me"
+          },
+          {
+            "text": "书",
+            "reading": "shū"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-02-6",
+      "topic": "talk",
+      "concepts": [
+        "svo"
+      ],
+      "text": "老师说，你听，我说。",
+      "means": "The teacher says: you listen, I speak.",
+      "words": [
+        [
+          "老师",
+          "老师",
+          "lǎo shī"
+        ],
+        [
+          "说，",
+          "说",
+          "shuō"
+        ],
+        [
+          "你",
+          "你",
+          "nǐ"
+        ],
+        [
+          "听，",
+          "听",
+          "tīng"
+        ],
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "说",
+          "说",
+          "shuō"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "teacher"
+        ],
+        [
+          "says"
+        ],
+        [
+          "you"
+        ],
+        [
+          "listen"
+        ],
+        [
+          "I"
+        ],
+        [
+          "speak"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "说老师，你听，我说。",
+        "老师说，听你，我说。"
+      ],
+      "gap": {
+        "index": 3,
+        "options": [
+          {
+            "text": "手机，",
+            "reading": "shǒu jī"
+          },
+          {
+            "text": "听，",
+            "reading": "tīng"
+          },
+          {
+            "text": "书，",
+            "reading": "shū"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-02-7",
+      "topic": "talk",
+      "concepts": [
+        "potential-comp"
+      ],
+      "text": "我听不懂。",
+      "means": "I can't understand (what I hear).",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "听",
+          "听",
+          "tīng"
+        ],
+        [
+          "不",
+          "不",
+          "bù"
+        ],
+        [
+          "懂",
+          "懂",
+          "dǒng"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "I"
+        ],
+        [
+          "listen"
+        ],
+        [
+          "not"
+        ],
+        [
+          "understand"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我听懂不。",
+        "听我不懂。"
+      ],
+      "gap": {
+        "index": 1,
+        "options": [
+          {
+            "text": "书",
+            "reading": "shū"
+          },
+          {
+            "text": "手机",
+            "reading": "shǒu jī"
+          },
+          {
+            "text": "听",
+            "reading": "tīng"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-03-1",
+      "topic": "time",
+      "concepts": [
+        "time-first"
+      ],
+      "text": "我们中午吃饭。",
+      "means": "We eat at noon.",
+      "words": [
+        [
+          "我们",
+          "我们",
+          "wǒ men"
+        ],
+        [
+          "中午",
+          "中午",
+          "zhōng wǔ"
+        ],
+        [
+          "吃",
+          "吃",
+          "chī"
+        ],
+        [
+          "饭",
+          "饭",
+          "fàn"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "we"
+        ],
+        [
+          "noon"
+        ],
+        [
+          "eat"
+        ],
+        [
+          "meal"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "中午我们吃饭。",
+        "我们中午饭吃。"
+      ],
+      "gap": {
+        "index": 1,
+        "options": [
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "很",
+            "reading": "hěn"
+          },
+          {
+            "text": "中午",
+            "reading": "zhōng wǔ"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-03-2",
+      "topic": "time",
+      "concepts": [
+        "time-first"
+      ],
+      "text": "我下午去学校。",
+      "means": "I go to school in the afternoon.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "下午",
+          "下午",
+          "xià wǔ"
+        ],
+        [
+          "去",
+          "去",
+          "qù"
+        ],
+        [
+          "学校",
+          "学校",
+          "xué xiào"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "I"
+        ],
+        [
+          "afternoon"
+        ],
+        [
+          "go"
+        ],
+        [
+          "school"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我下午学校去。",
+        "下午我去学校。"
+      ],
+      "gap": {
+        "index": 1,
+        "options": [
+          {
+            "text": "下午",
+            "reading": "xià wǔ"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "很",
+            "reading": "hěn"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-03-3",
+      "topic": "time",
+      "concepts": [
+        "shi",
+        "time-first"
+      ],
+      "text": "今天是星期五。",
+      "means": "Today is Friday.",
+      "words": [
+        [
+          "今天",
+          "今天",
+          "jīn tiān"
+        ],
+        [
+          "是",
+          "是",
+          "shì"
+        ],
+        [
+          "星期",
+          "星期",
+          "xīng qī"
+        ],
+        [
+          "五",
+          "五",
+          "wǔ"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "today"
+        ],
+        [
+          "is"
+        ],
+        [
+          "Friday"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "今天是五星期。",
+        "今天星期是五。"
+      ],
+      "gap": {
+        "index": 2,
+        "options": [
+          {
+            "text": "书",
+            "reading": "shū"
+          },
+          {
+            "text": "手机",
+            "reading": "shǒu jī"
+          },
+          {
+            "text": "星期",
+            "reading": "xīng qī"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-03-4",
+      "topic": "time",
+      "concepts": [
+        "you",
+        "measure-words"
+      ],
+      "text": "我有五本书。",
+      "means": "I have five books.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "有",
+          "有",
+          "yǒu"
+        ],
+        [
+          "五",
+          "五",
+          "wǔ"
+        ],
+        [
+          "本",
+          "本",
+          "běn"
+        ],
+        [
+          "书",
+          "书",
+          "shū"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "I"
+        ],
+        [
+          "have"
+        ],
+        [
+          "five"
+        ],
+        [
+          "measure word"
+        ],
+        [
+          "books"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我有五书本。",
+        "我有本五书。"
+      ],
+      "gap": {
+        "index": 2,
+        "options": [
+          {
+            "text": "书",
+            "reading": "shū"
+          },
+          {
+            "text": "手机",
+            "reading": "shǒu jī"
+          },
+          {
+            "text": "五",
+            "reading": "wǔ"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-03-5",
+      "topic": "time",
+      "concepts": [
+        "want",
+        "time-first"
+      ],
+      "text": "下个月我想去中国。",
+      "means": "Next month I want to go to China.",
+      "words": [
+        [
+          "下",
+          "下",
+          "xià"
+        ],
+        [
+          "个",
+          "个",
+          "gè"
+        ],
+        [
+          "月",
+          "月",
+          "yuè"
+        ],
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "想",
+          "想",
+          "xiǎng"
+        ],
+        [
+          "去",
+          "去",
+          "qù"
+        ],
+        [
+          "中国",
+          "中国",
+          "Zhōng guó"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "next"
+        ],
+        [
+          "measure word"
+        ],
+        [
+          "month"
+        ],
+        [
+          "I"
+        ],
+        [
+          "want"
+        ],
+        [
+          "go"
+        ],
+        [
+          "China"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "下个月想我去中国。",
+        "个下月我想去中国。"
+      ],
+      "gap": {
+        "index": 2,
+        "options": [
+          {
+            "text": "书",
+            "reading": "shū"
+          },
+          {
+            "text": "手机",
+            "reading": "shǒu jī"
+          },
+          {
+            "text": "月",
+            "reading": "yuè"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-03-6",
+      "topic": "time",
+      "concepts": [
+        "time-first"
+      ],
+      "text": "下个星期我去北京。",
+      "means": "Next week I'm going to Beijing.",
+      "words": [
+        [
+          "下",
+          "下",
+          "xià"
+        ],
+        [
+          "个",
+          "个",
+          "gè"
+        ],
+        [
+          "星期",
+          "星期",
+          "xīng qī"
+        ],
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "去",
+          "去",
+          "qù"
+        ],
+        [
+          "北京",
+          "北京",
+          "Běi jīng"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "next"
+        ],
+        [
+          "measure word"
+        ],
+        [
+          "week"
+        ],
+        [
+          "I"
+        ],
+        [
+          "go"
+        ],
+        [
+          "Beijing"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "下个我星期去北京。"
+      ],
+      "gap": {
+        "index": 0,
+        "options": [
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "的",
+            "reading": "de"
+          },
+          {
+            "text": "下",
+            "reading": "xià"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-03-7",
+      "topic": "time",
+      "concepts": [
+        "you",
+        "time-first"
+      ],
+      "text": "明天下午我有时间。",
+      "means": "I have time tomorrow afternoon.",
+      "words": [
+        [
+          "明天",
+          "明天",
+          "míng tiān"
+        ],
+        [
+          "下午",
+          "下午",
+          "xià wǔ"
+        ],
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "有",
+          "有",
+          "yǒu"
+        ],
+        [
+          "时间",
+          "时间",
+          "shí jiān"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "tomorrow"
+        ],
+        [
+          "afternoon"
+        ],
+        [
+          "I"
+        ],
+        [
+          "have"
+        ],
+        [
+          "time"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "明天下午有我时间。"
+      ],
+      "gap": {
+        "index": 1,
+        "options": [
+          {
+            "text": "很",
+            "reading": "hěn"
+          },
+          {
+            "text": "下午",
+            "reading": "xià wǔ"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-03-8",
+      "topic": "time",
+      "concepts": [
+        "time-first",
+        "de"
+      ],
+      "text": "我的妈妈五月去中国。",
+      "means": "My mom goes to China in May.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "的",
+          "的",
+          "de"
+        ],
+        [
+          "妈妈",
+          "妈妈",
+          "mā ma"
+        ],
+        [
+          "五",
+          "五",
+          "wǔ"
+        ],
+        [
+          "月",
+          "月",
+          "yuè"
+        ],
+        [
+          "去",
+          "去",
+          "qù"
+        ],
+        [
+          "中国",
+          "中国",
+          "Zhōng guó"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "my"
+        ],
+        [
+          "mom"
+        ],
+        [
+          "five"
+        ],
+        [
+          "month"
+        ],
+        [
+          "go"
+        ],
+        [
+          "China"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我的妈妈月五去中国。",
+        "的我妈妈五月去中国。"
+      ],
+      "gap": {
+        "index": 4,
+        "options": [
+          {
+            "text": "书",
+            "reading": "shū"
+          },
+          {
+            "text": "手机",
+            "reading": "shǒu jī"
+          },
+          {
+            "text": "月",
+            "reading": "yuè"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-04-1",
+      "topic": "home",
+      "concepts": [
+        "you",
+        "and-he",
+        "measure-words"
+      ],
+      "text": "我的房间有一张桌子和一把椅子。",
+      "means": "My room has a table and a chair.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "的",
+          "的",
+          "de"
+        ],
+        [
+          "房间",
+          "房间",
+          "fáng jiān"
+        ],
+        [
+          "有",
+          "有",
+          "yǒu"
+        ],
+        [
+          "一",
+          "一",
+          "yí"
+        ],
+        [
+          "张",
+          "张",
+          "zhāng"
+        ],
+        [
+          "桌子",
+          "桌子",
+          "zhuō zi"
+        ],
+        [
+          "和",
+          "和",
+          "hé"
+        ],
+        [
+          "一",
+          "一",
+          "yí"
+        ],
+        [
+          "把",
+          "把",
+          "bǎ"
+        ],
+        [
+          "椅子",
+          "椅子",
+          "yǐ zi"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "my"
+        ],
+        [
+          "room"
+        ],
+        [
+          "has"
+        ],
+        [
+          "one"
+        ],
+        [
+          "measure word"
+        ],
+        [
+          "table"
+        ],
+        [
+          "and"
+        ],
+        [
+          "one"
+        ],
+        [
+          "measure word"
+        ],
+        [
+          "chair"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我的房间有一张和桌子一把椅子。"
+      ],
+      "gap": {
+        "index": 10,
+        "options": [
+          {
+            "text": "很",
+            "reading": "hěn"
+          },
+          {
+            "text": "椅子",
+            "reading": "yǐ zi"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-04-2",
+      "topic": "home",
+      "concepts": [
+        "place-zai",
+        "de"
+      ],
+      "text": "我的手机在桌子那里。",
+      "means": "My phone is over by the table.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "的",
+          "的",
+          "de"
+        ],
+        [
+          "手机",
+          "手机",
+          "shǒu jī"
+        ],
+        [
+          "在",
+          "在",
+          "zài"
+        ],
+        [
+          "桌子",
+          "桌子",
+          "zhuō zi"
+        ],
+        [
+          "那里",
+          "那里",
+          "nà lǐ"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "my"
+        ],
+        [
+          "phone"
+        ],
+        [
+          "is at"
+        ],
+        [
+          "table"
+        ],
+        [
+          "there"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我的手机在那里桌子。"
+      ],
+      "gap": {
+        "index": 4,
+        "options": [
+          {
+            "text": "桌子",
+            "reading": "zhuō zi"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "很",
+            "reading": "hěn"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-04-3",
+      "topic": "home",
+      "concepts": [
+        "place-zai"
+      ],
+      "text": "他在家写字。",
+      "means": "He writes at home.",
+      "words": [
+        [
+          "他",
+          "他",
+          "tā"
+        ],
+        [
+          "在",
+          "在",
+          "zài"
+        ],
+        [
+          "家",
+          "家",
+          "jiā"
+        ],
+        [
+          "写",
+          "写",
+          "xiě"
+        ],
+        [
+          "字",
+          "字",
+          "zì"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "he"
+        ],
+        [
+          "at"
+        ],
+        [
+          "home"
+        ],
+        [
+          "write"
+        ],
+        [
+          "characters"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "他在家字写。",
+        "他家在写字。"
+      ],
+      "gap": {
+        "index": 3,
+        "options": [
+          {
+            "text": "写",
+            "reading": "xiě"
+          },
+          {
+            "text": "书",
+            "reading": "shū"
+          },
+          {
+            "text": "手机",
+            "reading": "shǒu jī"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-04-4",
+      "topic": "home",
+      "concepts": [
+        "topic-comment",
+        "negative-bu",
+        "measure-words"
+      ],
+      "text": "这个字我不懂。",
+      "means": "I don't understand this character.",
+      "words": [
+        [
+          "这",
+          "这",
+          "zhè"
+        ],
+        [
+          "个",
+          "个",
+          "gè"
+        ],
+        [
+          "字",
+          "字",
+          "zì"
+        ],
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "不",
+          "不",
+          "bù"
+        ],
+        [
+          "懂",
+          "懂",
+          "dǒng"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "this"
+        ],
+        [
+          "measure word"
+        ],
+        [
+          "character"
+        ],
+        [
+          "I"
+        ],
+        [
+          "not"
+        ],
+        [
+          "understand"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "这字个我不懂。",
+        "这个字不我懂。"
+      ],
+      "gap": {
+        "index": 2,
+        "options": [
+          {
+            "text": "很",
+            "reading": "hěn"
+          },
+          {
+            "text": "字",
+            "reading": "zì"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-04-5",
+      "topic": "home",
+      "concepts": [
+        "please-qing",
+        "give-gei"
+      ],
+      "text": "请给我一些茶。",
+      "means": "Please give me some tea.",
+      "words": [
+        [
+          "请",
+          "请",
+          "qǐng"
+        ],
+        [
+          "给",
+          "给",
+          "gěi"
+        ],
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "一",
+          "一",
+          "yì"
+        ],
+        [
+          "些",
+          "些",
+          "xiē"
+        ],
+        [
+          "茶",
+          "茶",
+          "chá"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "please"
+        ],
+        [
+          "give me"
+        ],
+        [
+          "one"
+        ],
+        [
+          "some"
+        ],
+        [
+          "tea"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "请给我一茶些。",
+        "请我给一些茶。"
+      ],
+      "gap": {
+        "index": 4,
+        "options": [
+          {
+            "text": "些",
+            "reading": "xiē"
+          },
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "很",
+            "reading": "hěn"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-04-6",
+      "topic": "home",
+      "concepts": [
+        "want"
+      ],
+      "text": "我想买一些衣服。",
+      "means": "I want to buy some clothes.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "想",
+          "想",
+          "xiǎng"
+        ],
+        [
+          "买",
+          "买",
+          "mǎi"
+        ],
+        [
+          "一",
+          "一",
+          "yì"
+        ],
+        [
+          "些",
+          "些",
+          "xiē"
+        ],
+        [
+          "衣服",
+          "衣服",
+          "yì fu"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "I"
+        ],
+        [
+          "want"
+        ],
+        [
+          "buy"
+        ],
+        [
+          "one"
+        ],
+        [
+          "some"
+        ],
+        [
+          "clothes"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我想买些一衣服。"
+      ],
+      "gap": {
+        "index": 5,
+        "options": [
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "很",
+            "reading": "hěn"
+          },
+          {
+            "text": "衣服",
+            "reading": "yì fu"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1-3-04-7",
+      "topic": "home",
+      "concepts": [
+        "shi",
+        "place-zai",
+        "de"
+      ],
+      "text": "我的妹妹是医生，在医院工作。",
+      "means": "My younger sister is a doctor and works at the hospital.",
+      "words": [
+        [
+          "我",
+          "我",
+          "wǒ"
+        ],
+        [
+          "的",
+          "的",
+          "de"
+        ],
+        [
+          "妹妹",
+          "妹妹",
+          "mèi mei"
+        ],
+        [
+          "是",
+          "是",
+          "shì"
+        ],
+        [
+          "医生，",
+          "医生",
+          "yì shēng"
+        ],
+        [
+          "在",
+          "在",
+          "zài"
+        ],
+        [
+          "医院",
+          "医院",
+          "yí yuàn"
+        ],
+        [
+          "工作",
+          "工作",
+          "gōng zuò"
+        ]
+      ],
+      "punct": "。",
+      "literal": [
+        [
+          "my"
+        ],
+        [
+          "younger sister"
+        ],
+        [
+          "is"
+        ],
+        [
+          "doctor"
+        ],
+        [
+          "at"
+        ],
+        [
+          "hospital"
+        ],
+        [
+          "work"
+        ]
+      ],
+      "english": null,
+      "moved": [],
+      "wrong": [
+        "我的妹妹是在，医生医院工作。",
+        "我的是妹妹医生，在医院工作。"
+      ],
+      "gap": {
+        "index": 6,
+        "options": [
+          {
+            "text": "吗",
+            "reading": "ma"
+          },
+          {
+            "text": "很",
+            "reading": "hěn"
+          },
+          {
+            "text": "医院",
+            "reading": "yí yuàn"
+          }
+        ]
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "h1-1-01",
+      "title": "Numbers and money",
+      "unit": "p01",
+      "theme": "shopping",
+      "words": [
+        {
+          "lemma": "八",
+          "forms": [
+            "八"
+          ],
+          "means": "eight"
+        },
+        {
+          "lemma": "九",
+          "forms": [
+            "九"
+          ],
+          "means": "nine, 9"
+        },
+        {
+          "lemma": "二",
+          "forms": [
+            "二"
+          ],
+          "means": "two, 2"
+        },
+        {
+          "lemma": "块",
+          "forms": [
+            "块"
+          ],
+          "means": "yuan"
+        },
+        {
+          "lemma": "多",
+          "forms": [
+            "多"
+          ],
+          "means": "many; much"
+        },
+        {
+          "lemma": "分钟",
+          "forms": [
+            "分钟"
+          ],
+          "means": "minute"
+        }
+      ],
+      "phrases": [],
+      "concept": null,
+      "items": [
+        "h1-1-01-1",
+        "h1-1-01-2",
+        "h1-1-01-3",
+        "h1-1-01-4",
+        "h1-1-01-5",
+        "h1-1-01-6"
+      ]
+    },
+    {
+      "id": "h1-1-02",
+      "title": "Things around me",
+      "unit": "p01",
+      "theme": "home",
+      "words": [
+        {
+          "lemma": "杯子",
+          "forms": [
+            "杯子"
+          ],
+          "means": "cup"
+        },
+        {
+          "lemma": "电脑",
+          "forms": [
+            "电脑"
+          ],
+          "means": "computer"
+        },
+        {
+          "lemma": "东西",
+          "forms": [
+            "东西"
+          ],
+          "means": "things"
+        },
+        {
+          "lemma": "狗",
+          "forms": [
+            "狗"
+          ],
+          "means": "dog"
+        },
+        {
+          "lemma": "汉语",
+          "forms": [
+            "汉语"
+          ],
+          "means": "Chinese (language)"
+        },
+        {
+          "lemma": "儿子",
+          "forms": [
+            "儿子"
+          ],
+          "means": "son"
+        }
+      ],
+      "phrases": [],
+      "concept": null,
+      "items": [
+        "h1-1-02-1",
+        "h1-1-02-2",
+        "h1-1-02-3",
+        "h1-1-02-4",
+        "h1-1-02-5",
+        "h1-1-02-6"
+      ]
+    },
+    {
+      "id": "h1-1-03",
+      "title": "Getting around",
+      "unit": "p01",
+      "theme": "out",
+      "words": [
+        {
+          "lemma": "饭馆",
+          "forms": [
+            "饭馆"
+          ],
+          "means": "restaurant"
+        },
+        {
+          "lemma": "出租车",
+          "forms": [
+            "出租车"
+          ],
+          "means": "taxi, rental car"
+        },
+        {
+          "lemma": "飞机",
+          "forms": [
+            "飞机"
+          ],
+          "means": "airplane"
+        },
+        {
+          "lemma": "后面",
+          "forms": [
+            "后面"
+          ],
+          "means": "the back; the rear; the last bit, behind; ne"
+        },
+        {
+          "lemma": "回",
+          "forms": [
+            "回"
+          ],
+          "means": "to circle, to go back"
+        },
+        {
+          "lemma": "看见",
+          "forms": [
+            "看见"
+          ],
+          "means": "to see"
+        }
+      ],
+      "phrases": [],
+      "concept": null,
+      "items": [
+        "h1-1-03-1",
+        "h1-1-03-2",
+        "h1-1-03-3",
+        "h1-1-03-4",
+        "h1-1-03-5",
+        "h1-1-03-6"
+      ]
+    },
+    {
+      "id": "h1-1-04",
+      "title": "Feelings and manners",
+      "unit": "p01",
+      "theme": "feelings",
+      "words": [
+        {
+          "lemma": "爱",
+          "forms": [
+            "爱"
+          ],
+          "means": "to love; to be fond of; to like, affection"
+        },
+        {
+          "lemma": "高兴",
+          "forms": [
+            "高兴"
+          ],
+          "means": "happy, glad"
+        },
+        {
+          "lemma": "对不起",
+          "forms": [
+            "对不起"
+          ],
+          "means": "I'm sorry"
+        },
+        {
+          "lemma": "不客气",
+          "forms": [
+            "不客气"
+          ],
+          "means": "you're welcome"
+        },
+        {
+          "lemma": "打电话",
+          "forms": [
+            "打电话"
+          ],
+          "means": "to make a phone call"
+        },
+        {
+          "lemma": "读",
+          "forms": [
+            "读"
+          ],
+          "means": "to read aloud"
+        }
+      ],
+      "phrases": [],
+      "concept": null,
+      "items": [
+        "h1-1-04-1",
+        "h1-1-04-2",
+        "h1-1-04-3",
+        "h1-1-04-4",
+        "h1-1-04-5",
+        "h1-1-04-6"
+      ]
+    },
+    {
+      "id": "h1-2-01",
+      "title": "Numbers and age",
+      "unit": "p01",
+      "theme": "talk",
+      "words": [
+        {
+          "lemma": "零",
+          "forms": [
+            "零"
+          ],
+          "means": "zero"
+        },
+        {
+          "lemma": "四",
+          "forms": [
+            "四"
+          ],
+          "means": "four"
+        },
+        {
+          "lemma": "六",
+          "forms": [
+            "六"
+          ],
+          "means": "six"
+        },
+        {
+          "lemma": "十",
+          "forms": [
+            "十"
+          ],
+          "means": "ten"
+        },
+        {
+          "lemma": "岁",
+          "forms": [
+            "岁"
+          ],
+          "means": "years old"
+        },
+        {
+          "lemma": "年",
+          "forms": [
+            "年"
+          ],
+          "means": "year"
+        }
+      ],
+      "phrases": [],
+      "concept": null,
+      "items": [
+        "h1-2-01-1",
+        "h1-2-01-2",
+        "h1-2-01-3",
+        "h1-2-01-4",
+        "h1-2-01-5",
+        "h1-2-01-6"
+      ]
+    },
+    {
+      "id": "h1-2-02",
+      "title": "People",
+      "unit": "p01",
+      "theme": "people",
+      "words": [
+        {
+          "lemma": "人",
+          "forms": [
+            "人"
+          ],
+          "means": "person"
+        },
+        {
+          "lemma": "她",
+          "forms": [
+            "她"
+          ],
+          "means": "she"
+        },
+        {
+          "lemma": "谁",
+          "forms": [
+            "谁"
+          ],
+          "means": "who"
+        },
+        {
+          "lemma": "女儿",
+          "forms": [
+            "女儿"
+          ],
+          "means": "daughter"
+        },
+        {
+          "lemma": "少",
+          "forms": [
+            "少"
+          ],
+          "means": "few"
+        },
+        {
+          "lemma": "没关系",
+          "forms": [
+            "没关系"
+          ],
+          "means": "it doesn't matter"
+        }
+      ],
+      "phrases": [],
+      "concept": null,
+      "items": [
+        "h1-2-02-1",
+        "h1-2-02-2",
+        "h1-2-02-3",
+        "h1-2-02-4",
+        "h1-2-02-5",
+        "h1-2-02-6"
+      ]
+    },
+    {
+      "id": "h1-2-03",
+      "title": "Fruit and shops",
+      "unit": "p02",
+      "theme": "food",
+      "words": [
+        {
+          "lemma": "苹果",
+          "forms": [
+            "苹果"
+          ],
+          "means": "apple"
+        },
+        {
+          "lemma": "水果",
+          "forms": [
+            "水果"
+          ],
+          "means": "fruit"
+        },
+        {
+          "lemma": "商店",
+          "forms": [
+            "商店"
+          ],
+          "means": "shop"
+        },
+        {
+          "lemma": "热",
+          "forms": [
+            "热"
+          ],
+          "means": "hot"
+        },
+        {
+          "lemma": "漂亮",
+          "forms": [
+            "漂亮"
+          ],
+          "means": "pretty"
+        },
+        {
+          "lemma": "那",
+          "forms": [
+            "那"
+          ],
+          "means": "that"
+        }
+      ],
+      "phrases": [],
+      "concept": null,
+      "items": [
+        "h1-2-03-1",
+        "h1-2-03-2",
+        "h1-2-03-3",
+        "h1-2-03-4",
+        "h1-2-03-5",
+        "h1-2-03-6"
+      ]
+    },
+    {
+      "id": "h1-2-04",
+      "title": "Time and talking",
+      "unit": "p02",
+      "theme": "time",
+      "words": [
+        {
+          "lemma": "哪",
+          "forms": [
+            "哪"
+          ],
+          "means": "which"
+        },
+        {
+          "lemma": "上午",
+          "forms": [
+            "上午"
+          ],
+          "means": "morning"
+        },
+        {
+          "lemma": "上",
+          "forms": [
+            "上"
+          ],
+          "means": "get on"
+        },
+        {
+          "lemma": "时候",
+          "forms": [
+            "时候"
+          ],
+          "means": "time"
+        },
+        {
+          "lemma": "说话",
+          "forms": [
+            "说话"
+          ],
+          "means": "talk"
+        },
+        {
+          "lemma": "日",
+          "forms": [
+            "日"
+          ],
+          "means": "day of month"
+        }
+      ],
+      "phrases": [],
+      "concept": null,
+      "items": [
+        "h1-2-04-1",
+        "h1-2-04-2",
+        "h1-2-04-3",
+        "h1-2-04-4",
+        "h1-2-04-5",
+        "h1-2-04-6"
+      ]
+    },
+    {
+      "id": "h1-3-01",
+      "title": "Hello and goodbye",
+      "unit": "p02",
+      "theme": "people",
+      "words": [
+        {
+          "lemma": "喂",
+          "forms": [
+            "喂"
+          ],
+          "means": "hello (on the phone)"
+        },
+        {
+          "lemma": "再见",
+          "forms": [
+            "再见"
+          ],
+          "means": "goodbye"
+        },
+        {
+          "lemma": "先生",
+          "forms": [
+            "先生"
+          ],
+          "means": "sir; Mr."
+        },
+        {
+          "lemma": "小姐",
+          "forms": [
+            "小姐"
+          ],
+          "means": "miss; young lady"
+        },
+        {
+          "lemma": "同学",
+          "forms": [
+            "同学"
+          ],
+          "means": "classmate"
+        }
+      ],
+      "phrases": [],
+      "concept": null,
+      "items": [
+        "h1-3-01-1",
+        "h1-3-01-2",
+        "h1-3-01-3",
+        "h1-3-01-4",
+        "h1-3-01-5",
+        "h1-3-01-6"
+      ]
+    },
+    {
+      "id": "h1-3-02",
+      "title": "How is it?",
+      "unit": "p02",
+      "theme": "talk",
+      "words": [
+        {
+          "lemma": "太",
+          "forms": [
+            "太"
+          ],
+          "means": "too; so much"
+        },
+        {
+          "lemma": "天气",
+          "forms": [
+            "天气"
+          ],
+          "means": "weather"
+        },
+        {
+          "lemma": "怎么样",
+          "forms": [
+            "怎么样"
+          ],
+          "means": "how about it?"
+        },
+        {
+          "lemma": "怎么",
+          "forms": [
+            "怎么"
+          ],
+          "means": "how?; why?"
+        },
+        {
+          "lemma": "听",
+          "forms": [
+            "听"
+          ],
+          "means": "to listen; to hear"
+        }
+      ],
+      "phrases": [],
+      "concept": null,
+      "items": [
+        "h1-3-02-1",
+        "h1-3-02-2",
+        "h1-3-02-3",
+        "h1-3-02-4",
+        "h1-3-02-5",
+        "h1-3-02-6",
+        "h1-3-02-7"
+      ]
+    },
+    {
+      "id": "h1-3-03",
+      "title": "Days and times",
+      "unit": "p02",
+      "theme": "time",
+      "words": [
+        {
+          "lemma": "中午",
+          "forms": [
+            "中午"
+          ],
+          "means": "noon"
+        },
+        {
+          "lemma": "下午",
+          "forms": [
+            "下午"
+          ],
+          "means": "afternoon"
+        },
+        {
+          "lemma": "星期",
+          "forms": [
+            "星期"
+          ],
+          "means": "week"
+        },
+        {
+          "lemma": "月",
+          "forms": [
+            "月"
+          ],
+          "means": "month"
+        },
+        {
+          "lemma": "五",
+          "forms": [
+            "五"
+          ],
+          "means": "five"
+        },
+        {
+          "lemma": "下",
+          "forms": [
+            "下"
+          ],
+          "means": "next; below"
+        }
+      ],
+      "phrases": [],
+      "concept": null,
+      "items": [
+        "h1-3-03-1",
+        "h1-3-03-2",
+        "h1-3-03-3",
+        "h1-3-03-4",
+        "h1-3-03-5",
+        "h1-3-03-6",
+        "h1-3-03-7",
+        "h1-3-03-8"
+      ]
+    },
+    {
+      "id": "h1-3-04",
+      "title": "Things and places",
+      "unit": "p02",
+      "theme": "home",
+      "words": [
+        {
+          "lemma": "写",
+          "forms": [
+            "写"
+          ],
+          "means": "to write"
+        },
+        {
+          "lemma": "字",
+          "forms": [
+            "字"
+          ],
+          "means": "character; word"
+        },
+        {
+          "lemma": "些",
+          "forms": [
+            "些"
+          ],
+          "means": "some"
+        },
+        {
+          "lemma": "衣服",
+          "forms": [
+            "衣服"
+          ],
+          "means": "clothes"
+        },
+        {
+          "lemma": "医院",
+          "forms": [
+            "医院"
+          ],
+          "means": "hospital"
+        },
+        {
+          "lemma": "椅子",
+          "forms": [
+            "椅子"
+          ],
+          "means": "chair"
+        },
+        {
+          "lemma": "桌子",
+          "forms": [
+            "桌子"
+          ],
+          "means": "table"
+        }
+      ],
+      "phrases": [],
+      "concept": null,
+      "items": [
+        "h1-3-04-1",
+        "h1-3-04-2",
+        "h1-3-04-3",
+        "h1-3-04-4",
+        "h1-3-04-5",
+        "h1-3-04-6",
+        "h1-3-04-7"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "p01",
+      "title": "HSK 1 · part 1"
+    },
+    {
+      "id": "p02",
+      "title": "HSK 1 · part 2"
+    }
+  ]
+}

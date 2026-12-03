@@ -12,7 +12,7 @@ import * as ui from "../lx/ui.js";
 import { el } from "../lx/ui.js";
 import { symbol } from "../lx/symbols.js";
 import { icon } from "../lx/icons.js";
-import { GAMES, SENTENCE_GAMES, beforeFirstWords } from "./plan.js";
+import { GAMES, SENTENCE_GAMES, beforeFirstWords, gameHere } from "./plan.js";
 import { onProgressChange } from "./progress.js";
 import { onVoicesChange } from "./voice.js";
 import { gamesSheet } from "./games-sheet.js";
@@ -50,7 +50,7 @@ function whySheet(kind, blocked) {
 
 /** The section: the games (Study cards among them), then Choose the games and Choose your concepts. It keeps itself up to date while it's on the page. */
 export function quickPlay() {
-  const kinds = QUICK_GAMES.filter((kind) => GAMES[kind]);
+  const kinds = QUICK_GAMES.filter((kind) => GAMES[kind] && gameHere(kind));
   // Drawn once; what can play here changes each button in place (voices and the recognizer's answer come after the page), so nothing moves or
   // goes from under a finger. A press on one that can't play says why instead of starting.
   // Study cards is one of the games: your cards, a few at a press, like any other (a session of its own, #study/session/cards).

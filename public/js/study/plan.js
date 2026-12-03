@@ -35,7 +35,7 @@ import { PAST_FIRST, fillChoices, firstSentenceOf, isHeavy, isNotFirst, lemmasOf
 import { lessonForms, pathBuild, pathLessons, pathThing, pathWarm, taughtForm, warmPath } from "./path.js";
 import { spelledAlike } from "../lang/index.js";
 import { pictureOfWord } from "./pictures.js";
-import { lessonSteps, poolOf, seeStep, shownThing, speakWordStep, translateStep, typeWordStep, wordStep } from "./lesson.js";
+import { lessonSteps, poolOf, seeStep, shownThing, speakWordStep, translateStep, typeWordStep, wordStep, writeWordStep } from "./lesson.js";
 import { ideaLine, ideaName } from "./idea-parts.js";
 import { conceptLabel, focusNow } from "./concept-focus.js";
 import { lastLessonFinished, lessonsFinished, practicedToday, practicesDone, practicesSinceLesson } from "./done.js";
@@ -55,6 +55,8 @@ export const GAME_MODES = [
   { id: "tap", name: "Tapping" },
   { id: "type", name: "Typing" },
   { id: "speak", name: "Speaking" },
+  // Drawing a character by hand, its strokes checked as they are drawn (Chinese in simplified characters: write-rules.js writable).
+  { id: "write", name: "Writing" },
 ];
 /** A game's mode (GAME_MODES id): a GAMES key, or "card" for Study cards. */
 export const modeOf = (kind) => (kind === "card" ? "tap" : GAMES[kind]?.mode ?? null);
@@ -117,10 +119,15 @@ export const GAMES = {
   // The speaking twins of the games about one word: Pick the word's (its English and drawing, said) and Tap the picture's (heard, said back).
   "say-word": { name: "Say the word", about: "Read the English, then say its word", icon: "mic", mode: "speak" },
   "repeat-word": { name: "Repeat the word", about: "Hear a word, then say it back", icon: "speaker", mode: "speak" },
+  // Chinese only (gameHere): the English and the reading, and you draw the character, stroke by stroke (study/write.js).
+  "write-word": { name: "Write the character", about: "Read the English, then draw its characters", icon: "pencil", mode: "write" },
 };
 
+/** Whether a game is offered for the language being studied: Write the character only for Mandarin in simplified characters, the others for every language. */
+export const gameHere = (kind, lang = contentLanguage()) => kind !== "write-word" || lang === "zh";
+
 /** Each kind of step's icon (the quick session's preview, the session itself). */
-export const STEP_ICON = { see: "cards", word: "tag", translate: "moved", card: "book", choose: "check", arrange: "moved", place: "target", fill: "pencil", meaning: "tag", type: "pencil", match: "cards", listen: "ear", say: "mic", repeat: "speaker", "type-word": "pencil", "type-gap": "pencil", "hear-gap": "ear", "say-word": "mic", "repeat-word": "speaker" };
+export const STEP_ICON = { see: "cards", word: "tag", translate: "moved", card: "book", choose: "check", arrange: "moved", place: "target", fill: "pencil", meaning: "tag", type: "pencil", match: "cards", listen: "ear", say: "mic", repeat: "speaker", "type-word": "pencil", "type-gap": "pencil", "hear-gap": "ear", "say-word": "mic", "repeat-word": "speaker", "write-word": "pencil" };
 
 const DAY = 86_400_000;
 const RETRY_WITHIN = 2 * DAY;
@@ -1305,7 +1312,7 @@ const lessonDone = (lesson, ctx, finished) => {
   if (!own.length) return false;
   if (!fresh) return true;
   if (fresh / own.length > LEARNED_ELSEWHERE) return false;
-  return !own.some((thing) => unitEvidence(thing.unit, contentLanguage()).some((row) => ["see", "word", "type-word", "say-word", "repeat-word", "translate"].includes(row.activity)));
+  return !own.some((thing) => unitEvidence(thing.unit, contentLanguage()).some((row) => ["see", "word", "type-word", "say-word", "repeat-word", "write-word", "translate"].includes(row.activity)));
 };
 /** The next lesson from where you are: what "Learn something new" opens. null when you've reached the end. */
 function nextLesson(ctx, lessons) {
@@ -1334,7 +1341,7 @@ function nextLesson(ctx, lessons) {
 }
 
 /** The games about one word or phrase by itself, in the turn Practice takes them: Tap the picture, Pick the word, Type the word, Say the word, Repeat the word. */
-const WORD_GAMES = ["see", "word", "type-word", "say-word", "repeat-word"];
+const WORD_GAMES = ["see", "word", "type-word", "say-word", "repeat-word", "write-word"];
 
 /**
  * The games that are only whole sentences: all but the one-word games, Match and What does it mean?. For a newcomer, with nothing studied in
@@ -1381,6 +1388,7 @@ function wordGameStep(kind, entry, pool) {
   if (kind === "see") return seeStep(entry, pool);
   if (kind === "word") return wordStep(entry, pool);
   if (kind === "type-word") return typeWordStep(entry);
+  if (kind === "write-word") return writeWordStep(entry);
   if (kind === "say-word") return speakWordStep(entry, "say-word");
   if (kind === "repeat-word") return hearsWordHere(entry.text) ? speakWordStep(entry, "repeat-word") : null;
   return null;
@@ -1448,7 +1456,7 @@ function practiceOf(ctx, settings, { countOnly = false } = {}) {
   // else, so the sentences are read until there are a goal's worth (a year's learner reads 16,000 otherwise, on the app's first draw).
   const readable = [];
   for (const info of ctx.infos) if (canRead(info) && readable.push(info) >= goal && countOnly) break;
-  const wordGames = WORD_GAMES.filter((kind) => allowed.includes(kind));
+  const wordGames = WORD_GAMES.filter((kind) => allowed.includes(kind) && gameHere(kind));
   const wordQuestions = wordGames.length ? Math.min(Math.ceil(pool.length / 2), Math.max(2, Math.round(goal * 0.3))) : 0;
   const share = plainShare(plain, { goal, others: readable.length + wordQuestions, dueElsewhere: ctx.due.length });
   const plainQuestions = share.due + share.fresh * 2;

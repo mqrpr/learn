@@ -26,7 +26,7 @@ import { pathStrip, studyDoor } from "../study/doors.js";
 import { symbol } from "../lx/symbols.js";
 import { onVoicesChange } from "../study/voice.js";
 import { onPlaceChange, placeOn, placementOn, setPlace } from "../study/path-place.js";
-import { courseHere } from "../study/placement.js";
+import { courseHere, courseOf } from "../study/placement.js";
 import { onFrequency } from "../study/frequency.js";
 import { WAYS, getStudySettings, setStudySetting } from "../study/settings.js";
 import { icon } from "../lx/icons.js";
@@ -162,6 +162,7 @@ function studyHome(page) {
         // Find your level (study/placement.js), for someone who may know some already: until about PLACEMENT_ROW lessons are done or it's been taken.
         offerPlacement(coming) ? ui.listRow({ icon: "target", title: `Know some ${learningName()} already?`, sub: "Find your level: about 20 questions", href: "#study/session/placement/again" }) : null,
         study.writtenEnd ? ui.listRow({ icon: "compass", title: "Learn something new", sub: `You've done every ${learningName()} lesson here`, href: MORE_LESSONS }) : null,
+        learning() === "zh" ? ui.listRow({ icon: "pencil", title: t("study.write.row"), sub: t("study.write.rowSub"), href: "#study/write" }) : null,
         here < 0 && lessons.length ? quietRow("path-q", { title: "The lessons", href: "#study/path" }) : null,
         ...decks.map(({ pack, line }) => quietRow("deck-q", { title: pack.name, sub: line, href: `#study/session/deck/${encodeURIComponent(pack.id)}` })),
       ].filter(Boolean);
@@ -194,7 +195,7 @@ function offerPlacement(coming) {
   const lang = contentLanguage();
   if (placementOn(lang)?.taken || !courseHere()) return false;
   let done = 0;
-  for (const id of lessonsFinished()) if (id.startsWith(`path-${lang}/`) && ++done >= PLACEMENT_ROW) return false;
+  for (const id of lessonsFinished()) if (courseOf(id.slice(0, id.indexOf("/")), lang) && ++done >= PLACEMENT_ROW) return false;
   return true;
 }
 
@@ -347,9 +348,31 @@ function importPage(page) {
   };
 }
 
+// Write the characters: the drawing page and HanziWriter load only now (study/write.js), so none of it is in the app's shell.
+function writePageView(page) {
+  let gone = false;
+  let stop = null;
+  const loaded = import("../study/write.js").then(
+    ({ writePage }) => {
+      if (!gone) stop = writePage(page).dispose;
+    },
+    () => !gone && page.replaceChildren(drawnEmpty("empty-offline", t("study.write.offline"), "off")),
+  );
+  return {
+    title: t("study.write.title"),
+    back: { href: "#study", label: "Study" },
+    ready: loaded,
+    dispose() {
+      gone = true;
+      stop?.();
+    },
+  };
+}
+
 /** Renders the Study tab (or one of its pickers) into `page`; returns { title, back }. */
 export function renderStudy(page, rest, params = {}) {
   if (rest[0] === "import") return importPage(page);
+  if (rest[0] === "write") return writePageView(page);
   // Your packs: the one page (settings-packs.js), Study's way in.
   if (rest[0] === "packs") return packsSettings(page, { href: "#study", label: "Study" });
   // More ways to study and its pickers are gone (Study cards is a game, a concept is Choose your concepts, a topic its own pack): an old link

@@ -10,7 +10,7 @@ import { learningName } from "./learning.js";
 import { setSpeechHearing } from "./deck.js";
 
 /** The games, gentlest first, the way a learner meets them, as Study lists them (Study cards comes after them, in Tapping). */
-export const QUICK_GAMES = ["see", "word", "match", "meaning", "fill", "choose", "place", "arrange", "translate", "type", "type-word", "type-gap", "hear-gap", "listen", "repeat", "say", "say-word", "repeat-word"];
+export const QUICK_GAMES = ["see", "word", "match", "meaning", "fill", "choose", "place", "arrange", "translate", "type", "type-word", "type-gap", "hear-gap", "listen", "repeat", "say", "say-word", "repeat-word", "write-word"];
 
 // Choose the games calls Study cards "cards" (its setting's name); plan.js knows it as "card".
 const modeOfWay = (kind) => modeOf(kind === "cards" ? "card" : kind);
